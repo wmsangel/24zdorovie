@@ -1,3 +1,4 @@
+import { partnerId } from "@/lib/partner";
 import { ADS } from "@/config/ads";
 import { getCategory } from "@/config/categories";
 import { pickOffer, type Offer, type OfferKind } from "@/config/offers";
@@ -35,15 +36,6 @@ function accentFor(toolSlug: string): string {
  * Офферы задаются в src/config/offers.ts. Если подходящего нет, блок
  * не рендерится вовсе — кроме dev, где показывается образец вёрстки.
  */
-/**
- * Метка источника в партнёрской ссылке Admitad (`subid`): аккаунт общий на
- * сеть, без неё отчёт не говорит, какая страница дала клик. До 50 знаков.
- */
-function withSubId(href: string, sub: string): string {
-  if (/[?&]subid=/.test(href)) return href;
-  return `${href}${href.includes("?") ? "&" : "?"}subid=${encodeURIComponent(sub.slice(0, 50))}`;
-}
-
 export function OfferBlock({ toolSlug, locale }: { toolSlug: string; locale: Locale }) {
   const offer = pickOffer(toolSlug, locale) ?? devSample(locale);
   if (!offer) return null;
@@ -87,9 +79,10 @@ export function OfferBlock({ toolSlug, locale }: { toolSlug: string; locale: Loc
           )}
         </div>
         <a
-          href={withSubId(offer.href, `${locale}_tool_${toolSlug}`)}
+          href={partnerId(offer.href) ? "#" : offer.href}
+          data-go={partnerId(offer.href) ?? undefined}
           target="_blank"
-          rel="sponsored noopener noreferrer"
+          rel="sponsored nofollow noopener"
           className="btn btn-primary shrink-0 self-start sm:self-center"
           data-track="affiliate_click"
           data-track-offer={offer.id}

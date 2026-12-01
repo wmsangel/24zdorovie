@@ -70,7 +70,8 @@ export function SearchClient({ index, locale }: { index: SearchItem[]; locale: L
     const q = query.trim();
     if (q.length < 2) return;
     const t = setTimeout(() => {
-      track("search", { search_term: q, results: results.length, locale });
+      // Текст запроса не отправляем (стандарт сети): только длина и число результатов.
+      track("search", { len: q.length, results: results.length, kind: results.length ? "page" : "empty", locale });
     }, 700);
     return () => clearTimeout(t);
   }, [query, results.length, locale]);

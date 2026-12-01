@@ -171,6 +171,8 @@ export function organizationLd(locale: Locale) {
     url: SITE.url,
     logo: { "@type": "ImageObject", url: absolute("/icon.svg") },
     foundingDate: String(SITE.founded),
+    // Разработчик сайта (решение владельца 30.11.2026): только имя и сайт.
+    founder: { "@type": "Person", name: "Igor Zagorodnyi", url: "https://izagorodnyi.dev" },
     sameAs: Object.values(SITE.social).filter(Boolean),
   };
 }

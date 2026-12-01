@@ -12,6 +12,8 @@
  * _redirects и _headers.
  */
 
+import PARTNERS from "./partners.json";
+
 // Префиксы/папки, которые нельзя трогать правилом «без локали».
 // Должны совпадать с реальными корневыми папками out/ (ru, en, _next,
 // _not-found, og, covers, ads, rss, donate, 404) — иначе их бы увело на /ru/…
@@ -161,7 +163,7 @@ async function goReport(verdict, id) {
         Origin: "https://24zdorovie.com",
         "User-Agent": "24zdorovie-go/1.0",
       },
-      body: JSON.stringify({ e: "go_hit", p: "/go", d: { outcome: verdict, network: "amazon", item: id.slice(0, 20) } }),
+      body: JSON.stringify({ e: "go_hit", p: "/go", d: { outcome: verdict, network: id.startsWith("ad-") ? "admitad" : "amazon", item: id.slice(0, 20) } }),
     });
   } catch {
     /* отчёт не должен ломать редирект */
@@ -204,7 +206,7 @@ export async function onRequest(context) {
   //     302 (временный), /go/ закрыт в robots.txt — чтобы боты, идущие по прямой
   //     ссылке, не засчитывались как клики в Amazon Associates. Должно стоять до
   //     правила «без локали» (#4), иначе /go/… увело бы на /ru/go/….
-  const amazonGo = p.match(/^\/go\/(amazon-search|amazon-[A-Za-z0-9]{10})\/?$/i);
+  const amazonGo = p.match(/^\/go\/(amazon-search|amazon-[A-Za-z0-9]{10}|ad-[a-z0-9]+-[a-z0-9]{1,4})\/?$/i);
   if (amazonGo) {
     const id = amazonGo[1];
     const slug = (url.searchParams.get("s") || "").slice(0, 64);
@@ -216,9 +218,18 @@ export async function onRequest(context) {
       verdict = "no-token";
     }
     const noStore = { "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" };
+    const partnerUrl = id.startsWith("ad-") ? PARTNERS[id.toLowerCase()] : undefined;
+    if (id.startsWith("ad-") && !partnerUrl) verdict = "unknown-id";
     context.waitUntil(goReport(verdict, id));
     if (verdict !== "click" && verdict !== "click-legacy") {
       return new Response(null, { status: 204, headers: noStore });
+    }
+    if (partnerUrl) {
+      // Admitad: subid, Indoleads (gettracker.net): p1. Метка = 24zdorovie-<страница>.
+      const key = partnerUrl.includes("gettracker.net") ? "p1" : "subid";
+      const sub = goSubId(slug);
+      const target = partnerUrl + (partnerUrl.includes("?") ? "&" : "?") + `${key}=24zdorovie-${sub}`;
+      return new Response(null, { status: 302, headers: { Location: target, ...noStore } });
     }
     // sub-id: аккаунт Associates общий на сеть, метка = 24zdorovie-<страница>.
     const sub = goSubId(slug);

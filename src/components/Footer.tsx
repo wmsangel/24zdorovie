@@ -145,7 +145,17 @@ export function Footer({ locale }: { locale: Locale }) {
 
         <div className="mt-12 flex flex-col gap-4 border-t border-[var(--line)] pt-6 text-[0.82rem] text-[var(--ink-faint)] sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {year} {SITE.name}. {tr("footer_rights")}.
+            © {year} {SITE.name}. {tr("footer_rights")}.{" "}
+            {locale === "ru" ? "Сделано: " : "Made by "}
+            <a
+              href="https://izagorodnyi.dev"
+              rel="nofollow noopener"
+              target="_blank"
+              data-track="outbound_click"
+              data-track-host="izagorodnyi.dev"
+            >
+              {locale === "ru" ? "Игорь Загородный" : "Igor Zagorodnyi"}
+            </a>
           </p>
           <p className="max-w-xl sm:text-right">{tr("disclaimer_text")}</p>
         </div>

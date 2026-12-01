@@ -49,7 +49,14 @@ export function TrackClicks() {
       }
       const target = e.target as Element | null;
       const el = target?.closest?.("[data-track]");
-      if (!el) return;
+      if (!el) {
+        // Внешняя ссылка без своей метки (источники, ссылки в тексте): только хост.
+        const link = target?.closest?.("a[href^='http']") as HTMLAnchorElement | null;
+        if (link && link.hostname && link.hostname !== location.hostname) {
+          track("outbound_click", { host: link.hostname });
+        }
+        return;
+      }
       const name = el.getAttribute("data-track");
       if (!name) return;
       const params: Record<string, string> = {};

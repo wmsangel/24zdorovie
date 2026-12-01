@@ -1,3 +1,4 @@
+import { partnerId } from "@/lib/partner";
 import Image from "next/image";
 import { AdSenseUnit } from "@/components/AdSenseUnit";
 import {
@@ -45,8 +46,13 @@ export function AdSlot({
       >
         <AdLabel locale={locale} />
         <a
-          href={direct.href}
-          rel={direct.sponsored ? "sponsored noopener" : "noopener"}
+          href={partnerId(direct.href) ? "#" : direct.href}
+          data-go={partnerId(direct.href) ?? undefined}
+          data-track={partnerId(direct.href) ? "affiliate_click" : undefined}
+          data-track-offer={partnerId(direct.href) ? direct.id : undefined}
+          data-track-network="admitad"
+          data-track-placement={placement}
+          rel={direct.sponsored ? "sponsored nofollow noopener" : "noopener"}
           target="_blank"
           style={{ maxWidth: direct.width }}
           className="mx-auto block overflow-hidden rounded-2xl border border-[var(--line)] shadow-[var(--shadow-soft)] transition-[box-shadow,border-color] duration-300 hover:border-[var(--brand)] hover:shadow-[var(--shadow-lift)]"

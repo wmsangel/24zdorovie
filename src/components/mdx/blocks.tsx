@@ -1,3 +1,4 @@
+import { partnerId } from "@/lib/partner";
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -128,10 +129,11 @@ export function ProductCard({
   // Amazon — вариант B': в HTML только data-go, подписанный /go-адрес и метка
   // страницы вписывает TrackClicks при доверенном нажатии. Без ASIN (не /dp/)
   // ссылку не прячем — она остаётся обычной партнёрской.
-  const goId = asin ? `amazon-${asin}` : undefined;
+  // Admitad/Indoleads — тоже B': адрес по id лежит только в functions/partners.json.
+  const goId = asin ? `amazon-${asin}` : (partnerId(href) ?? undefined);
   const linkHref = goId ? "#" : href;
-  // У Amazon-ссылок нет noreferrer: гейт /go сверяет источник по Sec-Fetch-Site.
-  const linkRel = isAmazon
+  // У ссылок через /go нет noreferrer: гейт сверяет источник по Sec-Fetch-Site.
+  const linkRel = goId || isAmazon
     ? "sponsored nofollow noopener"
     : "sponsored noopener noreferrer";
   const disclosure =
