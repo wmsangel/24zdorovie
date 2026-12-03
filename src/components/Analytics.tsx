@@ -30,7 +30,11 @@ export function Analytics() {
 ${
   gaId
     ? `  gtag('js', new Date());
-  gtag('config', ${JSON.stringify(gaId)});
+  // Поиск по сайту (?q=…) не должен попадать в отчёты: вырезаем параметры поиска
+  // из адреса страницы, который GA4 берёт по умолчанию (сетевой стандарт 01.12.2026).
+  var loc = new URL(location.href);
+  ['q','s','query','search'].forEach(function(k){ loc.searchParams.delete(k); });
+  gtag('config', ${JSON.stringify(gaId)}, {page_location: loc.toString()});
   var ga = document.createElement('script');
   ga.async = true;
   ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + ${JSON.stringify(gaId)};
@@ -41,6 +45,7 @@ ${
     yandexMetrikaId
       ? `  var ymId = ${Number(yandexMetrikaId)};
   var consentRegions = ${JSON.stringify([...CONSENT_REQUIRED_REGIONS])};
+  function loc0(){ var u = new URL(location.href); ['q','s','query','search'].forEach(function(k){ u.searchParams.delete(k); }); return u.toString(); }
   function startMetrika(){
     window.ym = window.ym || function(){(window.ym.a = window.ym.a || []).push(arguments)};
     window.ym.l = +new Date();
@@ -48,7 +53,7 @@ ${
     s.async = true;
     s.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + ymId;
     document.head.appendChild(s);
-    ym(ymId, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer:document.referrer, url:location.href, accurateTrackBounce:true, trackLinks:true});
+    ym(ymId, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer:document.referrer, url:loc0(), accurateTrackBounce:true, trackLinks:true});
   }
   fetch('/cdn-cgi/trace', {credentials:'omit'})
     .then(function(r){return r.text()})
