@@ -1,0 +1,82 @@
+---
+title: "IU to mg Converter: Vitamins A, D and E"
+description: "Convert IU to mg and mcg for vitamin A, D or E. Each vitamin and form has its own factor: 1000 IU of D is 25 mcg, 5000 IU of A is 1500 mcg RAE. Not dosing advice."
+updated: "2026-12-03"
+lede: "IU is not a unit of weight, so there is no single answer to \"how many mg is an IU\": it depends on the vitamin and its form. 1 IU of vitamin D is 0.025 mcg, 1 IU of vitamin A (retinol) is 0.3 mcg RAE, and 1 IU of vitamin E is 0.67 mg (natural) or 0.9 mg (synthetic). Pick the vitamin above, enter a value and its unit, and all three units convert at once."
+faq:
+  - q: "How many mg is 1 IU?"
+    a: "It depends on the vitamin. Vitamin D: 1 IU = 0.025 mcg (0.000025 mg). Vitamin A as retinol: 1 IU = 0.3 mcg RAE (0.0003 mg). Vitamin E: 1 IU = 0.67 mg for the natural form and 0.9 mg for the synthetic form. There is no universal IU-to-mg factor because IU measures biological activity, not mass."
+  - q: "How do I convert IU to mg for vitamin E?"
+    a: "Multiply IU by 0.67 if the label says natural (d-alpha-tocopherol, RRR) or by 0.9 if it says synthetic (dl-alpha-tocopherol, all-rac). So 400 IU of natural vitamin E is 268 mg, and 400 IU of synthetic is 360 mg. The calculator above does this for you."
+  - q: "How many IU is 5000 mcg or 1 mg of vitamin A?"
+    a: "For retinol, divide mcg RAE by 0.3: 1500 mcg RAE is 5000 IU, and 1 mg (1000 mcg) is about 3333 IU. Beta-carotene counts for less: 1 IU from supplements is 0.15 mcg RAE and 1 IU from food only 0.05 mcg RAE, so the same mass is worth more IU."
+  - q: "Is the IU conversion the same for vitamin D2 and D3?"
+    a: "Yes. 1 mcg = 40 IU for both ergocalciferol (D2) and cholecalciferol (D3), so 1 IU = 0.025 mcg. They differ in how well they raise blood levels, not in the unit conversion."
+  - q: "Why do some labels use IU and others mcg or mg?"
+    a: "IU is the older unit and is still common on supplements in the US. Newer labelling and most guidelines use mass: mcg RAE for vitamin A, mcg for vitamin D, mg for vitamin E. Both describe the same amount, so you only need the right factor to compare products."
+  - q: "Is 10,000 IU of vitamin A safe?"
+    a: "10,000 IU of preformed vitamin A (retinol) is 3000 mcg RAE, which is exactly the tolerable upper intake level for adults set by the Institute of Medicine. Pregnancy and liver disease lower the margin. This tool only converts units; ask a doctor before taking vitamin A at that level."
+sources:
+  - title: "NIH Office of Dietary Supplements. Vitamin A — Health Professional Fact Sheet"
+    url: "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/"
+  - title: "NIH Office of Dietary Supplements. Vitamin D — Health Professional Fact Sheet"
+    url: "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"
+  - title: "NIH Office of Dietary Supplements. Vitamin E — Health Professional Fact Sheet"
+    url: "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/"
+---
+
+## Why IU cannot be turned into mg with one number
+
+An international unit measures **biological activity**, not weight. The same activity needs a different mass of each substance, so every vitamin, and often every chemical form of it, has its own factor. These are the conversion factors published by the NIH Office of Dietary Supplements:
+
+<DataTable
+  head={["Vitamin and form", "1 IU equals", "Mass unit"]}
+  rows={[
+    ["Vitamin D (D2 or D3)", "0.025 mcg", "mcg (1 mcg = 40 IU)"],
+    ["Vitamin A: retinol and its esters", "0.3 mcg", "mcg RAE"],
+    ["Vitamin A: beta-carotene from supplements", "0.15 mcg", "mcg RAE"],
+    ["Vitamin A: beta-carotene from food", "0.05 mcg", "mcg RAE"],
+    ["Vitamin E: natural (d-alpha-tocopherol)", "0.67 mg", "mg"],
+    ["Vitamin E: synthetic (dl-alpha-tocopherol)", "0.9 mg", "mg"],
+  ]}
+  caption="NIH ODS fact sheets for vitamins A, D and E. RAE = retinol activity equivalents."
+/>
+
+## Worked examples
+
+<DataTable
+  head={["Label says", "Converts to", "How"]}
+  rows={[
+    ["1000 IU vitamin D", "25 mcg = 0.025 mg", "1000 × 0.025"],
+    ["5000 IU vitamin A (retinol)", "1500 mcg RAE = 1.5 mg", "5000 × 0.3"],
+    ["5000 IU vitamin A (beta-carotene supplement)", "750 mcg RAE", "5000 × 0.15"],
+    ["400 IU vitamin E (natural)", "268 mg", "400 × 0.67"],
+    ["400 IU vitamin E (synthetic)", "360 mg", "400 × 0.9"],
+    ["100 mg vitamin E (natural)", "about 149 IU", "100 ÷ 0.67"],
+  ]}
+  caption="The same number of IU can be a very different mass, which is why the form matters."
+/>
+
+## How to use the converter
+
+1. Choose the vitamin and its form. If the label does not say, vitamin A "as retinyl palmitate" counts as retinol, and vitamin E written "d-alpha" is natural while "dl-alpha" is synthetic.
+2. Enter the number printed on the label and pick its unit: IU, mcg or mg.
+3. Read all three units at once, plus the factor used, and compare it with another product or a guideline.
+
+Nothing you type leaves your device: the arithmetic runs in your browser.
+
+## Reading a label
+
+Check three things before comparing products. First the **unit**: a bottle of vitamin A may say IU while a guideline says mcg RAE. Second the **form**: beta-carotene is counted for far less than retinol, and natural vitamin E is worth more per milligram than synthetic. Third the **serving**: labels list the amount per capsule or per serving, not per bottle.
+
+For vitamin D alone there is a dedicated page with common doses, see the vitamin D unit converter.
+
+<ReadAlso href="/en/tools/vitamin-d-unit-converter" title="Vitamin D Unit Converter: mcg to IU (and mg)" />
+
+## A conversion, not a dose
+
+This tool only changes units. It does not say how much of any vitamin you should take: needs depend on diet, age, pregnancy, medicines and blood tests, and **vitamins A and E have upper limits** that supplements can reach. For vitamin D, the NIH and the Institute of Medicine upper intake is 4000 IU (100 mcg) a day for adults; for preformed vitamin A it is 3000 mcg RAE (10,000 IU); for supplemental vitamin E it is 1000 mg a day. Confirm any dose with a doctor.
+
+<ReadAlso href="/en/supplements/vitamin-d-dosage" title="Vitamin D: How Much to Take, by Age and Blood Level" />
+
+<ReadAlso href="/en/supplements/omega-3-how-to-choose" title="Omega-3: How to Choose a Supplement and Whether You Need One" />

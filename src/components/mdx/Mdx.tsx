@@ -29,6 +29,7 @@ import { SleepCycleCalculator } from "../tools/SleepCycleCalculator";
 import { SymptomChecker } from "../tools/SymptomChecker";
 import { VitaminDCalculator } from "../tools/VitaminDCalculator";
 import { VitaminDUnitConverter } from "../tools/VitaminDUnitConverter";
+import { IuConverter } from "../tools/IuConverter";
 import { WaterIntakeCalculator } from "../tools/WaterIntakeCalculator";
 import { Zone2Calculator } from "../tools/Zone2Calculator";
 import { SupportWidget } from "../SupportWidget";
@@ -84,6 +85,7 @@ const components = {
   SleepCycleCalculator,
   VitaminDCalculator,
   VitaminDUnitConverter,
+  IuConverter,
   OvulationCalculator,
   ProteinCalculator,
   FiberCalculator,

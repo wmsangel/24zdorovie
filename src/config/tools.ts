@@ -405,6 +405,31 @@ export const TOOLS: Tool[] = [
     },
   },
   {
+    slug: "iu-converter",
+    emoji: "🔢",
+    category: "supplements",
+    name: {
+      ru: "Конвертер МЕ в мг и мкг: витамины A, D, E",
+      en: "IU to mg Converter: Vitamins A, D and E",
+    },
+    tagline: {
+      ru: "МЕ ↔ мкг ↔ мг для витаминов A, D и E: у каждого свой коэффициент и своя форма — пересчёт с этикетки, не доза",
+      en: "IU ↔ mcg ↔ mg for vitamins A, D and E: each has its own factor and form — read your label, not a dosing tool",
+    },
+    related: {
+      ru: [
+        "/supplements/vitamin-d-normy-i-dozirovki",
+        "/supplements/zhelezo-i-ferritin",
+        "/longevity/chekap-po-vozrastam",
+      ],
+      en: [
+        "/supplements/vitamin-d-dosage",
+        "/supplements/omega-3-how-to-choose",
+        "/longevity/health-checkups-by-age",
+      ],
+    },
+  },
+  {
     slug: "vitamin-d-unit-converter",
     emoji: "🔆",
     category: "supplements",
