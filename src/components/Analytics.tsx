@@ -34,7 +34,8 @@ ${
   // из адреса страницы, который GA4 берёт по умолчанию (сетевой стандарт 01.12.2026).
   var loc = new URL(location.href);
   ['q','s','query','search'].forEach(function(k){ loc.searchParams.delete(k); });
-  gtag('config', ${JSON.stringify(gaId)}, {page_location: loc.toString()});
+  var ref = ''; try { var r = new URL(document.referrer); ['q','s','query','search'].forEach(function(k){ r.searchParams.delete(k); }); ref = r.toString(); } catch(e) {}
+  gtag('config', ${JSON.stringify(gaId)}, {page_location: loc.toString(), page_referrer: ref});
   var ga = document.createElement('script');
   ga.async = true;
   ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + ${JSON.stringify(gaId)};
@@ -53,7 +54,7 @@ ${
     s.async = true;
     s.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + ymId;
     document.head.appendChild(s);
-    ym(ymId, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer:document.referrer, url:loc0(), accurateTrackBounce:true, trackLinks:true});
+    ym(ymId, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer:(function(){ try { var r = new URL(document.referrer); ['q','s','query','search'].forEach(function(k){ r.searchParams.delete(k); }); return r.toString(); } catch(e) { return ''; } })(), url:loc0(), accurateTrackBounce:true, trackLinks:true});
   }
   fetch('/cdn-cgi/trace', {credentials:'omit'})
     .then(function(r){return r.text()})
