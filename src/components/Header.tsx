@@ -91,7 +91,7 @@ export function Header({ locale }: { locale: Locale }) {
       <div className="container-page flex h-16 items-center gap-4 md:h-[4.5rem]">
         <Logo locale={locale} />
 
-        <nav className="ml-4 hidden items-center gap-1 lg:flex" aria-label={tr("a11y_nav_main")}>
+        <nav className="ml-4 hidden items-center gap-1 xl:flex" aria-label={tr("a11y_nav_main")}>
           <div
             className="relative"
             onMouseEnter={() => setMenu(true)}
@@ -188,7 +188,7 @@ export function Header({ locale }: { locale: Locale }) {
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={tr("a11y_menu")}
-            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] text-[var(--ink)] lg:hidden"
+            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] text-[var(--ink)] xl:hidden"
           >
             <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" aria-hidden="true">
               {open ? (
@@ -202,7 +202,7 @@ export function Header({ locale }: { locale: Locale }) {
       </div>
 
       {open && (
-        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-[var(--line)] bg-[var(--paper)] px-5 py-6 lg:hidden">
+        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-[var(--line)] bg-[var(--paper)] px-5 py-6 xl:hidden">
           <div className="grid gap-2">
             {CATEGORIES.map((c) => (
               <Link

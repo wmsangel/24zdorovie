@@ -4,6 +4,7 @@ import { Manrope } from "next/font/google";
 import { notFound } from "next/navigation";
 import { Analytics } from "@/components/Analytics";
 import { TrackClicks } from "@/components/TrackClicks";
+import { NewYearDecor } from "@/components/NewYearDecor";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SupportFab } from "@/components/SupportFab";
@@ -205,6 +206,7 @@ export default async function LocaleLayout({
         */}
         <Script id="izn-beacon" src="https://b.izntools.com/b.js" strategy="afterInteractive" />
         <TrackClicks />
+        <NewYearDecor />
       </body>
     </html>
   );
