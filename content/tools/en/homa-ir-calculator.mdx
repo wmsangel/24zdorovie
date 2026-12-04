@@ -1,0 +1,82 @@
+---
+title: "HOMA-IR Calculator: Insulin Resistance Index"
+description: "Calculate HOMA-IR from fasting glucose and insulin in mmol/L or mg/dL. Formula, examples, prep rules and cautious interpretation — not a diagnosis."
+updated: "2026-12-04"
+lede: "HOMA-IR estimates insulin resistance from two fasting blood values: glucose and insulin. The original formula is glucose (mmol/L) × insulin (µIU/mL) ÷ 22.5. Example: 5.0 mmol/L and 9 µIU/mL give HOMA-IR = 2.0. Enter your numbers above; switch units if your lab uses mg/dL or pmol/L."
+faq:
+  - q: "How to calculate HOMA-IR?"
+    a: "Multiply fasting glucose in mmol/L by fasting insulin in µIU/mL (same as mU/L) and divide by 22.5. If glucose is in mg/dL, use glucose × insulin ÷ 405 instead. The calculator above does both paths and shows the substituted formula."
+  - q: "What is a normal HOMA-IR?"
+    a: "There is no single universal cut-off. Metabolically healthy adults often sit near 1. Research studies commonly pick a threshold somewhere around 2.0–3.0 depending on the population and assay. Treat any band as orientation for a clinician, not a diagnosis."
+  - q: "HOMA-IR units: mmol/L vs mg/dL?"
+    a: "Both are valid if you use the matching denominator. mmol/L uses 22.5; mg/dL uses 405 (because 22.5 × 18.02 ≈ 405). Mixing units without converting gives a wrong index."
+  - q: "Can I calculate HOMA-IR without fasting?"
+    a: "No. HOMA assumes a steady fasting state. Eat or drink calories within 8–12 hours and the model no longer matches what the formula was built for. Non-fasting glucose and insulin are different tests."
+  - q: "How do I convert insulin from pmol/L to µIU/mL?"
+    a: "Divide pmol/L by 6.945 (the HOMA convention). Some labs print a factor of 6.0 — check your report and use the same factor your lab intends. The tool defaults to 6.945 and notes the alternative."
+  - q: "Is HOMA-IR reliable if I have diabetes or take insulin?"
+    a: "Usually not. Exogenous insulin and many glucose-lowering drugs break the fasting feedback loop the model assumes. Discuss other measures with your clinician instead of relying on HOMA-IR alone."
+  - q: "Does HOMA-IR diagnose insulin resistance?"
+    a: "No. It is a surrogate index from fasting labs. Diagnosis and treatment decisions need the full clinical picture: history, exam, HbA1c, lipids, waist and other tests a clinician chooses."
+sources:
+  - title: "Matthews DR, Hosker JP, Rudenski AS, et al. Homeostasis model assessment: insulin resistance and β-cell function from fasting plasma glucose and insulin concentrations in man. Diabetologia. 1985;28(7):412-419. PMID 3899825"
+    url: "https://pubmed.ncbi.nlm.nih.gov/3899825/"
+  - title: "Wallace TM, Levy JC, Matthews DR. Use and abuse of HOMA modeling. Diabetes Care. 2004;27(6):1487-1495"
+    url: "https://diabetesjournals.org/care/article/27/6/1487/22836/Use-and-Abuse-of-HOMA-Modeling"
+  - title: "Gutch M, Kumar S, Razi SM, Gupta KK, Gupta A. Assessment of insulin sensitivity/resistance. Indian J Endocrinol Metab. 2015;19(1):160-164"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287763/"
+---
+
+HOMA-IR is a **fasting estimate of insulin resistance**: multiply glucose (mmol/L) by insulin (µIU/mL) and divide by 22.5. With glucose in mg/dL the same maths uses 405 in the denominator. The widget above returns two decimal places, shows the substituted formula, and gives a cautious band — not a diagnosis.
+
+## Formula in both unit systems
+
+Matthews and colleagues published the homeostasis model assessment in 1985. The widely used linear approximation for insulin resistance is:
+
+<DataTable
+  head={["Glucose unit", "Insulin unit", "Formula", "Example"]}
+  rows={[
+    ["mmol/L", "µIU/mL (mU/L)", "glucose × insulin ÷ 22.5", "5.0 × 9 ÷ 22.5 = 2.00"],
+    ["mg/dL", "µIU/mL (mU/L)", "glucose × insulin ÷ 405", "90 × 9 ÷ 405 = 2.00"],
+    ["mmol/L", "pmol/L", "first convert insulin ÷ 6.945, then ÷ 22.5", "5.0 × (62.505 ÷ 6.945) ÷ 22.5 = 2.00"],
+  ]}
+  caption="405 ≈ 22.5 × 18.02. Insulin: 1 µIU/mL = 6.945 pmol/L (HOMA convention); some labs use 6.0."
+/>
+
+## How to use the calculator
+
+1. Take **fasting** glucose and insulin from the same morning draw (8–12 hours without food; water is fine).
+2. Enter glucose and pick mmol/L or mg/dL to match the lab report.
+3. Enter insulin and pick µIU/mL (same as mU/L) or pmol/L.
+4. Read HOMA-IR to two decimals, the filled-in formula, and the soft interpretation band.
+5. If a field is outside the allowed range, the tool shows an error instead of inventing a number.
+
+Nothing you type leaves your device: the arithmetic runs in the browser.
+
+## How to prepare for the blood test
+
+Preparation matters more than the calculator. Aim for a true overnight fast of **8–12 hours** — no calories, no sweet drinks, no chewing gum with sugar. Keep usual water intake unless your lab says otherwise. Tell the clinician about insulin, steroids, metformin and other drugs that change glucose or insulin; HOMA-IR can be misleading when those are in play. Acute illness, night-shift sleep debt and a heavy training bout the evening before can also nudge fasting values. Bring the printed units from the lab slip so you do not mix mmol/L with mg/dL.
+
+If your glucose or lipid panel uses mixed units, convert them first rather than guessing.
+
+<ReadAlso href="/en/tools/blood-test-unit-converter" title="Blood test unit converter: mmol/L ↔ mg/dL" />
+
+## What the number means (cautiously)
+
+Healthy adults often land near **1**. Studies pick cut-offs somewhere around **2.0–3.0**, and the exact line moves with ethnicity, age, assay and study design. This page therefore uses three soft phrases — below a typical research threshold, around that band, or above it — and always reminds you that a clinician interprets labs in context. HOMA-IR does **not** replace HbA1c, an oral glucose tolerance test, waist circumference or clinical judgement.
+
+Do not self-treat from the index alone: changing diet, training or medicines without guidance can be unsafe, especially if you already have diabetes or take glucose-lowering therapy.
+
+## What to do with the result
+
+Bring the printout (or a screenshot of the calculator with your lab values) to the clinician who ordered the tests. Ask how your HOMA-IR sits next to fasting glucose, HbA1c, lipids and waist. Useful companion reading on the physiology and levers that actually move insulin sensitivity:
+
+<ReadAlso href="/en/weight/insulin-resistance" title="Insulin resistance: signs, tests and what actually helps" />
+
+Lifestyle levers that research repeatedly supports — sleep, movement, visceral fat, and a realistic calorie pattern — belong in that conversation, not in a DIY drug plan from a webpage.
+
+## Limits of the method
+
+HOMA is a **model**, not a clamp study. It assumes a steady fasting feedback loop between glucose and insulin. It is less informative when you are on insulin therapy, have type 1 diabetes, are acutely ill, or when the lab insulin assay is not comparable to the assay the reference cut-offs used. Precision of a single estimate is limited; trends across the same lab matter more than one dramatic number. Wallace, Levy and Matthews later summarised common misuses of HOMA modelling — including applying it outside the fasting state and treating a surrogate as a gold-standard diagnosis.
+
+Use the calculator to understand the arithmetic and to prepare questions for a visit. It is a conversion and orientation tool, not a diagnosis and not a treatment plan.

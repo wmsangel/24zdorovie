@@ -12,6 +12,7 @@ import { FiberCalculator } from "./FiberCalculator";
 import { FindriscCalculator } from "./FindriscCalculator";
 import { Gad7Calculator } from "./Gad7Calculator";
 import { HeartRateZonesCalculator } from "./HeartRateZonesCalculator";
+import { HomaCalculator } from "./HomaCalculator";
 import { IdealWeightCalculator } from "./IdealWeightCalculator";
 import { IuConverter } from "./IuConverter";
 import { OneRepMaxCalculator } from "./OneRepMaxCalculator";
@@ -46,6 +47,7 @@ const WIDGETS: Record<string, (props: { locale: Locale }) => React.ReactElement>
   "vitamin-d-calculator": VitaminDCalculator,
   "vitamin-d-unit-converter": VitaminDUnitConverter,
   "iu-converter": IuConverter,
+  "homa-ir-calculator": HomaCalculator,
   "ovulation-calculator": OvulationCalculator,
   "protein-calculator": ProteinCalculator,
   "fiber-calculator": FiberCalculator,
