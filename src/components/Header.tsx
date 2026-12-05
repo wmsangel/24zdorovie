@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CATEGORIES } from "@/config/categories";
 import type { Locale } from "@/config/site";
 import { localePath, translator } from "@/lib/i18n";
@@ -14,6 +14,8 @@ export function Header({ locale }: { locale: Locale }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [menu, setMenu] = useState(false);
+  const burgerRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -40,6 +42,38 @@ export function Header({ locale }: { locale: Locale }) {
     };
   }, [open]);
 
+  // Клавиатура: Esc закрывает оба меню (фокус возвращается на кнопку), а в открытом
+  // мобильном меню Tab ходит по кругу и не уходит на страницу под ним.
+  useEffect(() => {
+    if (!open && !menu) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        const wasOpen = open;
+        setOpen(false);
+        setMenu(false);
+        if (wasOpen) burgerRef.current?.focus();
+        return;
+      }
+      if (e.key !== "Tab" || !open) return;
+      const nodes = [burgerRef.current, ...(panelRef.current?.querySelectorAll<HTMLElement>("a[href], button") ?? [])].filter(
+        (n): n is HTMLElement => !!n,
+      );
+      if (nodes.length === 0) return;
+      const first = nodes[0];
+      const last = nodes[nodes.length - 1];
+      const active = document.activeElement;
+      if (e.shiftKey && active === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && active === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open, menu]);
+
   const other: Locale = locale === "ru" ? "en" : "ru";
   const featured = CATEGORIES.slice(0, 4);
 
@@ -56,7 +90,7 @@ export function Header({ locale }: { locale: Locale }) {
    * получают рабочий адрес, а не битый. Если перевода у страницы нет,
    * hreflang отсутствует и мы там же и остаёмся.
    */
-  const otherHome = `/${other}`;
+  const otherHome = `/${other}/`;
 
   const switchLanguage = (event: React.MouseEvent<HTMLAnchorElement>) => {
     /**
@@ -101,6 +135,7 @@ export function Header({ locale }: { locale: Locale }) {
               type="button"
               onClick={() => setMenu((v) => !v)}
               aria-expanded={menu}
+              aria-controls="topics-menu"
               className="flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-semibold text-[var(--ink-soft)] transition-colors hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
             >
               {tr("section_categories")}
@@ -110,7 +145,7 @@ export function Header({ locale }: { locale: Locale }) {
             </button>
 
             {menu && (
-              <div className="absolute left-0 top-full w-[34rem] pt-2">
+              <div id="topics-menu" className="absolute left-0 top-full w-[34rem] pt-2">
                 <div className="card animate-rise grid grid-cols-2 gap-1 p-2.5">
                   {CATEGORIES.map((c) => (
                     <Link
@@ -164,7 +199,7 @@ export function Header({ locale }: { locale: Locale }) {
           <Link
             href={localePath(locale, "/search")}
             aria-label={tr("nav_search")}
-            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] text-[var(--ink-soft)] transition-colors hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
+            className="grid h-11 w-11 place-items-center rounded-full border border-[var(--line)] text-[var(--ink-soft)] transition-colors hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
           >
             <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" aria-hidden="true">
               <circle cx="11" cy="11" r="6.4" stroke="currentColor" strokeWidth="1.8" />
@@ -184,11 +219,13 @@ export function Header({ locale }: { locale: Locale }) {
           </a>
 
           <button
+            ref={burgerRef}
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
+            aria-controls="mobile-menu"
             aria-label={tr("a11y_menu")}
-            className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] text-[var(--ink)] xl:hidden"
+            className="grid h-11 w-11 place-items-center rounded-full border border-[var(--line)] text-[var(--ink)] xl:hidden"
           >
             <svg viewBox="0 0 24 24" className="h-[18px] w-[18px]" fill="none" aria-hidden="true">
               {open ? (
@@ -202,7 +239,7 @@ export function Header({ locale }: { locale: Locale }) {
       </div>
 
       {open && (
-        <div className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-[var(--line)] bg-[var(--paper)] px-5 py-6 xl:hidden">
+        <div id="mobile-menu" ref={panelRef} className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-[var(--line)] bg-[var(--paper)] px-5 py-6 xl:hidden">
           <div className="grid gap-2">
             {CATEGORIES.map((c) => (
               <Link

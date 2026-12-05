@@ -71,7 +71,7 @@ export function ShareBar({
           data-track="share"
           data-track-target={s.name}
           {...toolAttr}
-          className="rounded-full border border-[var(--line)] px-3 py-1.5 text-[0.8rem] font-semibold text-[var(--ink-soft)] transition-colors hover:border-[var(--brand)] hover:text-[var(--brand-strong)]"
+          className="inline-flex min-h-11 items-center rounded-full border border-[var(--line)] px-3.5 py-1.5 text-[0.8rem] font-semibold text-[var(--ink-soft)] transition-colors hover:border-[var(--brand)] hover:text-[var(--brand-strong)]"
         >
           {s.name}
         </a>
@@ -82,7 +82,7 @@ export function ShareBar({
         data-track="share"
         data-track-target="copy_link"
         {...toolAttr}
-        className="rounded-full border border-[var(--line)] px-3 py-1.5 text-[0.8rem] font-semibold text-[var(--ink-soft)] transition-colors hover:border-[var(--brand)] hover:text-[var(--brand-strong)]"
+        className="inline-flex min-h-11 items-center rounded-full border border-[var(--line)] px-3.5 py-1.5 text-[0.8rem] font-semibold text-[var(--ink-soft)] transition-colors hover:border-[var(--brand)] hover:text-[var(--brand-strong)]"
       >
         {copied ? tr("copied") : tr("copy_link")}
       </button>

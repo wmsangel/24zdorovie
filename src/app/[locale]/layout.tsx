@@ -105,6 +105,9 @@ export async function generateMetadata({
     },
     // Оба вебмастера продублированы мета-тегом — файлы в /public как таковые
     // остаются, но одного их наличия мало (см. GOOGLE_VERIFICATION выше).
+    // Проверка AdSense «Фрагмент кода» читает статический <head>: рядом с загрузчиком
+    // нужна meta с ca-pub (ads.txt остаётся с pub- без «ca-»).
+    other: ADS.adsense.client ? { "google-adsense-account": `ca-${ADS.adsense.client.replace(/^ca-/, "")}` } : {},
     verification: {
       yandex: YANDEX_VERIFICATION,
       ...(GOOGLE_VERIFICATION ? { google: GOOGLE_VERIFICATION } : {}),

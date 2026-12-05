@@ -50,7 +50,7 @@ export function ThemeToggle({ locale }: { locale: Locale }) {
     <button
       type="button"
       onClick={toggle}
-      className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] text-[var(--ink-soft)] transition-colors hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
+      className="grid h-11 w-11 place-items-center rounded-full border border-[var(--line)] text-[var(--ink-soft)] transition-colors hover:bg-[var(--surface-2)] hover:text-[var(--ink)]"
       aria-label={t(locale, theme === "dark" ? "a11y_theme_light" : "a11y_theme_dark")}
     >
       {theme === "dark" ? (
