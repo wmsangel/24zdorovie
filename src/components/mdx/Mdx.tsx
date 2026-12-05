@@ -18,6 +18,7 @@ import { FindriscCalculator } from "../tools/FindriscCalculator";
 import { Phq9Calculator } from "../tools/Phq9Calculator";
 import { Gad7Calculator } from "../tools/Gad7Calculator";
 import { HeartRateZonesCalculator } from "../tools/HeartRateZonesCalculator";
+import { HomaCalculator } from "../tools/HomaCalculator";
 import { IdealWeightCalculator } from "../tools/IdealWeightCalculator";
 import { OneRepMaxCalculator } from "../tools/OneRepMaxCalculator";
 import { OvulationCalculator } from "../tools/OvulationCalculator";
@@ -86,6 +87,7 @@ const components = {
   VitaminDCalculator,
   VitaminDUnitConverter,
   IuConverter,
+  HomaCalculator,
   OvulationCalculator,
   ProteinCalculator,
   FiberCalculator,

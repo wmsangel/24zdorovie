@@ -555,6 +555,31 @@ export const TOOLS: Tool[] = [
     },
   },
   {
+    slug: "homa-ir-calculator",
+    emoji: "🧪",
+    category: "weight",
+    name: {
+      ru: "Калькулятор HOMA-IR",
+      en: "HOMA-IR Calculator",
+    },
+    tagline: {
+      ru: "Индекс инсулинорезистентности по глюкозе и инсулину натощак: формула Matthews, единицы ммоль/л и мг/дл — пересчёт, не диагноз",
+      en: "Insulin resistance index from fasting glucose and insulin: Matthews formula, mmol/L and mg/dL — a calculation, not a diagnosis",
+    },
+    related: {
+      ru: [
+        "/weight/insulinorezistentnost",
+        "/weight/vistseralnyy-zhir",
+        "/longevity/chekap-po-vozrastam",
+      ],
+      en: [
+        "/weight/insulin-resistance",
+        "/weight/visceral-fat",
+        "/longevity/health-checkups-by-age",
+      ],
+    },
+  },
+  {
     slug: "fiber-calculator",
     emoji: "🌾",
     category: "gut",
