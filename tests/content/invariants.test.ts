@@ -229,8 +229,8 @@ describe("MDX link hygiene", () => {
     expect(bad).toEqual([]);
   });
 
-  // DEFECT: 18 внутренних markdown-ссылок без завершающего слэша (308 на проде).
-  it.skip("internal /ru/ and /en/ markdown links end with slash (except anchors/files)", () => {
+  // Было 18 ссылок без слэша (308 на проде); исправлены 05.12.2026 — теперь регрессионная проверка.
+  it("internal /ru/ and /en/ markdown links end with slash (except anchors/files)", () => {
     const bad: string[] = [];
     const re = /\]\((\/(?:ru|en)\/[^)#\s]+?)(#[^)]*)?\)/g;
     for (const p of all) {
@@ -245,21 +245,5 @@ describe("MDX link hygiene", () => {
       }
     }
     expect(bad).toEqual([]);
-  });
-
-  it("counts internal links missing trailing slash (known defects)", () => {
-    const bad: string[] = [];
-    const re = /\]\((\/(?:ru|en)\/[^)#\s]+?)(#[^)]*)?\)/g;
-    for (const p of all) {
-      const text = readFileSync(p, "utf8");
-      let m: RegExpExecArray | null;
-      while ((m = re.exec(text))) {
-        const path = m[1];
-        if (/\.[a-z0-9]{2,8}$/i.test(path)) continue;
-        if (!path.endsWith("/")) bad.push(`${relative(ROOT, p)}: ${path}`);
-      }
-    }
-    expect(bad.length).toBeGreaterThan(0);
-    expect(bad.length).toBe(18);
   });
 });
