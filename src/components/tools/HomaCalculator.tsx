@@ -205,7 +205,7 @@ export function HomaCalculator({ locale = "ru" }: { locale?: Locale }) {
         <p className="mt-5 text-[0.85rem] leading-relaxed text-[var(--ink-soft)]">{c.fasting}</p>
         <p className="mt-3 text-[0.8rem] leading-relaxed text-[var(--ink-faint)]">{c.disclaimer}</p>
         <p className="mt-2 text-[0.75rem] tabular-nums text-[var(--ink-faint)]">
-          1 mmol/L ≈ {fmt(MGDL_PER_MMOL, 3)} mg/dL · 1 µIU/mL = {fmt(PMOL_PER_MICROIU, 3)} pmol/L
+          1 mmol/L ≈ {MGDL_PER_MMOL} mg/dL · 1 µIU/mL = {PMOL_PER_MICROIU} pmol/L
         </p>
       </div>
     </section>
