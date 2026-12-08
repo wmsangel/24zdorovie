@@ -15,6 +15,7 @@
 | `share` | `ShareBar.tsx` | `target`, `tool` | клик по кнопке «поделиться» или «копировать ссылку» |
 | `house_ad_click` | `AdSlot.tsx` | `ad`, `placement` | клик по кросс-промо сети (только на главной) |
 | `spotlight_click`, `internal_link` | `Spotlight`, `ReadAlso` | цель | переходы по внутренним блокам |
+| `newsletter_submit` | `Newsletter.tsx` | `placement`, `locale` | отправлена форма подписки (поля не читаются) |
 | `support_fab`, `support_github`, `support_telegram` | виджет поддержки | — | открытие и клики виджета |
 
 ## Правила

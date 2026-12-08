@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/gen-partners.mjs && node scripts/gen-og.mjs && node scripts/gen-lead-magnet.mjs && next build",
+    "build": "node scripts/gen-partners.mjs && node scripts/gen-og.mjs && node scripts/gen-lead-magnet.mjs && next build && node scripts/check-placeholders.mjs",
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",

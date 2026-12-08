@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import Link from "next/link";
 import { SITE, type Locale } from "@/config/site";
 import { translator } from "@/lib/i18n";
+import { track } from "@/lib/track";
 
 /**
  * Подписка на email-дайджест через MailerLite (встраиваемая форма).
@@ -54,7 +55,12 @@ export function Newsletter({
   if (!account || !formCode) return null;
 
   // Форма MailerLite самодостаточна (свои заголовок/поля/кнопка/согласие).
-  const embed = <div className="ml-embedded" data-form={formCode} />;
+  // Ловим только факт отправки формы: адрес и прочие поля не читаются.
+  const embed = (
+    <div onSubmitCapture={() => track("newsletter_submit", { placement: variant, locale })}>
+      <div className="ml-embedded" data-form={formCode} />
+    </div>
+  );
 
   // Подпись хранит и отправляет письма MailerLite — ссылка на privacy у самой формы.
   const privacyNote = (
