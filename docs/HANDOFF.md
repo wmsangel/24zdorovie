@@ -1,0 +1,23 @@
+# HANDOFF — 24zdorovie.com (обновлено 08.12.2026)
+
+## Где что
+- Прод: https://24zdorovie.com, Cloudflare Pages. Репозиторий `main`, он же бэкап в GitHub.
+- Деплой: `cd /Users/igorzagorodnyi/Sites/izn.health && npm run deploy > /tmp/izn-health-deploy.log 2>&1; echo $?` (одной строкой, без добавок).
+- После сборки откатить `public/downloads/*.pdf` (`git checkout -- public/downloads`).
+- План: `docs/WEEK-PLAN.md`; события: `docs/events.md`; ТЗ по контенту: `AGENTS.md`.
+
+## Проверки
+- `npx tsc --noEmit`, `npx vitest run`, `npm run lint`, `npm run build` — по коду возврата.
+- Сборка заканчивается `scripts/check-placeholders.mjs`: заглушка в видимом тексте роняет её.
+- `tests/content/sources.test.ts`: у каждого материала есть источники и дата.
+- GitHub Actions нет: «CI» здесь — тесты и сборка перед деплоем.
+
+## Состояние на 08.12
+- Сайт собирается без заглушек (1309 страниц); 13 мёртвых источников заменены.
+- Партнёрские метки подтверждены в кабинетах: Admitad (05.12), Indoleads p1 (08.12); Amazon ascsubtag виден в адресе клика.
+- Платный PDF не делаем: бесплатный чек-лист не скачали ни разу с 08.11.
+
+## На потом
+- Источники без года в названии у 13 материалов (в основном фактшиты NIH ODS) — дата есть на самой странице.
+- Живость ссылок источников проверялась разово (08.12); cdc.gov и ods.od.nih.gov отвечают скриптам 403, это не поломка.
+- Замеры по срокам — в плане.
