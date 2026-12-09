@@ -1,4 +1,4 @@
-# HANDOFF — 24zdorovie.com (обновлено 08.12.2026)
+# HANDOFF — 24zdorovie.com (обновлено 09.12.2026)
 
 ## Где что
 - Прод: https://24zdorovie.com, Cloudflare Pages. Репозиторий `main`, он же бэкап в GitHub.
@@ -9,6 +9,7 @@
 ## Проверки
 - `npx tsc --noEmit`, `npx vitest run`, `npm run lint`, `npm run build` — по коду возврата.
 - Сборка заканчивается `scripts/check-placeholders.mjs`: заглушка в видимом тексте роняет её.
+- `tests/content/snippets.test.ts`: title ≤66, description ≤200 (09.12 поправлено 8 заголовков и 31 описание; ещё ~130 описаний между 161 и 185 знаков — Google их обрезает сам, трогать по мере правок статей).
 - `tests/content/sources.test.ts`: у каждого материала есть источники и дата.
 - GitHub Actions нет: «CI» здесь — тесты и сборка перед деплоем.
 
