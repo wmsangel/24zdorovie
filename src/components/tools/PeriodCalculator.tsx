@@ -167,7 +167,7 @@ export function PeriodCalculator({ locale = "ru" }: { locale?: Locale }) {
 
       {/* Результат */}
       {result ? (
-        <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+        <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
           <p className={label}>{c.nextTitle}</p>
           <p className="mt-2 font-display text-[2rem] font-semibold leading-none text-[var(--accent)] md:text-[2.4rem]">
             {fmtWeekday(result.next, locale)}, {fmtLong(result.next, locale, result.refYear)}

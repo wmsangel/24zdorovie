@@ -196,7 +196,7 @@ export function BloodUnitConverter({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* Результат и контекст */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         <p className="font-display text-[1.35rem] font-semibold leading-snug text-[var(--accent)]">
           {siStr || "—"} {analyte.siUnit[locale]} {c.equals} {convStr || "—"}{" "}
           {analyte.convUnit[locale]}

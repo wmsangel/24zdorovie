@@ -142,7 +142,7 @@ export function IuConverter({ locale = "ru" }: { locale?: Locale }) {
         </div>
       </div>
 
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         <p className="text-[0.78rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]">{c.result}</p>
         <div className="mt-2 grid gap-2 sm:grid-cols-3">
           {order.map((u) => (

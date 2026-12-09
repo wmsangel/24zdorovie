@@ -586,7 +586,7 @@ export function CalorieMacroCalculator({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* ── Результат ────────────────────────────────────────── */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         <p className={LABEL}>{c.resultTitle}</p>
         <div className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <span className="font-display text-[2.75rem] font-semibold leading-none tabular-nums text-[var(--accent)]">

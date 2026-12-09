@@ -178,7 +178,7 @@ export function DueDateCalculator({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* Результат */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         {!r ? (
           <p className="text-[0.98rem] leading-relaxed text-[var(--ink-soft)]">{c.pickHint}</p>
         ) : (

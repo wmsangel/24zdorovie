@@ -180,7 +180,7 @@ export function SymptomChecker({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* ── Результат ────────────────────────────────────────── */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         {reds.length > 0 && (
           <div className="mb-6 rounded-xl border border-[#dc2626] bg-[#fdecec] p-4">
             <p className="font-semibold text-[#b31212]">⚠️ {c.redTitle}</p>

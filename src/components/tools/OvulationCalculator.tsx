@@ -521,7 +521,7 @@ export function OvulationCalculator({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* ── Результат ────────────────────────────────────────── */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         {!r ? (
           <p className="text-[0.95rem] text-[var(--ink-soft)]">{c.empty}</p>
         ) : (

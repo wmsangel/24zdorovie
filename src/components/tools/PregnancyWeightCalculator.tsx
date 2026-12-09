@@ -130,7 +130,7 @@ export function PregnancyWeightCalculator({ locale = "ru" }: { locale?: Locale }
       </div>
 
       {/* Результат */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         <p className="text-[0.9rem] text-[var(--ink-soft)]">
           {c.bmiLabel}:{" "}
           <span className="font-semibold text-[var(--ink)]">{valid ? nf(r.bmi) : "—"}</span>

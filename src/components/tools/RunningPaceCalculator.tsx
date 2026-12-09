@@ -120,7 +120,7 @@ export function RunningPaceCalculator({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* Темп и скорость */}
-      <div className="grid grid-cols-2 border-t border-[var(--line)] bg-[var(--accent-tint)]">
+      <div className="grid grid-cols-2 border-t border-[var(--line)] bg-[var(--accent-tint)]" aria-live="polite">
         <div className="border-r border-[var(--line)] p-5 md:p-7">
           <p className={label}>{c.pace}</p>
           <p className="mt-2 font-display text-[2.4rem] font-semibold leading-none tabular-nums text-[var(--accent)]">

@@ -368,7 +368,7 @@ export function HeartRateZonesCalculator({ locale = "ru" }: { locale?: Locale })
       </div>
 
       {/* ── Результат ────────────────────────────────────────── */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         <div className="grid gap-4 sm:grid-cols-3">
           <div>
             <p className="text-[0.78rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]">

@@ -282,7 +282,7 @@ export function SleepCycleCalculator({ locale = "ru" }: { locale?: Locale }) {
       </div>
 
       {/* ── Результат ────────────────────────────────────────── */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         <p className="text-[0.78rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]">
           {mode === "wake" ? c.resultWake : c.resultBed}
         </p>

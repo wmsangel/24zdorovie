@@ -203,7 +203,7 @@ export function Gad7Calculator({ locale = "ru" }: { locale?: Locale }) {
       </ol>
 
       {/* ── Результат ────────────────────────────────────────── */}
-      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7">
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
         {!result ? (
           <p className="text-[var(--ink-soft)]">{c.unanswered}</p>
         ) : (
