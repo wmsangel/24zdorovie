@@ -5,6 +5,7 @@ import { TOOLS } from "@/config/tools";
 import { localePath, translator } from "@/lib/i18n";
 import { Logo } from "./Logo";
 import { Newsletter } from "./Newsletter";
+import { PrivacyChoices } from "./PrivacyChoices";
 
 export function Footer({ locale }: { locale: Locale }) {
   const tr = translator(locale);
@@ -158,6 +159,9 @@ export function Footer({ locale }: { locale: Locale }) {
             </a>
           </p>
           <p className="max-w-xl sm:text-right">{tr("disclaimer_text")}</p>
+        </div>
+        <div className="mt-4 text-[0.82rem] text-[var(--ink-faint)]">
+          <PrivacyChoices locale={locale} />
         </div>
       </div>
     </footer>

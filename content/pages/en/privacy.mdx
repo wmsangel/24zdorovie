@@ -53,7 +53,9 @@ The 24zdorovie.com website and the 24zdorovie editorial team. For any question a
 
 **In the EEA, the UK and Switzerland** analytics and advertising cookies are denied by default (Google Consent Mode): GA4 and AdSense run cookieless there, and Yandex Metrica is not loaded in those regions at all. The region is determined from the request country (Cloudflare); if it cannot be determined, no cookies are set either. That is why there is no separate consent banner.
 
-Analytics and advertising cookies can be switched off in your browser settings or with an ad blocker. This does not affect reading — all content stays available.
+**Everywhere else** analytics and advertising run from the first page view, without waiting for a banner, unless you opt out. Two ways to opt out, both honoured on every page: the Global Privacy Control signal sent by your browser (treated as a refusal automatically), and the “Analytics and ad cookies” switch at the bottom of every page, which you can change at any time. When you turn them off, Google Analytics and AdSense are set to denied (Consent Mode) and Yandex Metrica is not loaded. The choice is stored only in `localStorage` of your browser (key `24zdorovie-consent`).
+
+Analytics and advertising cookies can also be switched off in your browser settings or with an ad blocker. This does not affect reading — all content stays available.
 
 ## Third-party services
 

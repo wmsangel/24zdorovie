@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Manrope } from "next/font/google";
 import { notFound } from "next/navigation";
 import { Analytics } from "@/components/Analytics";
+import { consentInitScript } from "@/lib/consent";
 import { TrackClicks } from "@/components/TrackClicks";
 import { NewYearDecor } from "@/components/NewYearDecor";
 import { Header } from "@/components/Header";
@@ -11,7 +12,7 @@ import { SupportFab } from "@/components/SupportFab";
 import { JsonLd } from "@/components/JsonLd";
 import { themeScript } from "@/components/ThemeToggle";
 import { ADS } from "@/config/ads";
-import { CONSENT_REQUIRED_REGIONS, LOCALES, SITE, SITE_META, type Locale } from "@/config/site";
+import { LOCALES, SITE, SITE_META, type Locale } from "@/config/site";
 import { isLocale } from "@/lib/i18n";
 import { absolute, organizationLd, websiteLd } from "@/lib/seo";
 import "../globals.css";
@@ -181,12 +182,13 @@ export default async function LocaleLayout({
           асинхронный adsbygoogle успеет загрузиться и исполниться.
           Глобально хранилище разрешено; для ЕЭЗ, Великобритании и Швейцарии
           (CONSENT_REQUIRED_REGIONS) — denied по region-параметру: реклама и
-          аналитика работают там без cookies, поэтому баннер не нужен.
+          аналитика работают там без cookies, поэтому баннер не нужен. GPC и
+          отказ посетителя (переключатель в футере) уважаются везде: src/lib/consent.ts.
           Человекочитаемое описание — на странице privacy, держать синхронно.
         */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',region:${JSON.stringify([...CONSENT_REQUIRED_REGIONS])}});`,
+            __html: consentInitScript(),
           }}
         />
         <a

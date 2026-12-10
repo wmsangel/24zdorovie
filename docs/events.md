@@ -16,6 +16,7 @@
 | `house_ad_click` | `AdSlot.tsx` | `ad`, `placement` | клик по кросс-промо сети (только на главной) |
 | `spotlight_click`, `internal_link` | `Spotlight`, `ReadAlso` | цель | переходы по внутренним блокам |
 | `newsletter_submit` | `Newsletter.tsx` | `placement`, `locale` | отправлена форма подписки (поля не читаются) |
+| `consent_choice` | `PrivacyChoices.tsx` | `state` (`granted`/`denied`) | посетитель переключил аналитику и рекламные cookies в футере (только маячок и GA4 по текущему согласию) |
 | `support_fab`, `support_github`, `support_telegram` | виджет поддержки | — | открытие и клики виджета |
 
 ## Правила

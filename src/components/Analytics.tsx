@@ -1,5 +1,6 @@
 import Script from "next/script";
 import { SITE, PROD_HOST, CONSENT_REQUIRED_REGIONS } from "@/config/site";
+import { CONSENT_KEY } from "@/lib/consent";
 
 /**
  * Загрузка счётчиков. Три вещи решаются здесь, до того как уйдёт хоть один хит:
@@ -14,7 +15,8 @@ import { SITE, PROD_HOST, CONSENT_REQUIRED_REGIONS } from "@/config/site";
  *      не нужен. Здесь только gtag('config') после дефолтов.
  *   3. Яндекс.Метрика. Region-параметра у неё нет, поэтому страну спрашиваем
  *      у Cloudflare (`/cdn-cgi/trace`) и в ЕЭЗ/UK/CH не грузим её вовсе.
- *      Не ответил или страна неизвестна — тоже не грузим.
+ *      Не ответил или страна неизвестна — тоже не грузим. GPC и отказ из
+ *      переключателя в футере (CONSENT_KEY) не грузят её нигде.
  *
  * Описание для людей — на странице privacy, держать синхронно.
  * Загрузчик AdSense живёт в <head> (layout.tsx) и слушает те же consent-дефолты.
@@ -47,6 +49,7 @@ ${
       ? `  var ymId = ${Number(yandexMetrikaId)};
   var consentRegions = ${JSON.stringify([...CONSENT_REQUIRED_REGIONS])};
   function loc0(){ var u = new URL(location.href); ['q','s','query','search'].forEach(function(k){ u.searchParams.delete(k); }); return u.toString(); }
+  var optOut = navigator.globalPrivacyControl === true; try { optOut = optOut || localStorage.getItem(${JSON.stringify(CONSENT_KEY)}) === 'denied'; } catch(e) {}
   function startMetrika(){
     window.ym = window.ym || function(){(window.ym.a = window.ym.a || []).push(arguments)};
     window.ym.l = +new Date();
@@ -58,7 +61,7 @@ ${
   }
   fetch('/cdn-cgi/trace', {credentials:'omit'})
     .then(function(r){return r.text()})
-    .then(function(txt){ var m = /(?:^|\\n)loc=([A-Z]{2})/.exec(txt); if (m && consentRegions.indexOf(m[1]) === -1) startMetrika(); })
+    .then(function(txt){ var m = /(?:^|\\n)loc=([A-Z]{2})/.exec(txt); if (!optOut && m && consentRegions.indexOf(m[1]) === -1) startMetrika(); })
     .catch(function(){});
 `
       : ""
