@@ -23,6 +23,13 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import { fetchWithRetry } from "./tg-net.mjs";
+
+// Метка времени в каждой строке лога: по ней видно, в какой день и запуск что случилось.
+for (const m of ["log", "error"]) {
+  const orig = console[m].bind(console);
+  console[m] = (...a) => orig(`${new Date().toISOString()}`, ...a);
+}
 
 const ROOT = process.cwd();
 const CONTENT_DIR = path.join(ROOT, "content");
@@ -300,11 +307,16 @@ function tokenFor(locale) {
 }
 
 async function callTelegram(method, payload, token) {
-  const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
+  // Повтор с паузой — только если запрос точно не дошёл (DNS/соединение), иначе будет дубль.
+  const res = await fetchWithRetry(
+    `https://api.telegram.org/bot${token}/${method}`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    },
+    { token },
+  );
   const body = await res.json();
 
   // Telegram просит подождать — единожды уступаем и повторяем
