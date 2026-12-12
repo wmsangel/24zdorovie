@@ -310,3 +310,19 @@ describe("onRequest other routes", () => {
     expect(await res.text()).toBe("ok-next");
   });
 });
+
+describe("старые обложки .jpg → .webp", () => {
+  it("нет файла (404) → 301 на .webp", async () => {
+    const res = await call("/covers/chickpea-vegetable-stew.jpg", undefined, () => new Response("nf", { status: 404 }));
+    expect(res.status).toBe(301);
+    expect(res.headers.get("Location")).toBe("/covers/chickpea-vegetable-stew.webp");
+  });
+  it("файл есть → отдаётся как есть", async () => {
+    const res = await call("/covers/a.jpg", undefined, () => new Response("img", { status: 200 }));
+    expect(res.status).toBe(200);
+  });
+  it(".webp не трогаем", async () => {
+    const res = await call("/covers/a.webp", undefined, () => new Response("nf", { status: 404 }));
+    expect(res.status).toBe(404);
+  });
+});

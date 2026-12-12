@@ -183,6 +183,16 @@ export async function onRequest(context) {
     return redirect("https://24zdorovie.com" + url.pathname + url.search, 301);
   }
 
+  // 0b. Старые обложки .jpg/.jpeg/.png → .webp (обложки переведены в WebP 12.09;
+  //     Facebook и Google Images держат прежние адреса в кэше og:image и дают 404).
+  //     Сначала отдаём то, что есть; редирект только если файла нет.
+  const oldCover = p.match(/^\/covers\/([A-Za-z0-9._-]+)\.(?:jpe?g|png)$/i);
+  if (oldCover) {
+    const res = await next();
+    if (res.status !== 404) return res;
+    return redirect(`/covers/${oldCover[1]}.webp`, 301);
+  }
+
   // 1. Корень: выбор локали. Ответ индивидуален (кука/язык) — не кэшируем.
   if (p === "/") {
     const cookie = request.headers.get("Cookie") || "";
