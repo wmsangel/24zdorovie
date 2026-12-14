@@ -84,13 +84,27 @@ function goVerdict(request, url) {
   }
 
   // 5. `Sec-Fetch-User: ?1` приходит только после действия человека (клик, тап,
-  //    Enter), в том числе по ссылке с target="_blank".
-  if (h.get("sec-fetch-user") !== "?1") return "no-user-gesture";
+  //    Enter), в том числе по ссылке с target="_blank". WebKit (Safari и любые
+  //    браузеры на iOS) этот заголовок не шлёт вовсе, поэтому для него жест
+  //    доказывают свежий click-токен и переход со своей страницы (14.12).
+  if (!isWebKit(ua) && h.get("sec-fetch-user") !== "?1") return "no-user-gesture";
 
   // 6. Клик должен прийти со страницы самого сайта.
   if (!(site === "same-origin" || site === "same-site" || sameHost)) return "no-referer";
 
   return "click";
+}
+
+/**
+ * WebKit: все браузеры на iOS и Safari на других системах. Chromium тоже пишет
+ * «AppleWebKit», поэтому его отличаем по собственному маркеру; на iOS маркер не
+ * важен (CriOS, FxiOS, EdgiOS — тот же движок).
+ */
+function isWebKit(ua) {
+  return (
+    /AppleWebKit\//.test(ua) &&
+    (/\b(iPhone|iPad|iPod)\b/.test(ua) || !/\b(Chrome|Chromium|Edg|OPR|SamsungBrowser)\//.test(ua))
+  );
 }
 
 /** Версия браузера старше той, с которой он шлёт Sec-Fetch-*. */

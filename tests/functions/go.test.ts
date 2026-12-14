@@ -326,3 +326,41 @@ describe("старые обложки .jpg → .webp", () => {
     expect(res.status).toBe(404);
   });
 });
+
+// 14.12: WebKit не шлёт Sec-Fetch-User вовсе — живые клики с iPhone и Mac Safari получали 204.
+describe("/go WebKit без Sec-Fetch-User", () => {
+  const WEBKIT: Record<string, string> = {
+    "Safari macOS": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15",
+    "Safari iOS": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1",
+    "Chrome iOS": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/123.0 Mobile/15E148 Safari/604.1",
+    "Firefox iPad": "Mozilla/5.0 (iPad; CPU OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) FxiOS/124.0 Mobile/15E148 Safari/605.1.15",
+  };
+  const headers = (ua: string, extra: Record<string, string> = {}) => {
+    const h = clickHeaders({ "user-agent": ua, ...extra }) as Record<string, string>;
+    delete h["sec-fetch-user"];
+    return h;
+  };
+
+  for (const [name, ua] of Object.entries(WEBKIT)) {
+    it(`${name}: same-origin и свежий токен → 302`, async () => {
+      stubFetch();
+      const res = await call(goUrl("amazon-B08N5WRWNW", "en_x"), headers(ua));
+      expect(res.status).toBe(302);
+      expect(reports[0]?.outcome).toBe("click");
+    });
+  }
+
+  it("чужой сайт (cross-site, без своего Referer) → 204 no-referer", async () => {
+    stubFetch();
+    const res = await call(goUrl("amazon-B08N5WRWNW", "en_x"), headers(WEBKIT["Safari iOS"], { "sec-fetch-site": "cross-site", referer: "https://example.com/" }));
+    expect(res.status).toBe(204);
+    expect(reports[0]?.outcome).toBe("no-referer");
+  });
+
+  it("без токена → 204 no-token", async () => {
+    stubFetch();
+    const res = await call("/go/amazon-B08N5WRWNW?s=en_x", headers(WEBKIT["Safari iOS"]));
+    expect(res.status).toBe(204);
+    expect(reports[0]?.outcome).toBe("no-token");
+  });
+});
