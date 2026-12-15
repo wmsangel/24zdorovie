@@ -19,12 +19,27 @@
  *   node scripts/deploy-pages.mjs --skip-build
  *   node scripts/deploy-pages.mjs --no-indexnow
  */
-import { execSync } from "node:child_process";
+import { execSync, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import os from "node:os";
 import { submitToIndexNow } from "./indexnow.mjs";
+
+// Оболочка по умолчанию на этой машине — Node 16, а Next требует 20+. Чтобы
+// «чистая» команда деплоя работала без nvm use, перезапускаемся на Node 22 из nvm.
+if (Number(process.versions.node.split(".")[0]) < 20) {
+  const dir = path.join(os.homedir(), ".nvm/versions/node");
+  const v22 = fs.existsSync(dir) && fs.readdirSync(dir).filter((v) => v.startsWith("v22.")).sort().pop();
+  if (!v22) throw new Error("Нужен Node 20+: установите Node 22 (nvm install 22)");
+  const bin = path.join(dir, v22, "bin");
+  const res = spawnSync(path.join(bin, "node"), process.argv.slice(1), {
+    stdio: "inherit",
+    env: { ...process.env, PATH: `${bin}${path.delimiter}${process.env.PATH}` },
+  });
+  process.exit(res.status ?? 1);
+}
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = path.join(ROOT, "out");
