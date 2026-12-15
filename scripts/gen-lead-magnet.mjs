@@ -79,7 +79,7 @@ const T = {
     listNote: "Цифры «до N лет» — потенциальный разрыв между худшим и лучшим вариантом по данным крупных исследований. Это те же веса, что в нашем калькуляторе биовозраста.",
     habits: [
       { t: "Не курите — а если курите, бросьте", a: "Отказ возвращает почти всё, особенно до 40 лет.", y: "до 7 лет", s: "Jha, NEJM 2013" },
-      { t: "Двигайтесь: 150 минут в неделю", a: "≈22,5 МЕТ-часа — быстрая ходьба, вело, плавание.", y: "до 4,5 года", s: "Moore, PLoS Med 2012" },
+      { t: "Двигайтесь: от 150 минут в неделю", a: "Максимум выигрыша — от 450 минут быстрой ходьбы (≈22,5 МЕТ-часа).", y: "до 4,5 года", s: "Moore, PLoS Med 2012" },
       { t: "Держите вес в здоровом диапазоне", a: "ИМТ 18,5–25; талия < 94 см (муж.) / 80 см (жен.).", y: "до 8 лет", s: "PSC, Lancet 2009" },
       { t: "Сведите алкоголь к минимуму", a: "Чем меньше, тем лучше; ориентир < 100 г спирта в неделю.", y: "до 4,5 года", s: "Wood, Lancet 2018" },
       { t: "Ешьте цельную еду, меньше ультраобработки", a: "Овощи, бобовые, цельные злаки, орехи, рыба.", y: "до 3 лет", s: "Fadnes, 2022" },
@@ -118,7 +118,7 @@ const T = {
     listNote: "The “up to N years” figures are the potential gap between the worst and best option in large cohort studies. They are the same weights used in our biological age calculator.",
     habits: [
       { t: "Don’t smoke — and if you do, quit", a: "Quitting gives back almost everything, especially before 40.", y: "up to 7 yrs", s: "Jha, NEJM 2013" },
-      { t: "Move: 150 minutes a week", a: "≈22.5 MET-hours — brisk walking, cycling, swimming.", y: "up to 4.5 yrs", s: "Moore, PLoS Med 2012" },
+      { t: "Move: 150+ minutes a week", a: "The largest gain was at 450+ minutes of brisk walking (≈22.5 MET-hours).", y: "up to 4.5 yrs", s: "Moore, PLoS Med 2012" },
       { t: "Keep weight in a healthy range", a: "BMI 18.5–25; waist < 94 cm (men) / 80 cm (women).", y: "up to 8 yrs", s: "PSC, Lancet 2009" },
       { t: "Keep alcohol to a minimum", a: "Less is better; aim for < 100 g pure alcohol per week.", y: "up to 4.5 yrs", s: "Wood, Lancet 2018" },
       { t: "Eat whole food, less ultra-processed", a: "Vegetables, legumes, whole grains, nuts, fish.", y: "up to 3 yrs", s: "Fadnes, 2022" },

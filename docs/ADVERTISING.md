@@ -139,8 +139,8 @@ foldout (foldoutkit.com), foundaday, ocrsnip, **bilimjol**, **prodom-expert**,
 
 | Донор (наша статья) | → Цель (сеть) | Анкор |
 |---|---|---|
-| `ru/sleep/gigiena-sna` (п. «Свет») | prodom-expert.ru (карниз/шторы) | «как подобрать карниз под плотные шторы» |
-| `ru/sleep/gigiena-sna` (п. «Шум») | prodom-expert.ru (акустические панели) | «акустические панели на стену» |
+| `ru/sleep/gigiena-sna` (п. «Свет») | prodom-expert.com (карниз/шторы) | «как подобрать карниз под плотные шторы» |
+| `ru/sleep/gigiena-sna` (п. «Шум») | prodom-expert.com (акустические панели) | «акустические панели на стену» |
 
 - **calclumen** — контекстно НЕ линкуем (их health-калькуляторы дублируют наши →
   конкурент); только house-ad.

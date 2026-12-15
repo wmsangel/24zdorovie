@@ -364,7 +364,7 @@ export const HOUSE_ADS_INVENTORY: HouseAd[] = [
   },
   {
     id: "prodom-expert",
-    href: "https://prodom-expert.ru/",
+    href: "https://prodom-expert.com/",
     emoji: "🏠",
     accent: "#d97706",
     locales: ["ru"],

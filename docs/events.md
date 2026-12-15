@@ -6,7 +6,7 @@
 |---|---|---|---|
 | `tool_opened` | `tools/[tool]/page.tsx` (`TrackView`) | `tool` | открыта страница инструмента |
 | `tool_used` | `components/ToolUsed.tsx` | `tool`, `action` (`input`/`click`) | первое действие в виджете, один раз на открытие |
-| `tool_result` | `lib/use-tool-result.ts` | `tool` | тест-опросник дошёл до результата (PHQ-9, GAD-7, выгорание, FINDRISC) |
+| `tool_result` | `lib/use-tool-result.ts` (опросники), `components/ToolUsed.tsx` (калькуляторы) | `tool` | тест пройден (PHQ-9, GAD-7, выгорание, FINDRISC) или у калькулятора после действия человека в блоке результата есть число |
 | `affiliate_click` | `data-track` у ProductCard, OfferBlock, AdSlot, AmazonPicks | `offer`, `network`, `placement` | настоящий клик по партнёрской ссылке |
 | `go_hit` | `functions/_middleware.js` (серверный отчёт) | `outcome`, `network`, `item` | каждый заход на `/go/…`: `click`, `no-token`, `no-user-gesture`, `bot-ua`, `prefetch`, `unknown-id` |
 | `outbound_click` | `TrackClicks.tsx`, подпись в подвале | `host` | внешняя ссылка без своей метки |
