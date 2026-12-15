@@ -103,7 +103,7 @@ const DICT = {
     pagination_next: "Дальше",
     pagination_page: "Страница",
     pagination_of: "из",
-    empty_category: "Здесь скоро появятся материалы.",
+    empty_category: "В этом разделе статей нет.",
   },
   en: {
     nav_home: "Home",
@@ -197,7 +197,7 @@ const DICT = {
     pagination_next: "Next",
     pagination_page: "Page",
     pagination_of: "of",
-    empty_category: "Articles are coming soon.",
+    empty_category: "There are no articles in this section.",
   },
 } as const;
 

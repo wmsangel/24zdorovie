@@ -43,6 +43,12 @@
 - Safari и все браузеры iOS не шлют `Sec-Fetch-User`; гейт в `functions/_middleware.js` требовал `?1` и отвечал 204 на живой клик. Теперь для WebKit (`isWebKit`) заголовок не требуется: жест подтверждают click-токен и Sec-Fetch-Site/Referer своего хоста; Chromium и Firefox по-прежнему обязаны `?1`. Service worker на сайте нет.
 - Проверять гейт curl-ом, не Node `fetch`: undici подменяет `Sec-Fetch-Mode` на `cors`.
 
+## Ритм 15.12
+
+- События: `tool_result` теперь и у калькуляторов (`ToolUsed`: после действия человека в `aria-live` есть число; опросники шлют сами). Воронка 7 дн. по маячку почти целиком — один повторяющийся клиент на ru/biological-age-calculator (IT, iPhone, 4 захода в день), выводы по потерям делать рано.
+- HIIT EN: раздел «HIIT vs step aerobics» (Compendium 2024, METs). Статьи о биовозрасте: пункты чек-листа; prodom-expert.ru → .com.
+- Деплой: `scripts/deploy-pages.mjs` сам перезапускается на Node 22 из nvm (в оболочке по умолчанию Node 16).
+
 ## На потом
 - Доступность: aria-live у результатов всех 30 калькуляторов сделан 10.12 (тест `tests/content/tools-a11y.test.ts`). Из задачи аудита остались «отложить AdSense» и «тяжёлые RU-статьи».
 - Источники без года в названии у 13 материалов (в основном фактшиты NIH ODS) — дата есть на самой странице.
