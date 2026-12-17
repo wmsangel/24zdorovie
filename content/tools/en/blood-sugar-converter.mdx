@@ -1,0 +1,63 @@
+---
+title: "Blood Sugar Converter: mmol/L to mg/dL and HbA1c"
+description: "Convert blood glucose between mmol/L and mg/dL, and HbA1c between % and mmol/mol with average glucose. Free chart to download as PDF or PNG, sources included."
+updated: "2026-12-17"
+lede: "To convert blood sugar from mmol/L to mg/dL, multiply by 18.02; to go back, divide by 18.02. So 5.5 mmol/L is 99 mg/dL, 7.0 mmol/L is 126 mg/dL and 100 mg/dL is 5.5 mmol/L. HbA1c has its own two scales: 6.5% equals 48 mmol/mol, and it corresponds to an average glucose of about 140 mg/dL (7.8 mmol/L)."
+faq:
+  - q: "How do I convert blood sugar from mmol/L to mg/dL?"
+    a: "Multiply the mmol/L value by 18.02. Examples: 5.0 mmol/L = 90 mg/dL, 7.8 mmol/L = 141 mg/dL, 10.0 mmol/L = 180 mg/dL. The factor is the molar mass of glucose (180.16 g/mol) divided by 10."
+  - q: "How do I convert mg/dL to mmol/L?"
+    a: "Divide the mg/dL value by 18.02. Examples: 70 mg/dL = 3.9 mmol/L, 100 mg/dL = 5.5 mmol/L, 180 mg/dL = 10.0 mmol/L. A quick mental estimate is to divide by 18."
+  - q: "Why is the factor 18 for glucose but 38.67 for cholesterol?"
+    a: "Because mg/dL counts mass and mmol/L counts molecules, and the conversion depends on how heavy one molecule is. Glucose weighs 180.16 g/mol, cholesterol 386.7 g/mol, so cholesterol needs a larger factor. Never use the glucose factor for other tests."
+  - q: "How is HbA1c in % converted to mmol/mol?"
+    a: "mmol/mol = (HbA1c % − 2.15) × 10.929. For example 6.5% = 48 mmol/mol and 7.0% = 53 mmol/mol. The reverse is % = mmol/mol ÷ 10.929 + 2.15. The % scale is NGSP/DCCT; mmol/mol is the IFCC standard."
+  - q: "What is estimated average glucose (eAG)?"
+    a: "The average glucose over about three months that a given HbA1c corresponds to, from the ADAG study: eAG (mg/dL) = 28.7 × HbA1c − 46.7. An HbA1c of 7.0% gives 154 mg/dL (8.6 mmol/L). It is a population estimate, so it can differ from the average of your own meter readings."
+  - q: "Does this tell me if my blood sugar is normal?"
+    a: "No. The tool only converts units. Reference ranges depend on the lab, the time of the test (fasting or not) and your age and conditions, so compare the number with the range printed on your own lab report. For common reference values by marker see the general blood test unit converter."
+  - q: "Why do some countries use mg/dL and others mmol/L?"
+    a: "The US, Japan and a few others report glucose as mass per volume (mg/dL); most of Europe, Canada, Australia, the UK and Russia use molar concentration (mmol/L), part of the SI system. The measurement is the same, only the printed unit differs."
+sources:
+  - title: "NCBI PubChem. Glucose: molecular weight 180.16 g/mol (CID 5793), accessed 2026-12-17"
+    url: "https://pubchem.ncbi.nlm.nih.gov/compound/5793"
+  - title: "NGSP. IFCC-NGSP Master Equation: HbA1c(%) = 0.09148 × IFCC + 2.152, accessed 2026-12-17"
+    url: "https://ngsp.org/ifcc.asp"
+  - title: "Nathan DM, et al. Translating the A1C Assay Into Estimated Average Glucose Values (ADAG). Diabetes Care, 2008"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18540046/"
+  - title: "American Diabetes Association. Standards of Care in Diabetes: Glycemic Targets (eAG and HbA1c units), accessed 2026-12-17"
+    url: "https://diabetesjournals.org/care/issue/47/Supplement_1"
+---
+
+## Blood sugar conversion chart
+
+Use the calculator above for any value, or the chart below for the usual ones. It lists glucose in both directions and HbA1c with the matching average glucose. Everything is computed with the same formulas as the converter, and you can take the chart with you.
+
+<BloodSugarChart locale="en" />
+
+## How to convert mmol/L to mg/dL
+
+**mg/dL = mmol/L × 18.02.** A glucose meter that shows 6.2 mmol/L therefore reads 112 mg/dL on an American device. The reverse is **mmol/L = mg/dL ÷ 18.02**: a reading of 126 mg/dL is 7.0 mmol/L.
+
+Why 18.02? mg/dL counts the weight of glucose in a decilitre; mmol/L counts molecules in a litre. One mole of glucose weighs 180.16 g, so one mmol weighs 180.16 mg, and a litre is ten decilitres: 180.16 ÷ 10 = 18.016, rounded to 18.02. The factor is specific to glucose. Cholesterol and triglycerides use other factors, which is why they have their own tool: the [blood test unit converter](/en/tools/blood-test-unit-converter/).
+
+## HbA1c: two scales and what eAG means
+
+HbA1c is reported in two ways. **Percent (NGSP/DCCT)** is the familiar one in the US and in most clinical guidance. **mmol/mol (IFCC)** is the laboratory standard in the UK, much of Europe, Australia and Russia. They convert with the NGSP master equation: **% = mmol/mol ÷ 10.929 + 2.15**. A result of 48 mmol/mol is 6.5%; 53 mmol/mol is 7.0%.
+
+The ADAG study fitted HbA1c against thousands of glucose readings and produced **eAG = 28.7 × HbA1c − 46.7 mg/dL**. It lets you read HbA1c in the units your meter uses: an HbA1c of 7.0% corresponds to an average glucose near 154 mg/dL (8.6 mmol/L). Treat eAG as a population estimate, not a prediction for one person: red-cell lifespan, anaemia and some conditions shift the relationship.
+
+## How to use the converter
+
+1. Pick the pair you need: glucose (mmol/L ⇄ mg/dL) or HbA1c (% ⇄ mmol/mol).
+2. Type the number from your meter or lab report into either field; the other updates at once.
+3. For HbA1c, read the average glucose in the box below the fields.
+4. Download the PDF or PNG chart if you want the table offline. Your numbers never leave your device: nothing is sent to a server.
+
+<Callout type="info" title="What this tool does not do">
+  It converts units and shows the arithmetic. It does not say whether a value is normal, and it is not medical advice. Targets and ranges depend on the lab, the time of the test and your health, so use the reference range on your own report and ask your clinician.
+</Callout>
+
+<ReadAlso href="/en/tools/blood-test-unit-converter" title="Blood Test Unit Converter: cholesterol, triglycerides and more" />
+<ReadAlso href="/en/weight/insulin-resistance" title="Signs of Insulin Resistance, How to Test and Lower It" />
+<ReadAlso href="/en/longevity/health-checkups-by-age" title="Health Check-Ups by Age: Which Tests Are Worth It" />

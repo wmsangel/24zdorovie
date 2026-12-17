@@ -31,6 +31,7 @@ import { SymptomChecker } from "../tools/SymptomChecker";
 import { VitaminDCalculator } from "../tools/VitaminDCalculator";
 import { VitaminDUnitConverter } from "../tools/VitaminDUnitConverter";
 import { IuConverter } from "../tools/IuConverter";
+import { BloodSugarConverter, BloodSugarChart } from "../tools/BloodSugarConverter";
 import { WaterIntakeCalculator } from "../tools/WaterIntakeCalculator";
 import { Zone2Calculator } from "../tools/Zone2Calculator";
 import { SupportWidget } from "../SupportWidget";
@@ -87,6 +88,8 @@ const components = {
   VitaminDCalculator,
   VitaminDUnitConverter,
   IuConverter,
+  BloodSugarConverter,
+  BloodSugarChart,
   HomaCalculator,
   OvulationCalculator,
   ProteinCalculator,

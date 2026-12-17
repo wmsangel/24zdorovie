@@ -11,7 +11,7 @@
 | `go_hit` | `functions/_middleware.js` (серверный отчёт) | `outcome`, `network`, `item` | каждый заход на `/go/…`: `click`, `no-token`, `no-user-gesture`, `bot-ua`, `prefetch`, `unknown-id` |
 | `outbound_click` | `TrackClicks.tsx`, подпись в подвале | `host` | внешняя ссылка без своей метки |
 | `search` | `SearchClient.tsx` | `len`, `results`, `kind`, `locale` | поиск по сайту (текста запроса нет) |
-| `download` | `DownloadChecklist` | `tool`, `format` | скачан чек-лист (до 26.11 назывался `file_download`) |
+| `download` | `DownloadChecklist` | `tool`, `format` | скачан чек-лист или таблица (`tool`: biological-age-calculator, blood-sugar-converter; до 26.11 назывался `file_download`) |
 | `share` | `ShareBar.tsx` | `target`, `tool` | клик по кнопке «поделиться» или «копировать ссылку» |
 | `house_ad_click` | `AdSlot.tsx` | `ad`, `placement` | клик по кросс-промо сети (только на главной) |
 | `spotlight_click`, `internal_link` | `Spotlight`, `ReadAlso` | цель | переходы по внутренним блокам |

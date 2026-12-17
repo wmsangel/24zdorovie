@@ -707,6 +707,31 @@ export const TOOLS: Tool[] = [
     },
   },
   {
+    slug: "blood-sugar-converter",
+    emoji: "🩸",
+    category: "weight",
+    name: {
+      ru: "Конвертер сахара крови: ммоль/л в мг/дл",
+      en: "Blood Sugar Converter: mmol/L to mg/dL",
+    },
+    tagline: {
+      ru: "Глюкоза ммоль/л ↔ мг/дл, HbA1c % ↔ ммоль/моль и средняя глюкоза — с печатной таблицей в PDF и PNG",
+      en: "Glucose mmol/L ↔ mg/dL, HbA1c % ↔ mmol/mol and average glucose — with a printable chart in PDF and PNG",
+    },
+    related: {
+      ru: [
+        "/weight/insulinorezistentnost",
+        "/longevity/chekap-po-vozrastam",
+        "/heart/holesterin-lpnp-lpvp",
+      ],
+      en: [
+        "/weight/insulin-resistance",
+        "/longevity/health-checkups-by-age",
+        "/heart/cholesterol-explained",
+      ],
+    },
+  },
+  {
     slug: "sleep-calculator",
     emoji: "🌙",
     category: "sleep",

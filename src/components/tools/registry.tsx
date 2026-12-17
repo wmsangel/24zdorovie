@@ -1,6 +1,7 @@
 import type { Locale } from "@/config/site";
 import { BiologicalAgeCalculator } from "./BiologicalAgeCalculator";
 import { BloodPressureChecker } from "./BloodPressureChecker";
+import { BloodSugarConverter } from "./BloodSugarConverter";
 import { BloodUnitConverter } from "./BloodUnitConverter";
 import { BodyCompositionCalculator } from "./BodyCompositionCalculator";
 import { DueDateCalculator } from "./DueDateCalculator";
@@ -57,6 +58,7 @@ const WIDGETS: Record<string, (props: { locale: Locale }) => React.ReactElement>
   "gad-7-anxiety-test": Gad7Calculator,
   "cold-flu-covid-checker": SymptomChecker,
   "blood-test-unit-converter": BloodUnitConverter,
+  "blood-sugar-converter": BloodSugarConverter,
   "blood-pressure-checker": BloodPressureChecker,
   "due-date-calculator": DueDateCalculator,
   "ideal-weight-calculator": IdealWeightCalculator,
