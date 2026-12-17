@@ -43,6 +43,12 @@
 - Safari и все браузеры iOS не шлют `Sec-Fetch-User`; гейт в `functions/_middleware.js` требовал `?1` и отвечал 204 на живой клик. Теперь для WebKit (`isWebKit`) заголовок не требуется: жест подтверждают click-токен и Sec-Fetch-Site/Referer своего хоста; Chromium и Firefox по-прежнему обязаны `?1`. Service worker на сайте нет.
 - Проверять гейт curl-ом, не Node `fetch`: undici подменяет `Sec-Fetch-Mode` на `cors`.
 
+## Разбор идей 17.12
+
+- Новая страница `/{ru,en}/tools/blood-sugar-converter/`: `BloodSugarConverter` (глюкоза, HbA1c, eAG) + `BloodSugarChart` (таблицы в HTML, кнопки PDF/PNG). Формулы — `src/lib/blood-sugar.ts` (тест), печатные файлы рисует `scripts/gen-blood-sugar-chart.mjs` в сборке (формулы продублированы там — менять в обоих местах). Оценок «норма/не норма» нет намеренно. Событие `download{tool:blood-sugar-converter}`.
+- Правка сниппетов: заголовок HIIT возвращён (раздел сравнений ниже), RU витамин D — ответ в title, iu-converter — таблица ответов, ссылки между конвертерами.
+- Измерять инструменты кликами/визитами, из показов вычитать «home workout no equipment», «hiit vs …», «dry amd …» (s5).
+
 ## Ритм 15.12
 
 - События: `tool_result` теперь и у калькуляторов (`ToolUsed`: после действия человека в `aria-live` есть число; опросники шлют сами). Воронка 7 дн. по маячку почти целиком — один повторяющийся клиент на ru/biological-age-calculator (IT, iPhone, 4 захода в день), выводы по потерям делать рано.
