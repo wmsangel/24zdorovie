@@ -193,4 +193,40 @@ export const POSTS = [
       en: "#24zdorovie #coffee #caffeine #hydration #healthmyths #wellness #healthtips",
     },
   },
+
+  // ── Рилс · конвертер сахара крови (вне недельной сетки Telegram: day не задан) ──
+  // Цифры — со страницы /tools/blood-sugar-converter: 1 ммоль/л глюкозы = 18,02 мг/дл (PubChem CID 5793),
+  // HbA1c % ↔ ммоль/моль по мастер-уравнению IFCC (NGSP), eAG = 28,7 × HbA1c − 46,7 (Nathan, ADAG, 2008).
+  {
+    id: "sahar-konverter", week: 1, day: null, format: "reel", rubric: "Рилс",
+    page: "/tools/blood-sugar-converter",
+    slides: [
+      { type: "cover", theme: "green",
+        kicker: { ru: "Анализы · единицы", en: "Lab results · units" },
+        title: { ru: "Сахар 5,5 ммоль/л — это сколько в мг/дл?", en: "Blood sugar 5.5 mmol/L — how many mg/dL?" },
+        sub: { ru: "одно правило на два бланка", en: "one rule for two lab reports" } },
+      { type: "text", n: 1,
+        title: { ru: "Умножьте на 18", en: "Multiply by 18" },
+        body: { ru: "1 ммоль/л глюкозы = 18,02 мг/дл. Значит, 5,5 ммоль/л — это 99 мг/дл. В обратную сторону делим на 18.", en: "1 mmol/L of glucose = 18.02 mg/dL. So 5.5 mmol/L is 99 mg/dL. To go back, divide by 18." } },
+      { type: "text", n: 2,
+        title: { ru: "HbA1c: проценты и ммоль/моль", en: "HbA1c: percent and mmol/mol" },
+        body: { ru: "Один и тот же результат пишут по-разному: 6,5 % — это 48 ммоль/моль. Перед сравнением с нормой проверьте, в каких единицах бланк.", en: "The same result is printed two ways: 6.5% equals 48 mmol/mol. Before comparing with a reference range, check which units the report uses." } },
+      { type: "text", n: 3,
+        title: { ru: "HbA1c 7 % ≈ 154 мг/дл", en: "HbA1c 7% ≈ 154 mg/dL" },
+        body: { ru: "По формуле ADAG HbA1c 7 % соответствует средней глюкозе около 154 мг/дл (8,6 ммоль/л). Это пересчёт единиц, а не диагноз.", en: "By the ADAG formula an HbA1c of 7% matches an average glucose of about 154 mg/dL (8.6 mmol/L). It is a unit conversion, not a diagnosis." } },
+      { type: "cta",
+        title: { ru: "Переведите свои цифры", en: "Convert your numbers" },
+        sub: { ru: "Конвертер сахара крови и таблица PDF. Ссылка в профиле", en: "Blood sugar converter and a PDF chart. Link in bio" },
+        pill: { ru: "24zdorovie.com", en: "24zdorovie.com" } },
+    ],
+    caption: {
+      ru: "Сахар 5,5 ммоль/л — а в американской статье 99 мг/дл. Это одно и то же 🩸\n\nГлюкозу переводят умножением на 18: 1 ммоль/л = 18,02 мг/дл. HbA1c тоже бывает в двух видах: 6,5 % равно 48 ммоль/моль, а 7 % отвечает средней глюкозе около 154 мг/дл.\n\nЭто пересчёт единиц, а не оценка результата: что считать нормой, подскажет врач. Конвертер и таблица PDF — на сайте, ссылка в профиле.",
+      en: "Blood sugar 5.5 mmol/L — and the US article says 99 mg/dL. It is the same number 🩸\n\nGlucose converts by a factor of 18: 1 mmol/L = 18.02 mg/dL. HbA1c comes in two forms as well: 6.5% equals 48 mmol/mol, and 7% matches an average glucose of about 154 mg/dL.\n\nThis converts units, it does not rate the result: your doctor tells you what counts as normal. The converter and a PDF chart are on the site, link in bio.",
+    },
+    hashtags: {
+      ru: "#24zdorovie #сахарвкрови #глюкоза #hba1c #анализы #здоровье #зож",
+      en: "#24zdorovie #bloodsugar #glucose #hba1c #labresults #wellness #healthtips",
+    },
+    sources: ["PubChem CID 5793 (глюкоза, молярная масса)", "NGSP: HbA1c ↔ IFCC", "Nathan DM et al., Diabetes Care 2008 (ADAG), PMID 18540046"],
+  },
 ];

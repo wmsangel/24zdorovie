@@ -1,0 +1,139 @@
+{
+  "slot": "13:40 Asia/Bishkek",
+  "accounts": [
+    "zdorovie24ru",
+    "zdorovie24en"
+  ],
+  "frequency": "4 публикации в неделю на аккаунт: вт, чт, сб, вс; в день сначала RU, потом EN",
+  "rule": "status ready — публиковать; todo — запись ещё не написана в posts.js: не публиковать, отчитаться диспетчеру. Источник каждой цифры — страница page (sources в её frontmatter).",
+  "days": [
+    {
+      "date": "2026-12-19",
+      "dow": "Сб",
+      "id": "vitamin-d",
+      "format": "carousel",
+      "status": "ready",
+      "page": "/tools/vitamin-d-calculator"
+    },
+    {
+      "date": "2026-12-20",
+      "dow": "Вс",
+      "id": "kofe-voda",
+      "format": "post",
+      "status": "ready",
+      "page": "/tools/caffeine-calculator"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Вт",
+      "id": "sahar-konverter",
+      "format": "reel",
+      "status": "ready",
+      "page": "/tools/blood-sugar-converter"
+    },
+    {
+      "date": "2026-12-24",
+      "dow": "Чт",
+      "id": "protein",
+      "format": "carousel",
+      "status": "ready",
+      "page": "/tools/protein-calculator"
+    },
+    {
+      "date": "2026-12-26",
+      "dow": "Сб",
+      "id": "puls-zona",
+      "format": "post",
+      "status": "ready",
+      "page": "/tools/heart-rate-zones-calculator"
+    },
+    {
+      "date": "2026-12-27",
+      "dow": "Вс",
+      "id": "son-gigiena",
+      "format": "carousel",
+      "status": "ready",
+      "page": "/tools/sleep-calculator"
+    },
+    {
+      "date": "2026-12-29",
+      "dow": "Вт",
+      "id": "biovozrast",
+      "format": "post",
+      "status": "ready",
+      "page": "/tools/biological-age-calculator"
+    },
+    {
+      "date": "2026-12-31",
+      "dow": "Чт",
+      "id": "water-intake",
+      "format": "reel",
+      "status": "todo",
+      "page": "/tools/water-intake-calculator"
+    },
+    {
+      "date": "2027-01-02",
+      "dow": "Сб",
+      "id": "fiber",
+      "format": "carousel",
+      "status": "todo",
+      "page": "/tools/fiber-calculator"
+    },
+    {
+      "date": "2027-01-03",
+      "dow": "Вс",
+      "id": "bmi-myth",
+      "format": "post",
+      "status": "todo",
+      "page": "/tools/bmi-calculator"
+    },
+    {
+      "date": "2027-01-05",
+      "dow": "Вт",
+      "id": "zone-2",
+      "format": "reel",
+      "status": "todo",
+      "page": "/tools/zone-2-heart-rate-calculator"
+    },
+    {
+      "date": "2027-01-07",
+      "dow": "Чт",
+      "id": "homa-ir",
+      "format": "carousel",
+      "status": "todo",
+      "page": "/tools/homa-ir-calculator"
+    },
+    {
+      "date": "2027-01-09",
+      "dow": "Сб",
+      "id": "burnout",
+      "format": "post",
+      "status": "todo",
+      "page": "/tools/burnout-test"
+    },
+    {
+      "date": "2027-01-10",
+      "dow": "Вс",
+      "id": "iu-converter",
+      "format": "reel",
+      "status": "todo",
+      "page": "/tools/iu-converter"
+    },
+    {
+      "date": "2027-01-12",
+      "dow": "Вт",
+      "id": "blood-pressure",
+      "format": "carousel",
+      "status": "todo",
+      "page": "/tools/blood-pressure-checker"
+    },
+    {
+      "date": "2027-01-14",
+      "dow": "Чт",
+      "id": "calorie-macro",
+      "format": "carousel",
+      "status": "todo",
+      "page": "/tools/calorie-macro-calculator"
+    }
+  ]
+}

@@ -73,7 +73,7 @@ function tplCover(s, f, L) {
   return col(
     { width: f.w, height: f.h, padding: f.pad, background: dark ? GREEN_BG : TINT_BG, justifyContent: "space-between" },
     [
-      col({}, [
+      col(f.h > f.w ? { flex: 1, justifyContent: "center" } : {}, [
         txt({ fontFamily: "Plex", fontWeight: 700, fontSize: 32, letterSpacing: "0.16em", color: dark ? "#d8f3e4" : ACCENT }, s.kicker[L].toUpperCase()),
         txt({ fontFamily: "Plex", fontWeight: 700, fontSize: headSize([90, 74, 58], s.title[L]), lineHeight: 1.12, marginTop: 34, color: dark ? "#ffffff" : INK, maxWidth: f.w - f.pad * 2 }, s.title[L]),
         s.sub ? txt({ fontFamily: "Plex", fontWeight: 600, fontSize: 40, marginTop: 28, color: dark ? "rgba(255,255,255,0.9)" : MUTED }, s.sub[L]) : null,
@@ -170,7 +170,7 @@ async function renderSlide(slide, fmtName, L) {
 }
 
 // формат файла по типу поста: сторис → story, остальное → square
-const fmtOf = (post) => (post.format === "story" ? "story" : "square");
+const fmtOf = (post) => (post.format === "story" || post.format === "reel" ? "story" : "square");
 
 // ── CLI ──
 const args = process.argv.slice(2);
