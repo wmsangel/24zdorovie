@@ -39,6 +39,7 @@ import {
   Callout,
   DataTable,
   DownloadChecklist,
+  WorkoutPlanDownload,
   Figure,
   KeyPoints,
   ProductCard,
@@ -75,6 +76,7 @@ const components = {
   Figure,
   ReadAlso,
   DownloadChecklist,
+  WorkoutPlanDownload,
   // Интерактив: те же виджеты, что и на страницах /tools/, но врезкой в статью.
   // Локаль передаётся пропом явно — MDX не знает, из какой папки его прочитали.
   CaffeineCalculator,

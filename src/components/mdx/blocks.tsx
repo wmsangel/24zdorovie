@@ -261,6 +261,39 @@ export function ReadAlso({ href, title }: { href: string; title: string }) {
 }
 
 /**
+ * Скачивание плана домашней тренировки (PDF и PNG, одна страница A4).
+ * Событие `download{tool:"home-workout-plan", format}` — через глобальный TrackClicks.
+ */
+export function WorkoutPlanDownload({ where }: { where?: string }) {
+  const link = (href: string, format: "pdf" | "png", label: string) => (
+    <a
+      href={href}
+      download
+      className="inline-flex items-center gap-2 rounded-xl bg-[var(--brand)] px-5 py-2.5 font-semibold text-white no-underline hover:opacity-90"
+      data-track="download"
+      data-track-tool="home-workout-plan"
+      data-track-format={format}
+      data-track-where={where ?? "article"}
+      data-track-locale="en"
+    >
+      ⬇ {label}
+    </a>
+  );
+  return (
+    <div className="not-prose my-6 rounded-2xl border border-[var(--line)] bg-[var(--brand-tint)] p-5">
+      <p className="m-0 text-base font-semibold text-[var(--brand-strong)]">Print the plan</p>
+      <p className="mb-4 mt-1 text-[0.95rem] text-[var(--ink-soft)]">
+        One A4 page: the seven exercises with sets, reps and rest, the weekly schedule and the rule for moving up. No email required.
+      </p>
+      <div className="flex flex-wrap gap-3">
+        {link("/downloads/home-workout-plan-en.pdf", "pdf", "Download PDF")}
+        {link("/downloads/home-workout-plan-en.png", "png", "Download image (PNG)")}
+      </div>
+    </div>
+  );
+}
+
+/**
  * CTA скачивания бесплатного чек-листа (PDF). Без обязательной подписки по
  * email — для чистого замера спроса (готовность отдать почту мешает мерить
  * сам спрос). Клик шлёт событие `download{tool, format}` (сетевой стандарт,
