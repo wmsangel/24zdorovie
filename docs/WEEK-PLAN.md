@@ -33,6 +33,8 @@
 - ✓ `новость` Конвертер сахара крови — пост во все живые каналы (Telegram, YouTube, X, Threads) <!-- crm:0mxr8kbh505cd4b5aad967952 --> <!-- due:2026-12-18 --> (18.12: Telegram RU 222 / EN 218)
 - `замер` Замер f1: blood-sugar-converter в GSC, download-события, повторная заявка AdSense после роста <!-- crm:0mxr8kc1me10e2900e079d2ef --> <!-- due:2026-12-31 -->
 - `замер` Замер s2: title/description RU конвертера витамина D («25 мкг = 1000 МЕ») <!-- crm:0mxr8kcl8d5a104e4e85f665d --> <!-- due:2026-12-29 -->
+- `замер` Итог пробы ТГ-плашки (19–26.12, `TgSlideIn`): подписчики до — RU 8, EN 6 (19.12); после, показы, клики, закрытия → оставить/убрать <!-- crm:0mxtuosav930d0c97cc1af4b6 --> <!-- due:2026-12-27 -->
+- `замер` Замер f3: CTR /en/fitness/home-workout-no-equipment/ после таблицы+PDF (база 12 512 показов, 0 кликов, поз. 6,3), download home-workout-plan <!-- crm:0mxtuosqo3e0a5b8c1943d900 --> <!-- due:2027-01-09 -->
 - ✓ `трафик` Разбор идей 17.12 — f1 «Blood sugar converter» (RU+EN, таблица PDF/PNG), s1 (заголовок HIIT возвращён), s2, s3, s4 — на проде <!-- done:2026-12-17 -->
 - Домен 24zdorovie.com истекает 31.05.2027: решить судьбу — продлить как есть / развернуть формат внутри сети <!-- crm:0mx5p80830 --> <!-- due:2027-05-31 -->
 - Фича: календарь прививок → .ics (YMYL, EN+RU) <!-- crm:0mwekmxjdaa92ae8b71a2affd --> <!-- due:2027-01-21 -->
