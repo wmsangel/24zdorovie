@@ -9,6 +9,7 @@ import { NewYearDecor } from "@/components/NewYearDecor";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SupportFab } from "@/components/SupportFab";
+import { TgSlideIn } from "@/components/TgSlideIn";
 import { JsonLd } from "@/components/JsonLd";
 import { themeScript } from "@/components/ThemeToggle";
 import { ADS } from "@/config/ads";
@@ -201,6 +202,7 @@ export default async function LocaleLayout({
         <main id="main">{children}</main>
         <Footer locale={locale} />
         <SupportFab locale={locale} />
+        <TgSlideIn locale={locale} />
         <JsonLd data={[organizationLd(locale), websiteLd(locale)]} />
         <Analytics />
         {/*

@@ -18,6 +18,9 @@
 | `newsletter_submit` | `Newsletter.tsx` | `placement`, `locale` | отправлена форма подписки (поля не читаются) |
 | `consent_choice` | `PrivacyChoices.tsx` | `state` (`granted`/`denied`) | посетитель переключил аналитику и рекламные cookies в футере (только маячок и GA4 по текущему согласию) |
 | `support_fab`, `support_github`, `support_telegram` | виджет поддержки | — | открытие и клики виджета |
+| `tg_promo_shown` | `TgSlideIn` | `placement` (slidein), `locale` | показана плашка Telegram (проба 19–26.12.2026, потом сама выключается) |
+| `tg_promo_closed` | `TgSlideIn` | `placement`, `locale` | плашка закрыта крестиком |
+| `cta_click` | `TgSlideIn` | `placement: tg_slidein`, `locale` | клик «Подписаться» в плашке |
 
 ## Правила
 - Новый инструмент событий не добавляет: `tool_opened` даёт страница, `tool_used` — обёртка `ToolUsed`.
