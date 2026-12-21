@@ -112,7 +112,7 @@ export function TgSlideIn({ locale }: { locale: Locale }) {
           hideFor(HIDE_DAYS);
           track("cta_click", { placement: "tg_slidein", locale });
         }}
-        className="inline-flex items-center gap-2 rounded-xl bg-[var(--brand)] px-5 py-2.5 font-semibold text-white no-underline hover:opacity-90"
+        className="inline-flex items-center gap-2 rounded-xl bg-[var(--brand-strong)] px-5 py-2.5 font-semibold text-[var(--surface)] no-underline hover:opacity-90"
       >
         {t.cta}
       </a>
