@@ -17,7 +17,7 @@
 export const POSTS = [
   // ── Пн · РАЗБОР (карусель) ──
   {
-    id: "protein", week: 1, day: "Пн", format: "carousel", rubric: "Разбор",
+    id: "protein", week: 1, day: "Пн", format: "reel", rubric: "Разбор",
     page: "/tools/protein-calculator",
     slides: [
       { type: "cover", theme: "light",
@@ -43,8 +43,8 @@ export const POSTS = [
       en: "\"How much protein a day?\" — without the fanaticism 💪\n\nMost adults need 1.2–1.6 g per kg of body weight. What matters is spreading it across meals (25–35 g each) and real food over powder.\n\nWork out your own target by weight and goal — calculator on the site, link in bio.",
     },
     hashtags: {
-      ru: "#24zdorovie #белок #питание #зож #нутрициология #здоровье #фитнес",
-      en: "#24zdorovie #protein #nutrition #healthyeating #fitness #wellness #healthtips",
+      ru: "#24zdorovie #белок #питание #рациондня #здоровье",
+      en: "#24zdorovie #protein #nutrition #mealplanning #wellness",
     },
   },
 
@@ -70,7 +70,7 @@ export const POSTS = [
 
   // ── Ср · ЧЕК-ЛИСТ (карусель) ──
   {
-    id: "son-gigiena", week: 1, day: "Ср", format: "carousel", rubric: "Чек-лист",
+    id: "son-gigiena", week: 1, day: "Ср", format: "reel", rubric: "Чек-лист",
     page: "/tools/sleep-calculator",
     slides: [
       { type: "cover", theme: "green",
@@ -96,8 +96,8 @@ export const POSTS = [
       en: "Sleep hygiene without the mysticism 😴\n\nWhat matters most isn't a «ritual» but a consistent wake-up time — weekends included. Add a dark, cool bedroom and no late caffeine. The phone in bed and weekend lie-ins work against you.\n\nWhat bedtime fits your wake-up — sleep calculator on the site, link in bio.",
     },
     hashtags: {
-      ru: "#24zdorovie #сон #гигиенасна #здоровыйсон #зож #здоровье #бессонница",
-      en: "#24zdorovie #sleep #sleephygiene #bettersleep #wellness #healthtips #insomnia",
+      ru: "#24zdorovie #сон #гигиенасна #режимдня #восстановление",
+      en: "#24zdorovie #sleep #sleephygiene #bedtimeroutine #recovery",
     },
   },
 
@@ -116,8 +116,8 @@ export const POSTS = [
       en: "The «fat-burning zone» is a pretty myth 🔥\n\nYes, at a low heart rate a bigger share of fuel is fat. But you burn fewer calories, and for weight it's total expenditure that counts. Train at an intensity you can sustain, not for «the magic zone».\n\nWork out your own heart-rate zones — calculator on the site, link in bio.",
     },
     hashtags: {
-      ru: "#24zdorovie #фитнес #кардио #пульс #тренировки #похудение #зож",
-      en: "#24zdorovie #fitness #cardio #heartrate #training #fatloss #wellness",
+      ru: "#24zdorovie #пульс #кардио #тренировки",
+      en: "#24zdorovie #heartrate #cardio #training",
     },
   },
 
@@ -136,8 +136,8 @@ export const POSTS = [
       en: "Biological age isn't fortune-telling — it's a calculation 🧬\n\nThe PhenoAge formula (Levine, Yale) takes 9 markers from a routine blood test and returns the age your risk matches. No expensive «ageing kit» — just numbers many people already have.\n\nCalculate it free — on the site, link in bio.",
     },
     hashtags: {
-      ru: "#24zdorovie #биологическийвозраст #долголетие #анализы #здоровье #phenoage #зож",
-      en: "#24zdorovie #biologicalage #longevity #bloodtest #healthspan #phenoage #wellness",
+      ru: "#24zdorovie #биовозраст #долголетие #здоровье #зож",
+      en: "#24zdorovie #biologicalage #longevity #healthyaging",
     },
   },
 
@@ -169,8 +169,8 @@ export const POSTS = [
       en: "Vitamin D: do you need it? North of the 40th parallel — almost everyone ☀️\n\nFrom autumn to spring the skin barely makes it, and food gives little. For prevention an adult usually needs 800–2000 IU a day (D3, with food). More «just in case» adds only risk.\n\nEstimate your dose — calculator on the site, link in bio. For children, a pediatrician sets the dose.",
     },
     hashtags: {
-      ru: "#24zdorovie #витаминd #добавки #иммунитет #здоровье #зож #дефицитвитаминов",
-      en: "#24zdorovie #vitamind #supplements #immunity #wellness #healthtips #deficiency",
+      ru: "#24zdorovie #витаминd #зима #добавки",
+      en: "#24zdorovie #vitamind #winterhealth #supplements",
     },
   },
 
@@ -189,8 +189,8 @@ export const POSTS = [
       en: "«Drink a glass of water after coffee or you'll dehydrate» — a myth ☕\n\nCaffeine's diuretic effect is mild, and the fluid in the cup more than makes up for it. In moderation, coffee counts toward your daily fluids just fine.\n\nHow much caffeine is safe for you — calculator on the site, link in bio.",
     },
     hashtags: {
-      ru: "#24zdorovie #кофе #кофеин #вода #мифыоздоровье #зож #здоровье",
-      en: "#24zdorovie #coffee #caffeine #hydration #healthmyths #wellness #healthtips",
+      ru: "#24zdorovie #кофе #вода #мифы #питание",
+      en: "#24zdorovie #coffee #hydration #mythbusting",
     },
   },
 
@@ -224,8 +224,8 @@ export const POSTS = [
       en: "Blood sugar 5.5 mmol/L — and the US article says 99 mg/dL. It is the same number 🩸\n\nGlucose converts by a factor of 18: 1 mmol/L = 18.02 mg/dL. HbA1c comes in two forms as well: 6.5% equals 48 mmol/mol, and 7% matches an average glucose of about 154 mg/dL.\n\nThis converts units, it does not rate the result: your doctor tells you what counts as normal. The converter and a PDF chart are on the site, link in bio.",
     },
     hashtags: {
-      ru: "#24zdorovie #сахарвкрови #глюкоза #hba1c #анализы #здоровье #зож",
-      en: "#24zdorovie #bloodsugar #glucose #hba1c #labresults #wellness #healthtips",
+      ru: "#24zdorovie #сахарвкрови #глюкоза #hba1c #анализы",
+      en: "#24zdorovie #bloodsugar #hba1c #labresults #diabetesawareness",
     },
     sources: ["PubChem CID 5793 (глюкоза, молярная масса)", "NGSP: HbA1c ↔ IFCC", "Nathan DM et al., Diabetes Care 2008 (ADAG), PMID 18540046"],
   },

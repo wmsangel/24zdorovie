@@ -537,3 +537,31 @@ main h1,
 @media (prefers-reduced-motion: reduce) {
   .ny-flake { animation: none !important; }
 }
+
+/* Новогоднее поздравление (NewYearBanner). Цвета заданы явно и не зависят от
+ * темы: светлый текст на тёмной хвое читается одинаково в обеих. */
+.ny-banner { display: none; }
+html[data-newyear] .ny-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0.5rem 0.25rem 1rem;
+  background: linear-gradient(90deg, #0f3d2e, #14503a, #0f3d2e);
+  color: #fdf8e7;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-align: center;
+}
+.ny-banner p { margin: 0; }
+.ny-banner-star { color: #f2c75c; }
+.ny-banner button {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.4rem;
+  line-height: 1;
+  color: #fdf8e7;
+  cursor: pointer;
+}
+@media print { html[data-newyear] .ny-banner { display: none; } }

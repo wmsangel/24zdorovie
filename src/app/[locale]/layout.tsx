@@ -6,6 +6,7 @@ import { Analytics } from "@/components/Analytics";
 import { consentInitScript } from "@/lib/consent";
 import { TrackClicks } from "@/components/TrackClicks";
 import { NewYearDecor } from "@/components/NewYearDecor";
+import { NewYearBanner } from "@/components/NewYearBanner";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SupportFab } from "@/components/SupportFab";
@@ -198,6 +199,7 @@ export default async function LocaleLayout({
         >
           {locale === "ru" ? "К содержимому" : "Skip to content"}
         </a>
+        <NewYearBanner locale={locale} />
         <Header locale={locale} />
         <main id="main">{children}</main>
         <Footer locale={locale} />

@@ -8,22 +8,6 @@
   "rule": "status ready — публиковать; todo — запись ещё не написана в posts.js: не публиковать, отчитаться диспетчеру. Источник каждой цифры — страница page (sources в её frontmatter).",
   "days": [
     {
-      "date": "2026-12-19",
-      "dow": "Сб",
-      "id": "vitamin-d",
-      "format": "carousel",
-      "status": "ready",
-      "page": "/tools/vitamin-d-calculator"
-    },
-    {
-      "date": "2026-12-20",
-      "dow": "Вс",
-      "id": "kofe-voda",
-      "format": "post",
-      "status": "ready",
-      "page": "/tools/caffeine-calculator"
-    },
-    {
       "date": "2026-12-22",
       "dow": "Вт",
       "id": "sahar-konverter",
@@ -35,7 +19,7 @@
       "date": "2026-12-24",
       "dow": "Чт",
       "id": "protein",
-      "format": "carousel",
+      "format": "reel",
       "status": "ready",
       "page": "/tools/protein-calculator"
     },
@@ -51,7 +35,7 @@
       "date": "2026-12-27",
       "dow": "Вс",
       "id": "son-gigiena",
-      "format": "carousel",
+      "format": "reel",
       "status": "ready",
       "page": "/tools/sleep-calculator"
     },
@@ -75,7 +59,7 @@
       "date": "2027-01-02",
       "dow": "Сб",
       "id": "fiber",
-      "format": "carousel",
+      "format": "reel",
       "status": "todo",
       "page": "/tools/fiber-calculator"
     },
@@ -134,6 +118,22 @@
       "format": "carousel",
       "status": "todo",
       "page": "/tools/calorie-macro-calculator"
+    },
+    {
+      "date": "2027-01-16",
+      "dow": "Сб",
+      "id": "vitamin-d",
+      "format": "carousel",
+      "status": "ready",
+      "page": "/tools/vitamin-d-calculator"
+    },
+    {
+      "date": "2027-01-17",
+      "dow": "Вс",
+      "id": "kofe-voda",
+      "format": "post",
+      "status": "ready",
+      "page": "/tools/caffeine-calculator"
     }
   ]
 }
