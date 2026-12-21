@@ -8,12 +8,30 @@
   "rule": "status ready — публиковать; todo — запись ещё не написана в posts.js: не публиковать, отчитаться диспетчеру. Источник каждой цифры — страница page (sources в её frontmatter).",
   "days": [
     {
+      "date": "2026-12-21",
+      "dow": "Пн",
+      "id": "vitamin-d",
+      "format": "carousel",
+      "status": "ready",
+      "page": "/tools/vitamin-d-calculator",
+      "catchup": true
+    },
+    {
       "date": "2026-12-22",
       "dow": "Вт",
       "id": "sahar-konverter",
       "format": "reel",
       "status": "ready",
       "page": "/tools/blood-sugar-converter"
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "Вт",
+      "id": "kofe-voda",
+      "format": "post",
+      "status": "ready",
+      "page": "/tools/caffeine-calculator",
+      "catchup": true
     },
     {
       "date": "2026-12-24",
@@ -118,22 +136,6 @@
       "format": "carousel",
       "status": "todo",
       "page": "/tools/calorie-macro-calculator"
-    },
-    {
-      "date": "2027-01-16",
-      "dow": "Сб",
-      "id": "vitamin-d",
-      "format": "carousel",
-      "status": "ready",
-      "page": "/tools/vitamin-d-calculator"
-    },
-    {
-      "date": "2027-01-17",
-      "dow": "Вс",
-      "id": "kofe-voda",
-      "format": "post",
-      "status": "ready",
-      "page": "/tools/caffeine-calculator"
     }
   ]
 }
