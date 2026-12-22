@@ -103,6 +103,7 @@ const COPY = {
     driverSubtracts: (y: string) => `−${y} года(лет)`,
     noDrivers: "Все показатели близки к ориентиру.",
     invalid: "Проверьте значения: СРБ должен быть больше нуля, возраст — тоже.",
+    untouched: "Пока в полях значения по умолчанию, а не ваши. Укажите свои данные — результат появится сразу.",
     switchUnits: "Единицы",
     lifestyleTitle: "Расчётная поправка к возрасту",
     lifestyleResult: "Возраст с поправкой на факторы риска",
@@ -226,6 +227,7 @@ const COPY = {
     driverSubtracts: (y: string) => `−${y} yrs`,
     noDrivers: "Every marker sits close to the reference.",
     invalid: "Check your values: CRP and age both need to be greater than zero.",
+    untouched: "The fields still hold default values, not yours. Enter your own data and the result appears right away.",
     switchUnits: "Units",
     lifestyleTitle: "Estimated adjustment to your age",
     lifestyleResult: "Your age adjusted for risk factors",
@@ -386,6 +388,8 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
     crp: false,
   });
   const [lifestyle, setLifestyle] = useState<LifestyleAnswers>(DEFAULT_LIFESTYLE);
+  // Пока человек ничего не менял, в полях значения по умолчанию: число из них не его результат
+  const [touched, setTouched] = useState(false);
 
   /** Приводим введённое к единицам формулы */
   const toFormula = useMemo(() => {
@@ -459,8 +463,10 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
               ? "leaf"
               : "moss";
 
-  const setMarker = (id: MarkerId, raw: string) =>
+  const setMarker = (id: MarkerId, raw: string) => {
+    setTouched(true);
     setValues((v) => ({ ...v, [id]: Number(raw) || 0 }));
+  };
 
   return (
     <section
@@ -508,7 +514,10 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
                   min={18}
                   max={110}
                   value={age}
-                  onChange={(e) => setAge(Math.max(0, Math.min(110, Number(e.target.value) || 0)))}
+                  onChange={(e) => {
+                    setTouched(true);
+                    setAge(Math.max(0, Math.min(110, Number(e.target.value) || 0)));
+                  }}
                   className="w-24 rounded-xl border border-[var(--line)] bg-[var(--paper)] px-3.5 py-2.5 font-display text-xl font-semibold tabular-nums"
                 />
                 <span className="text-[var(--ink-soft)]">{c.years}</span>
@@ -574,7 +583,9 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
           </div>
 
           <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
-            {!blood ? (
+            {!touched ? (
+              <p className="text-[var(--ink-soft)]">{c.untouched}</p>
+            ) : !blood ? (
               <p className="text-[var(--ink-soft)]">{c.invalid}</p>
             ) : (
               <>
@@ -657,9 +668,10 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
                   <select
                     id={`life-${factor.id}`}
                     value={lifestyle[factor.id]}
-                    onChange={(e) =>
-                      setLifestyle((s) => ({ ...s, [factor.id]: e.target.value }))
-                    }
+                    onChange={(e) => {
+                      setTouched(true);
+                      setLifestyle((s) => ({ ...s, [factor.id]: e.target.value }));
+                    }}
                     className="mt-2 w-full rounded-xl border border-[var(--line)] bg-[var(--paper)] px-3.5 py-2.5 text-[0.92rem]"
                   >
                     {factor.options.map((o) => (
@@ -674,6 +686,10 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
           </div>
 
           <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
+            {!touched ? (
+              <p className="text-[var(--ink-soft)]">{c.untouched}</p>
+            ) : (
+              <>
             <p className="text-[0.78rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]">
               {c.lifestyleTitle}
             </p>
@@ -725,6 +741,8 @@ export function BiologicalAgeCalculator({ locale = "ru" }: { locale?: Locale }) 
                 {c.lifestyleDisclaimer}
               </p>
             </div>
+              </>
+            )}
           </div>
         </>
       )}

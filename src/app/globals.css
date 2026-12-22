@@ -565,3 +565,24 @@ html[data-newyear] .ny-banner {
   cursor: pointer;
 }
 @media print { html[data-newyear] .ny-banner { display: none; } }
+
+/* Конвертер анализов: таблица для печати и PDF. На экране скрыта. */
+.bu-print { display: none; }
+@media print {
+  body:has(.bu-print) * { visibility: hidden; }
+  body:has(.bu-print) .bu-print,
+  body:has(.bu-print) .bu-print * { visibility: visible; }
+  body:has(.bu-print) .bu-print {
+    display: block;
+    position: absolute;
+    inset: 0 0 auto 0;
+    padding: 1.5cm;
+    color: #111;
+    background: #fff;
+    font: 11pt/1.5 system-ui, sans-serif;
+  }
+  .bu-print h2 { font-size: 16pt; margin: 0 0 0.3cm; }
+  .bu-print table { width: 100%; border-collapse: collapse; margin: 0.5cm 0; }
+  .bu-print th, .bu-print td { border: 1px solid #999; padding: 0.2cm 0.3cm; text-align: left; }
+  .bu-print p { margin: 0.2cm 0; font-size: 9.5pt; }
+}

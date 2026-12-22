@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { Locale } from "@/config/site";
+import { track } from "@/lib/track";
 import {
   ANALYTES,
   estimatedAverageGlucose,
@@ -37,6 +38,23 @@ const COPY = {
       "Ориентир для взрослого, не диагноз: точные границы зависят от лаборатории, пола и возраста.",
     disclaimer:
       "Пересчёт единиц — арифметика и не заменяет интерпретацию врача. Нормы в разных лабораториях отличаются; сравнивайте результат с референсными значениями своего бланка.",
+    modeOne: "Один показатель",
+    modeMany: "Несколько показателей",
+    manyHint: "Добавьте строки по числу показателей в бланке и выберите направление пересчёта.",
+    dirSi: "СИ → традиционные (ммоль/л → мг/дл)",
+    dirConv: "Традиционные → СИ (мг/дл → ммоль/л)",
+    addRow: "Добавить показатель",
+    removeRow: "Убрать строку",
+    value: "Значение",
+    result: "Результат",
+    savePdf: "Сохранить как PDF / распечатать",
+    pdfHint: "Откроется окно печати: выберите «Сохранить как PDF». Данные остаются на вашем устройстве.",
+    printTitle: "Пересчёт единиц анализов",
+    printDate: "Дата пересчёта",
+    printSource: "Коэффициенты и источники — на странице калькулятора",
+    printMarker: "Показатель",
+    printFrom: "Было",
+    printTo: "Стало",
   },
   en: {
     analyte: "Marker",
@@ -52,6 +70,23 @@ const COPY = {
       "An adult reference, not a diagnosis: exact cut-offs vary by lab, sex and age.",
     disclaimer:
       "Unit conversion is arithmetic and does not replace a clinician's reading. Lab reference ranges differ; compare your result with the reference values printed on your own report.",
+    modeOne: "One marker",
+    modeMany: "Several markers",
+    manyHint: "Add one row per marker on your report and choose the direction of the conversion.",
+    dirSi: "SI → conventional (mmol/L → mg/dL)",
+    dirConv: "Conventional → SI (mg/dL → mmol/L)",
+    addRow: "Add a marker",
+    removeRow: "Remove row",
+    value: "Value",
+    result: "Result",
+    savePdf: "Save as PDF / print",
+    pdfHint: "The print dialog opens: choose “Save as PDF”. Your data stays on your device.",
+    printTitle: "Lab unit conversion",
+    printDate: "Converted on",
+    printSource: "Factors and sources are on the converter page",
+    printMarker: "Marker",
+    printFrom: "Entered",
+    printTo: "Converted",
   },
 } as const;
 
@@ -63,9 +98,239 @@ function fmt(n: number, decimals: number): string {
   });
 }
 
+type Row = { key: number; id: string; str: string };
+const MAX_ROWS = 12;
+const NEXT_KEY = { n: 3 };
+
+function MultiConverter({ locale, c }: { locale: Locale; c: (typeof COPY)[Locale] }) {
+  const [dir, setDir] = useState<"si" | "conv">("si");
+  const [rows, setRows] = useState<Row[]>(() =>
+    ANALYTES.slice(0, 3).map((a, i) => ({
+      key: i,
+      id: a.id,
+      str: fmt(a.siDefault, a.siDecimals),
+    }))
+  );
+
+  const computed = rows.map((r) => {
+    const a = getAnalyte(r.id) ?? ANALYTES[0];
+    const n = parseFloat(r.str.replace(",", "."));
+    const ok = Number.isFinite(n) && n >= 0;
+    const fromUnit = dir === "si" ? a.siUnit[locale] : a.convUnit[locale];
+    const toUnit = dir === "si" ? a.convUnit[locale] : a.siUnit[locale];
+    const out = ok
+      ? dir === "si"
+        ? fmt(siToConv(a, n), a.convDecimals)
+        : fmt(convToSi(a, n), a.siDecimals)
+      : "—";
+    return { r, a, ok, fromUnit, toUnit, out };
+  });
+
+  function update(key: number, patch: Partial<Row>) {
+    setRows((rs) => rs.map((r) => (r.key === key ? { ...r, ...patch } : r)));
+  }
+  function changeAnalyte(key: number, nextId: string) {
+    const a = getAnalyte(nextId);
+    if (!a) return;
+    // Подставляем типичное значение в выбранной единице, чтобы поле не оставалось в чужом масштабе
+    const start = dir === "si" ? fmt(a.siDefault, a.siDecimals) : fmt(siToConv(a, a.siDefault), a.convDecimals);
+    update(key, { id: nextId, str: start });
+  }
+  function switchDir(next: "si" | "conv") {
+    if (next === dir) return;
+    // Переносим результат в поле ввода: человек видит ту же величину в другой единице
+    setRows((rs) =>
+      rs.map((r) => {
+        const a = getAnalyte(r.id) ?? ANALYTES[0];
+        const n = parseFloat(r.str.replace(",", "."));
+        if (!Number.isFinite(n)) return r;
+        return {
+          ...r,
+          str: next === "conv" ? fmt(siToConv(a, n), a.convDecimals) : fmt(convToSi(a, n), a.siDecimals),
+        };
+      })
+    );
+    setDir(next);
+  }
+  function addRow() {
+    if (rows.length >= MAX_ROWS) return;
+    const a = ANALYTES[0];
+    setRows((rs) => [
+      ...rs,
+      {
+        key: NEXT_KEY.n++,
+        id: a.id,
+        str: dir === "si" ? fmt(a.siDefault, a.siDecimals) : fmt(siToConv(a, a.siDefault), a.convDecimals),
+      },
+    ]);
+  }
+  function removeRow(key: number) {
+    setRows((rs) => (rs.length > 1 ? rs.filter((r) => r.key !== key) : rs));
+  }
+  function savePdf() {
+    track("print", { tool: "blood-test-unit-converter", format: "pdf", rows: rows.length });
+    window.print();
+  }
+
+  const today = new Date().toLocaleDateString(locale === "ru" ? "ru-RU" : "en-GB");
+
+  return (
+    <>
+      <div className="grid gap-5 p-5 md:p-7">
+        <p className="text-[0.95rem] text-[var(--ink-soft)]">{c.manyHint}</p>
+        <div role="radiogroup" className="flex flex-wrap gap-2">
+          {(["si", "conv"] as const).map((d) => (
+            <button
+              key={d}
+              type="button"
+              role="radio"
+              aria-checked={dir === d}
+              onClick={() => switchDir(d)}
+              className={`min-h-[2.75rem] rounded-xl border px-3.5 text-[0.9rem] font-semibold ${
+                dir === d
+                  ? "border-[var(--accent)] bg-[var(--accent-tint)] text-[var(--accent)]"
+                  : "border-[var(--line)] bg-[var(--paper)] text-[var(--ink-soft)]"
+              }`}
+            >
+              {d === "si" ? c.dirSi : c.dirConv}
+            </button>
+          ))}
+        </div>
+
+        <ul className="grid gap-3">
+          {computed.map(({ r, a, fromUnit, toUnit, out }) => (
+            <li
+              key={r.key}
+              className="grid items-end gap-2 sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1fr)_auto]"
+            >
+              <div>
+                <label
+                  htmlFor={`bum-an-${r.key}`}
+                  className="block text-[0.74rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]"
+                >
+                  {c.analyte}
+                </label>
+                <select
+                  id={`bum-an-${r.key}`}
+                  value={r.id}
+                  onChange={(e) => changeAnalyte(r.key, e.target.value)}
+                  className="mt-1.5 w-full rounded-xl border border-[var(--line)] bg-[var(--paper)] px-3 py-2.5 font-semibold"
+                >
+                  {ANALYTES.map((x) => (
+                    <option key={x.id} value={x.id}>
+                      {x.name[locale]}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div>
+                <label
+                  htmlFor={`bum-v-${r.key}`}
+                  className="block text-[0.74rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]"
+                >
+                  {c.value}, {fromUnit}
+                </label>
+                <input
+                  id={`bum-v-${r.key}`}
+                  type="number"
+                  inputMode="decimal"
+                  min={0}
+                  step={dir === "si" ? a.siStep : 10 ** -a.convDecimals}
+                  value={r.str}
+                  onChange={(e) => update(r.key, { str: e.target.value })}
+                  className="mt-1.5 w-full rounded-xl border border-[var(--line)] bg-[var(--paper)] px-3 py-2.5 font-display text-xl font-semibold tabular-nums"
+                />
+              </div>
+              <div>
+                <p className="block text-[0.74rem] font-bold uppercase tracking-[0.08em] text-[var(--ink-faint)]">
+                  {c.result}
+                </p>
+                <p className="mt-1.5 min-h-[2.9rem] rounded-xl bg-[var(--accent-tint)] px-3 py-2.5 font-display text-xl font-semibold tabular-nums text-[var(--accent)]">
+                  {out}{" "}
+                  <span className="text-[0.8rem] font-semibold text-[var(--ink-soft)]">{toUnit}</span>
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => removeRow(r.key)}
+                disabled={rows.length < 2}
+                aria-label={c.removeRow}
+                className="min-h-[2.75rem] min-w-[2.75rem] rounded-xl border border-[var(--line)] text-[var(--ink-faint)] disabled:opacity-40"
+              >
+                ×
+              </button>
+            </li>
+          ))}
+        </ul>
+
+        <div className="flex flex-wrap gap-3">
+          <button
+            type="button"
+            onClick={addRow}
+            disabled={rows.length >= MAX_ROWS}
+            className="min-h-[2.75rem] rounded-xl border border-[var(--line)] bg-[var(--paper)] px-4 font-semibold disabled:opacity-40"
+          >
+            + {c.addRow}
+          </button>
+          <button
+            type="button"
+            onClick={savePdf}
+            className="min-h-[2.75rem] rounded-xl bg-[var(--brand-strong)] px-4 font-semibold text-[var(--surface)]"
+          >
+            {c.savePdf}
+          </button>
+        </div>
+        <p className="text-[0.8rem] text-[var(--ink-faint)]">{c.pdfHint}</p>
+      </div>
+
+      <div className="border-t border-[var(--line)] bg-[var(--accent-tint)] p-5 md:p-7" aria-live="polite">
+        <p className="sr-only">
+          {computed.map((x) => `${x.a.name[locale]}: ${x.out} ${x.toUnit}`).join("; ")}
+        </p>
+        <p className="text-[0.8rem] leading-relaxed text-[var(--ink-faint)]">{c.disclaimer}</p>
+      </div>
+
+      {/* Только для печати: чистая таблица для PDF, без полей и кнопок */}
+      <div className="bu-print" aria-hidden="true">
+        <h2>{c.printTitle}</h2>
+        <p>
+          {c.printDate}: {today}
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>{c.printMarker}</th>
+              <th>{c.printFrom}</th>
+              <th>{c.printTo}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {computed.map(({ r, a, fromUnit, toUnit, out }) => (
+              <tr key={r.key}>
+                <td>{a.name[locale]}</td>
+                <td>
+                  {r.str || "—"} {fromUnit}
+                </td>
+                <td>
+                  {out} {toUnit}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p>{c.disclaimer}</p>
+        <p>
+          {c.printSource}: 24zdorovie.com/{locale}/tools/blood-test-unit-converter
+        </p>
+      </div>
+    </>
+  );
+}
+
 export function BloodUnitConverter({ locale = "ru" }: { locale?: Locale }) {
   const c = COPY[locale] ?? COPY.ru;
 
+  const [mode, setMode] = useState<"one" | "many">("one");
   const [id, setId] = useState(ANALYTES[0].id);
   const analyte = getAnalyte(id) ?? ANALYTES[0];
 
@@ -123,6 +388,28 @@ export function BloodUnitConverter({ locale = "ru" }: { locale?: Locale }) {
       data-accent="clay"
       className="not-prose my-10 overflow-hidden rounded-2xl border border-[var(--line)] bg-[var(--surface)]"
     >
+      <div role="radiogroup" className="flex gap-2 border-b border-[var(--line)] p-3 md:px-7">
+        {(["one", "many"] as const).map((m) => (
+          <button
+            key={m}
+            type="button"
+            role="radio"
+            aria-checked={mode === m}
+            onClick={() => setMode(m)}
+            className={`min-h-[2.75rem] rounded-xl px-3.5 text-[0.92rem] font-semibold ${
+              mode === m
+                ? "bg-[var(--accent-tint)] text-[var(--accent)]"
+                : "text-[var(--ink-soft)] hover:bg-[var(--surface-2)]"
+            }`}
+          >
+            {m === "one" ? c.modeOne : c.modeMany}
+          </button>
+        ))}
+      </div>
+      {mode === "many" ? (
+        <MultiConverter locale={locale} c={c} />
+      ) : (
+        <>
       <div className="grid gap-6 p-5 md:p-7">
         {/* Выбор показателя */}
         <div>
@@ -231,6 +518,8 @@ export function BloodUnitConverter({ locale = "ru" }: { locale?: Locale }) {
 
         <p className="mt-5 text-[0.8rem] leading-relaxed text-[var(--ink-faint)]">{c.disclaimer}</p>
       </div>
+        </>
+      )}
     </section>
   );
 }
