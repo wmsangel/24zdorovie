@@ -88,7 +88,7 @@ export function TgSlideIn({ locale }: { locale: Locale }) {
   return (
     <aside
       aria-label={t.title}
-      className="tg-slidein fixed bottom-20 left-4 right-4 z-40 rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-4 shadow-lg sm:bottom-4 sm:right-auto sm:max-w-sm print:hidden"
+      className="tg-slidein fixed bottom-20 left-4 right-4 z-[41] rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-4 shadow-lg sm:bottom-4 sm:right-auto sm:max-w-sm print:hidden"
     >
       <button
         type="button"

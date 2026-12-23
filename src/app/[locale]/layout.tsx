@@ -214,6 +214,11 @@ export default async function LocaleLayout({
           через src/lib/track.ts (window.iznTrack / очередь iznTrackQ).
         */}
         <Script id="izn-beacon" src="https://b.izntools.com/b.js" strategy="afterInteractive" />
+        {/* Новогодний снег со снеговиком внизу экрана (владелец, 23.12.2026). Общий скрипт сети,
+            сам выключается после 14.01.2027 — тогда эту строку убрать. Холст pointer-events:none,
+            z-index 40; Telegram-плашка и мобильное меню подняты до 41. NewYearDecor (линия и
+            снежинки сверху) не пересекается: он у верхнего края. */}
+        <Script id="izn-snow" src="https://b.izntools.com/snow.js" strategy="afterInteractive" />
         <TrackClicks />
         <NewYearDecor />
       </body>

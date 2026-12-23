@@ -239,7 +239,7 @@ export function Header({ locale }: { locale: Locale }) {
       </div>
 
       {open && (
-        <div id="mobile-menu" ref={panelRef} className="fixed inset-x-0 bottom-0 top-16 z-40 overflow-y-auto border-t border-[var(--line)] bg-[var(--paper)] px-5 py-6 xl:hidden">
+        <div id="mobile-menu" ref={panelRef} className="fixed inset-x-0 bottom-0 top-16 z-[41] overflow-y-auto border-t border-[var(--line)] bg-[var(--paper)] px-5 py-6 xl:hidden">
           <div className="grid gap-2">
             {CATEGORIES.map((c) => (
               <Link
