@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Manrope } from "next/font/google";
 import { notFound } from "next/navigation";
 import { Analytics } from "@/components/Analytics";
+import { adsLoaderScript } from "@/lib/ads-loader";
 import { consentInitScript } from "@/lib/consent";
 import { TrackClicks } from "@/components/TrackClicks";
 import { NewYearDecor } from "@/components/NewYearDecor";
@@ -148,17 +149,11 @@ export default async function LocaleLayout({
           согласия GDPR/CCPA; отдельный CMP до показа рекламы не требуется.
         */}
         {/*
-          Загрузчик AdSense обязан стоять именно в <head> на каждой странице:
-          так его требует инструкция Google, по нему же сайт проверяют при
-          подключении и по нему работают автоматические объявления.
-          Через next/script в <body> он бы уехал за пределы head.
+          Подтверждение сайта для AdSense: meta + public/ads.txt. Сам adsbygoogle.js
+          грузится отложенно (скрипт в начале body, src/lib/ads-loader.ts).
         */}
         {ADS.adsense.enabled && ADS.adsense.client && (
-          <script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.adsense.client}`}
-            crossOrigin="anonymous"
-          />
+          <meta name="google-adsense-account" content={ADS.adsense.client} />
         )}
       </head>
       <body className="min-h-screen antialiased">
@@ -193,6 +188,10 @@ export default async function LocaleLayout({
             __html: consentInitScript(),
           }}
         />
+        {/* AdSense по первому действию или в простое — после Consent Mode выше. */}
+        {ADS.adsense.enabled && ADS.adsense.client && (
+          <script dangerouslySetInnerHTML={{ __html: adsLoaderScript(ADS.adsense.client) }} />
+        )}
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-[var(--brand)] focus:px-4 focus:py-2 focus:text-white"
