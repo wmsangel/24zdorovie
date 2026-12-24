@@ -85,6 +85,8 @@ export const POSTS = [
   },
 
   // ── Ср · ЧЕК-ЛИСТ (карусель) ──
+  // Пункты — из статей /ru/sleep/gigiena-sna и /en/sleep/sleep-hygiene-basics (там же sources),
+  // 7:00 → 23:15 (пять циклов + 15 минут на засыпание) и постоянный подъём — со страницы калькулятора.
   {
     id: "son-gigiena", week: 1, day: "Ср", format: "reel", rubric: "Чек-лист",
     page: "/tools/sleep-calculator",
@@ -98,18 +100,19 @@ export const POSTS = [
         items: [
           { ok: true, text: { ru: "Один и тот же подъём — даже в выходные", en: "The same wake-up time — weekends included" } },
           { ok: true, text: { ru: "Спальня тёмная, тихая и прохладная", en: "A dark, quiet, cool bedroom" } },
-          { ok: true, text: { ru: "Кофеин — не позже, чем за 8 часов до сна", en: "No caffeine within 8 hours of bed" } },
+          { ok: true, text: { ru: "Последний кофе — до середины дня", en: "Last coffee before midday" } },
           { ok: false, text: { ru: "Телефон в кровати до засыпания", en: "The phone in bed until you fall asleep" } },
           { ok: false, text: { ru: "«Досыпать» по выходным до обеда", en: "Sleeping in until noon on weekends" } },
         ] },
       { type: "cta",
         title: { ru: "Во сколько ложиться?", en: "When should you go to bed?" },
         sub: { ru: "Калькулятор сна по циклам — с честным окном погрешности. Ссылка в профиле", en: "A sleep calculator by cycles — with an honest margin of error. Link in bio" },
-        pill: { ru: "24zdorovie.com", en: "24zdorovie.com" } },
+        pill: { ru: "24zdorovie.com", en: "24zdorovie.com" },
+        viz: { type: "example", a: { ru: "Подъём в 7:00", en: "Up at 7:00" }, b: { ru: "отбой ≈ 23:15", en: "in bed ≈ 23:15" } } },
     ],
     caption: {
-      ru: "Гигиена сна без мистики 😴\n\nБольше всего решает не «ритуал», а постоянный подъём — даже в выходные. Плюс тёмная прохладная спальня и кофеин не на ночь. А вот телефон в кровати и «досыпы» до обеда — против вас.\n\nВо сколько ложиться под ваш подъём — калькулятор сна на сайте, ссылка в профиле.",
-      en: "Sleep hygiene without the mysticism 😴\n\nWhat matters most isn't a «ritual» but a consistent wake-up time — weekends included. Add a dark, cool bedroom and no late caffeine. The phone in bed and weekend lie-ins work against you.\n\nWhat bedtime fits your wake-up — sleep calculator on the site, link in bio.",
+      ru: "Гигиена сна без мистики 😴\n\nБольше всего решает не «ритуал», а постоянный подъём — даже в выходные. Плюс тёмная прохладная спальня и последний кофе до середины дня. А вот телефон в кровати и «досыпы» до обеда — против вас.\n\nВо сколько ложиться под ваш подъём — калькулятор сна на сайте, ссылка в профиле.",
+      en: "Sleep hygiene without the mysticism 😴\n\nWhat matters most isn't a «ritual» but a consistent wake-up time — weekends included. Add a dark, cool bedroom and your last coffee before midday. The phone in bed and weekend lie-ins work against you.\n\nWhat bedtime fits your wake-up — sleep calculator on the site, link in bio.",
     },
     hashtags: {
       ru: "#24zdorovie #сон #гигиенасна #режимдня #восстановление",

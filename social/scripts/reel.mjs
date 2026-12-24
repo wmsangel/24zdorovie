@@ -120,13 +120,18 @@ const VIZ = {
     }).join("") + g(0, ROW * rows.length + 14, note.svg, at(t, 1.7, 0.6)) };
   },
   async example(v) {
-    const a = await line(v.a[L], 60, "#ffffff"), b = await line(v.b[L], 60, BRAND);
-    const bw = b.w + 80, x2 = a.w + 170;
+    let a, b, bw, x2, size = 64;
+    do { // подбираем кегль, чтобы строка поместилась по ширине
+      size -= 4;
+      a = await line(v.a[L], size, "#ffffff"); b = await line(v.b[L], size, BRAND);
+      bw = b.w + 80; x2 = a.w + 170;
+    } while (x2 + bw > CW && size > 36);
+    if (x2 + bw > CW) throw new Error(`${id} ${L}: пример не помещается по ширине`);
     return { h: 130, draw: (t) => {
       const e = at(t, 0, 0.6), ar = at(t, 0.4, 0.6), f = at(t, 0.8, 0.7);
-      return g(-50 * (1 - e), 30, a.svg, e)
+      return g(-50 * (1 - e), (130 - a.h) / 2, a.svg, e)
         + (ar > 0 ? `<path d="M${a.w + 34} 65 h${(90 * ar).toFixed(1)} m-22 -22 l22 22 l-22 22" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="${ar.toFixed(3)}"/>` : "")
-        + g(x2 + 60 * (1 - f), 0, rect(0, 0, bw, 130, 30, "#ffffff") + g(40, 30, b.svg), f);
+        + g(x2 + 60 * (1 - f), 0, rect(0, 0, bw, 130, 30, "#ffffff") + g(40, (130 - b.h) / 2, b.svg), f);
     } };
   },
 };
