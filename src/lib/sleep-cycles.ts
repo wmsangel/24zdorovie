@@ -89,7 +89,7 @@ export function wakeTimesForBed(bedAt: number, settings: CycleSettings = {}): Cy
 /**
  * Окно пробуждения при крайних значениях длительности цикла.
  * Показывает, во что превращается «точное» время, если ваш цикл
- * не 90 минут, а 75 или 105.
+ * не 90 минут, а 70 или 120.
  */
 export function cycleWindow(anchor: number, cycles: number, latency: number, forward: boolean) {
   const shortest = cycles * CYCLE_RANGE.min;
