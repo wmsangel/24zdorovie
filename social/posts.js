@@ -28,8 +28,8 @@ export const POSTS = [
         title: { ru: "Ориентир — по весу", en: "Start from body weight" },
         body: { ru: "Большинству взрослых хватает 1,2–1,6 г белка на кг массы тела в день. Это не «чем больше, тем лучше».", en: "For most adults 1.2–1.6 g of protein per kg of body weight a day is enough. More is not automatically better." } },
       { type: "text", n: 2,
-        title: { ru: "Важнее — распределение", en: "Spread it through the day" },
-        body: { ru: "Тело усваивает белок порциями. 25–35 г в каждый приём работает лучше, чем всё за ужином.", en: "The body uses protein in portions. 25–35 g per meal works better than loading it all at dinner." } },
+        title: { ru: "Разделите на приёмы", en: "Spread it through the day" },
+        body: { ru: "0,3–0,4 г белка на кг веса за приём, 3–5 приёмов в день — лучше, чем весь белок за ужином.", en: "0.3–0.4 g of protein per kg of body weight per meal, 3–5 meals a day — better than loading it all at dinner." } },
       { type: "text", n: 3,
         title: { ru: "Еда, а не порошок", en: "Food first, powder second" },
         body: { ru: "Яйца, творог, рыба, бобовые, мясо. Протеин в порошке — удобство, когда норму трудно добрать едой, а не волшебство.", en: "Eggs, dairy, fish, legumes, meat. Powder is convenience when food falls short — not a shortcut." } },
@@ -39,8 +39,8 @@ export const POSTS = [
         pill: { ru: "24zdorovie.com", en: "24zdorovie.com" } },
     ],
     caption: {
-      ru: "«Сколько белка в день?» — без фанатизма 💪\n\nБольшинству взрослых хватает 1,2–1,6 г на кг веса. Важнее не разовая доза, а распределение по приёмам (25–35 г за раз) и еда, а не порошок.\n\nПосчитать свою норму по весу и цели — калькулятор на сайте, ссылка в профиле.",
-      en: "\"How much protein a day?\" — without the fanaticism 💪\n\nMost adults need 1.2–1.6 g per kg of body weight. What matters is spreading it across meals (25–35 g each) and real food over powder.\n\nWork out your own target by weight and goal — calculator on the site, link in bio.",
+      ru: "«Сколько белка в день?» — без фанатизма 💪\n\nБольшинству взрослых хватает 1,2–1,6 г на кг веса. Дневную норму лучше разделить: 0,3–0,4 г на кг веса за приём, 3–5 приёмов в день. И сначала еда, а порошок — для удобства.\n\nПосчитать свою норму по весу и цели — калькулятор на сайте, ссылка в профиле.",
+      en: "\"How much protein a day?\" — without the fanaticism 💪\n\nMost adults need 1.2–1.6 g per kg of body weight. Split the daily total: 0.3–0.4 g per kg of body weight per meal, 3–5 meals a day. Food first, powder for convenience.\n\nWork out your own target by weight and goal — calculator on the site, link in bio.",
     },
     hashtags: {
       ru: "#24zdorovie #белок #питание #рациондня #здоровье",
