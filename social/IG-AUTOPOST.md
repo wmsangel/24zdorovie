@@ -14,7 +14,7 @@
 - `status: todo` — запись ещё не написана: не публиковать, отчитаться диспетчеру.
 - В журнале уже есть пара `id`+`account` — пропустить этот аккаунт (повтор хуже пропуска).
 - Слайды нет в `social/out/`: `cd social && source ~/.nvm/nvm.sh && nvm use 22 && node scripts/social-slides.mjs <id>`.
-  Для `format: reel` ещё `node scripts/reel.mjs <id> ru` и `… en` → `social/out/reels/<id>-<ru|en>.mp4` (1080×1920, ~21 с).
+  Для `format: reel` ещё `node scripts/reel.mjs <id> ru` и `… en` → `social/out/reels/<id>-<ru|en>.mp4` (1080×1920, ~24 с, анимация по кадрам; слайды PNG ему не нужны).
 - Файлы: carousel/post — `social/out/<id>-<ru|en>-NN-<square|story>.png` по порядку; reel — mp4.
 
 ## 2. Проверка ПЕРЕД каждой публикацией (все пункты, иначе СТОП по этому аккаунту и отчёт)

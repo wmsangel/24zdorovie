@@ -11,6 +11,9 @@
  * Форматы: carousel (разбор/чек-лист), post (миф-факт/промо, 1 слайд),
  * story (чистый фон под нативный стикер-квиз/опрос в IG).
  *
+ * `viz` у слайда рилса — движущаяся схема (scripts/reel.mjs: scale, meals, bars, example);
+ * её цифры тоже должны быть на странице `page`. В PNG-слайдах viz не рисуется.
+ *
  * Тон — честный, доказательный, без обещаний «чудо-результата» (тема здоровья).
  * Реклама не маркируется (органика). Типы слайдов: cover, text, list, cta, myth, story.
  */
@@ -26,17 +29,30 @@ export const POSTS = [
         sub: { ru: "простой ориентир без фанатизма", en: "a simple target, no fanaticism" } },
       { type: "text", n: 1,
         title: { ru: "Ориентир — по весу", en: "Start from body weight" },
-        body: { ru: "Большинству взрослых хватает 1,2–1,6 г белка на кг массы тела в день. Это не «чем больше, тем лучше».", en: "For most adults 1.2–1.6 g of protein per kg of body weight a day is enough. More is not automatically better." } },
+        body: { ru: "Большинству взрослых хватает 1,2–1,6 г белка на кг массы тела в день. Это не «чем больше, тем лучше».", en: "For most adults 1.2–1.6 g of protein per kg of body weight a day is enough. More is not automatically better." },
+        viz: { type: "scale", from: 0.8, to: 2.2, zone: [1.2, 1.6], unit: { ru: "г/кг в день", en: "g/kg a day" },
+          low: { ru: "минимум RDA", en: "RDA minimum" }, high: { ru: "силовые, набор", en: "strength, gaining" } } },
       { type: "text", n: 2,
         title: { ru: "Разделите на приёмы", en: "Spread it through the day" },
-        body: { ru: "0,3–0,4 г белка на кг веса за приём, 3–5 приёмов в день — лучше, чем весь белок за ужином.", en: "0.3–0.4 g of protein per kg of body weight per meal, 3–5 meals a day — better than loading it all at dinner." } },
+        body: { ru: "0,3–0,4 г белка на кг веса за приём, 3–5 приёмов в день — лучше, чем весь белок за ужином.", en: "0.3–0.4 g of protein per kg of body weight per meal, 3–5 meals a day — better than loading it all at dinner." },
+        viz: { type: "meals", min: 3, max: 5, label: { ru: "3–5 приёмов с белком в день", en: "3–5 protein meals a day" } } },
       { type: "text", n: 3,
         title: { ru: "Еда, а не порошок", en: "Food first, powder second" },
-        body: { ru: "Яйца, творог, рыба, бобовые, мясо. Протеин в порошке — удобство, когда норму трудно добрать едой, а не волшебство.", en: "Eggs, dairy, fish, legumes, meat. Powder is convenience when food falls short — not a shortcut." } },
+        body: { ru: "Яйца, творог, рыба, бобовые, мясо. Протеин в порошке — удобство, когда норму трудно добрать едой, а не волшебство.", en: "Eggs, dairy, fish, legumes, meat. Powder is convenience when food falls short — not a shortcut." },
+        viz: { type: "bars", max: 31,
+          items: [
+            { n: 31, text: { ru: "Куриная грудка, 100 г", en: "Chicken breast, 100 g" } },
+            { n: 17, text: { ru: "Творог 5%, 100 г", en: "Cottage cheese 5%, 100 g" } },
+            { n: 13, text: { ru: "Яйца, 2 шт.", en: "Eggs, 2 pcs" } },
+            { n: 9, text: { ru: "Чечевица варёная, 100 г", en: "Cooked lentils, 100 g" } },
+          ],
+          unit: { ru: "г", en: "g" },
+          note: { ru: "Белок. USDA FoodData Central, округлено", en: "Protein. USDA FoodData Central, rounded" } } },
       { type: "cta",
         title: { ru: "Посчитайте свою норму", en: "Calculate your target" },
         sub: { ru: "Калькулятор белка по весу и цели — бесплатно, ссылка в профиле", en: "Protein calculator by weight and goal — free, link in profile" },
-        pill: { ru: "24zdorovie.com", en: "24zdorovie.com" } },
+        pill: { ru: "24zdorovie.com", en: "24zdorovie.com" },
+        viz: { type: "example", a: { ru: "75 кг", en: "75 kg" }, b: { ru: "90–120 г в день", en: "90–120 g a day" } } },
     ],
     caption: {
       ru: "«Сколько белка в день?» — без фанатизма 💪\n\nБольшинству взрослых хватает 1,2–1,6 г на кг веса. Дневную норму лучше разделить: 0,3–0,4 г на кг веса за приём, 3–5 приёмов в день. И сначала еда, а порошок — для удобства.\n\nПосчитать свою норму по весу и цели — калькулятор на сайте, ссылка в профиле.",
