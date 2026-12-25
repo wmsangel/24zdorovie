@@ -55,4 +55,23 @@ describe("tg-net: повтор только когда запрос не дош�
     expect(isNotSent(netError("UND_ERR_SOCKET"))).toBe(false);
     expect(isNotSent(netError("ECONNREFUSED"))).toBe(true);
   });
+
+  // Сбой 24.12.2026: два адреса Telegram, ни с одним соединение не установилось.
+  function connectFailure(syscall: string) {
+    const sub = (code: string, call: string) => Object.assign(new Error(code), { code, syscall: call });
+    const cause = Object.assign(new AggregateError([sub("ETIMEDOUT", syscall), sub("EHOSTUNREACH", "connect")], ""), {
+      code: "ETIMEDOUT",
+    });
+    return Object.assign(new TypeError("fetch failed"), { cause });
+  }
+
+  it("таймаут на этапе connect по всем адресам: запрос не ушёл, повторять можно", async () => {
+    const { isNotSent } = await load();
+    expect(isNotSent(connectFailure("connect"))).toBe(true);
+  });
+
+  it("таймаут чтения ответа: запрос мог дойти, не повторять", async () => {
+    const { isNotSent } = await load();
+    expect(isNotSent(connectFailure("read"))).toBe(false);
+  });
 });

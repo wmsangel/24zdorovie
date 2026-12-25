@@ -39,10 +39,32 @@ export function causeCodes(error) {
   return codes;
 }
 
-/** Запрос точно не дошёл до сервера: все найденные коды — из списка «не отправлено». */
+/**
+ * Первичные ошибки без обёрток. Node при нескольких адресах (IPv4 + IPv6) кидает
+ * AggregateError с кодом первой из них и без syscall — судить надо по вложенным.
+ */
+function leafErrors(error) {
+  const leaves = [];
+  const seen = new Set();
+  const walk = (e) => {
+    if (!e || typeof e !== "object" || seen.has(e)) return;
+    seen.add(e);
+    if (Array.isArray(e.errors) && e.errors.length) return e.errors.forEach(walk);
+    if (e.cause) walk(e.cause);
+    if (e.code) leaves.push(e);
+  };
+  walk(error);
+  return leaves;
+}
+
+/** ETIMEDOUT безопасен только на этапе connect: таймаут чтения значит, что запрос уже ушёл. */
+const neverSent = (e) =>
+  NOT_SENT_CODES.has(String(e.code)) || (e.code === "ETIMEDOUT" && e.syscall === "connect");
+
+/** Запрос точно не дошёл до сервера: каждая первичная ошибка случилась до отправки. */
 export function isNotSent(error) {
-  const codes = causeCodes(error);
-  return codes.length > 0 && codes.every((c) => NOT_SENT_CODES.has(c));
+  const leaves = leafErrors(error);
+  return leaves.length > 0 && leaves.every(neverSent);
 }
 
 /** Убираем токен бота из любого текста (в т.ч. из URL в сообщении ошибки). */
