@@ -70,7 +70,7 @@
       "dow": "Чт",
       "id": "water-intake",
       "format": "reel",
-      "status": "todo",
+      "status": "ready",
       "page": "/tools/water-intake-calculator"
     },
     {
@@ -78,7 +78,7 @@
       "dow": "Сб",
       "id": "fiber",
       "format": "reel",
-      "status": "todo",
+      "status": "ready",
       "page": "/tools/fiber-calculator"
     },
     {
@@ -86,7 +86,7 @@
       "dow": "Вс",
       "id": "bmi-myth",
       "format": "post",
-      "status": "todo",
+      "status": "ready",
       "page": "/tools/bmi-calculator"
     },
     {
@@ -94,7 +94,7 @@
       "dow": "Вт",
       "id": "zone-2",
       "format": "reel",
-      "status": "todo",
+      "status": "ready",
       "page": "/tools/zone-2-heart-rate-calculator"
     },
     {

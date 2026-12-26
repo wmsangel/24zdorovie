@@ -63,7 +63,8 @@ const wordmark = (size, onDark) =>
   ]);
 
 const FORMATS = {
-  square: { w: 1080, h: 1080, pad: 84 },
+  // «square» — имя в названиях файлов; с 26.12 это 4:5: квадрат сетка профиля обрезала по бокам.
+  square: { w: 1080, h: 1350, pad: 84 },
   story: { w: 1080, h: 1920, pad: 96 },
 };
 

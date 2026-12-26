@@ -111,7 +111,7 @@ const VIZ = {
     } };
   },
   async bars(v) {
-    const rows = await Promise.all(v.items.map(async (it) => ({ n: it.n, name: await line(it.text[L], 36, INK, 600), val: await line(`${it.n} ${v.unit[L]}`, 40, ACCENT) })));
+    const rows = await Promise.all(v.items.map(async (it) => ({ n: it.n, name: await line(it.text[L], 36, INK, 600), val: await line(`${it.n}${v.unit[L] === "%" ? "" : " "}${v.unit[L]}`, 40, ACCENT) })));
     const note = await line(v.note[L], 28, MUTED, 600), ROW = 118, full = CW - 130;
     return { h: ROW * rows.length + 60, draw: (t) => rows.map((r, i) => {
       const e = at(t, i * 0.28, 0.6), b = at(t, 0.2 + i * 0.28, 1), w = (r.n / v.max) * full;
