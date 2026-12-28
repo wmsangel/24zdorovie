@@ -19,7 +19,8 @@
     "tg:status": "node scripts/tg-daily.mjs --status",
     "tg:dry": "node scripts/tg-daily.mjs --dry-run",
     "adsense-ready": "node scripts/adsense-ready.mjs",
-    "offers:check": "node scripts/offers-check.mjs"
+    "offers:check": "node scripts/offers-check.mjs",
+    "pubmed:sync": "node scripts/pubmed-sync.mjs"
   },
   "dependencies": {
     "github-slugger": "^2.0.0",

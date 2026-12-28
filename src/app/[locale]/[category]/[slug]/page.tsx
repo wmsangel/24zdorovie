@@ -11,6 +11,7 @@ import { Newsletter } from "@/components/Newsletter";
 import { ShareBar } from "@/components/ShareBar";
 import { Spotlight } from "@/components/Spotlight";
 import { Toc } from "@/components/Toc";
+import { Sources } from "@/components/Sources";
 import { getCategory } from "@/config/categories";
 import { SITE, type Locale } from "@/config/site";
 import { getAllArticles, getArticle, getRelated, tagSlug } from "@/lib/content";
@@ -172,24 +173,7 @@ export default async function ArticlePage({
 
             {/* Источники — сигнал E-E-A-T для YMYL-тематики */}
             {article.sources && article.sources.length > 0 && (
-              <section className="mt-14">
-                <h2 className="font-display text-2xl font-semibold">{t(locale, "sources_title")}</h2>
-                <ol className="mt-4 space-y-2 text-[0.92rem] text-[var(--ink-soft)]">
-                  {article.sources.map((s, i) => (
-                    <li key={i} className="flex gap-2">
-                      <span className="text-[var(--ink-faint)]">{i + 1}.</span>
-                      <a
-                        href={s.url}
-                        target="_blank"
-                        rel="noopener noreferrer nofollow"
-                        className="underline decoration-[var(--line)] underline-offset-2 transition-colors hover:decoration-[var(--brand)]"
-                      >
-                        {s.title}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </section>
+              <Sources items={article.sources} locale={locale} className="mt-14" />
             )}
 
             {/* Дисклеймер: обязателен для медицинской тематики */}

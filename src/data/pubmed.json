@@ -1,0 +1,4653 @@
+{
+ "checked": "2026-12-28",
+ "records": {
+  "1454084": {
+   "author": "Lichtman SW",
+   "title": "Discrepancy between self-reported and actual caloric intake and exercise in obese subjects.",
+   "year": 1992,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "1615908": {
+   "author": "Kreitzman SN",
+   "title": "Glycogen storage: illusions of easy weight loss, excessive weight regain, and distortions in estimates of body composition.",
+   "year": 1992,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "2305711": {
+   "author": "Mifflin MD",
+   "title": "A new predictive equation for resting energy expenditure in healthy individuals.",
+   "year": 1990,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "3899825": {
+   "author": "Matthews DR",
+   "title": "Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin concentrations in man.",
+   "year": 1985,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "6373687": {
+   "author": "Holloszy JO",
+   "title": "Adaptations of skeletal muscle to endurance exercise and their metabolic consequences.",
+   "year": 1984,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  "6869387": {
+   "author": "Robinson JD",
+   "title": "Determination of ideal body weight for drug dosage calculations.",
+   "year": 1983,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "7477165": {
+   "author": "Wilcox AJ",
+   "title": "Timing of sexual intercourse in relation to ovulation. Effects on the probability of conception, survival of the pregnancy, and sex of the baby.",
+   "year": 1995,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "7987361": {
+   "author": "Armstrong LE",
+   "title": "Urinary indices of hydration status.",
+   "year": 1994,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "8127329": {
+   "author": "Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group",
+   "title": "The effect of vitamin E and beta carotene on the incidence of lung cancer and other cancers in male smokers.",
+   "year": 1994,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "8190152": {
+   "author": "Fiatarone MA",
+   "title": "Exercise training and nutritional supplementation for physical frailty in very elderly people.",
+   "year": 1994,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "8602180": {
+   "author": "Omenn GS",
+   "title": "Effects of a combination of beta carotene and vitamin A on lung cancer and cardiovascular disease.",
+   "year": 1996,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "9099655": {
+   "author": "Appel LJ",
+   "title": "A clinical trial of the effects of dietary patterns on blood pressure. DASH Collaborative Research Group.",
+   "year": 1997,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "9250100": {
+   "author": "Klem ML",
+   "title": "A descriptive study of individuals successful at long-term maintenance of substantial weight loss.",
+   "year": 1997,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "9415946": {
+   "author": "Leproult R",
+   "title": "Sleep loss results in an elevation of cortisol levels the next evening.",
+   "year": 1997,
+   "types": [
+    "Clinical Trial",
+    "Controlled Clinical Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "9588440": {
+   "author": "Ruderman N",
+   "title": "The metabolically obese, normal-weight individual revisited.",
+   "year": 1998,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  "9731851": {
+   "author": "Thys-Jacobs S",
+   "title": "Calcium carbonate and the premenstrual syndrome: effects on premenstrual and menstrual symptoms. Premenstrual Syndrome Study Group.",
+   "year": 1998,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "9880251": {
+   "author": "Levine JA",
+   "title": "Role of nonexercise activity thermogenesis in resistance to fat gain in humans.",
+   "year": 1999,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "10362823": {
+   "author": "Wilcox AJ",
+   "title": "Time of implantation of the conceptus and loss of pregnancy.",
+   "year": 1999,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "10479229": {
+   "author": "Weaver CM",
+   "title": "Choices for achieving adequate dietary calcium with a vegetarian diet.",
+   "year": 1999,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  "11082086": {
+   "author": "Wilcox AJ",
+   "title": "The timing of the \"fertile window\" in the menstrual cycle: day specific estimates from a prospective study.",
+   "year": 2000,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "11126336": {
+   "author": "Dirlewanger M",
+   "title": "Effects of short-term carbohydrate or fat overfeeding on energy expenditure and plasma leptin concentrations in healthy female subjects.",
+   "year": 2000,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "11136953": {
+   "author": "Sacks FM",
+   "title": "Effects on blood pressure of reduced dietary sodium and the Dietary Approaches to Stop Hypertension (DASH) diet. DASH-Sodium Collaborative Research Group.",
+   "year": 2001,
+   "types": [
+    "Clinical Trial",
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "11153730": {
+   "author": "Tanaka H",
+   "title": "Age-predicted maximal heart rate revisited.",
+   "year": 2001,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "11176917": {
+   "author": "NIH Consensus Development Panel on Osteoporosis Prevention, Diagnosis, and Therapy",
+   "title": "Osteoporosis prevention, diagnosis, and therapy.",
+   "year": 2001,
+   "types": [
+    "Consensus Statement",
+    "Consensus Development Conference, NIH",
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "11333990": {
+   "author": "Tuomilehto J",
+   "title": "Prevention of type 2 diabetes mellitus by changes in lifestyle among subjects with impaired glucose tolerance.",
+   "year": 2001,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "11556941": {
+   "author": "Kroenke K",
+   "title": "The PHQ-9: validity of a brief depression severity measure.",
+   "year": 2001,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Validation Study"
+   ]
+  },
+  "11788828": {
+   "author": "Enattah NS",
+   "title": "Identification of a variant associated with adult-type hypolactasia.",
+   "year": 2002,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "11883916": {
+   "author": "Stewart TM",
+   "title": "Rigid vs. flexible dieting: association with eating disorder symptoms in nonobese women.",
+   "year": 2002,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "12076414": {
+   "author": "Herxheimer A",
+   "title": "Melatonin for the prevention and treatment of jet lag.",
+   "year": 2002,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "12243633": {
+   "author": "Spiegel K",
+   "title": "Effect of sleep deprivation on response to immunization.",
+   "year": 2002,
+   "types": [
+    "Letter",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "12376390": {
+   "author": "Valtin H",
+   "title": "\"Drink at least eight glasses of water a day.\" Really? Is there scientific evidence for \"8 x 8\"?",
+   "year": 2002,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "12493255": {
+   "author": "Lewington S",
+   "title": "Age-specific relevance of usual blood pressure to vascular mortality: a meta-analysis of individual data for one million adults in 61 prospective studies.",
+   "year": 2002,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "12499343": {
+   "author": "Heaney RP",
+   "title": "Human serum 25-hydroxycholecalciferol response to extended oral dosing with cholecalciferol.",
+   "year": 2003,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "12517470": {
+   "author": "Heikkinen T",
+   "title": "The common cold.",
+   "year": 2003,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "12535435": {
+   "author": "Marinho VC",
+   "title": "Fluoride toothpastes for preventing dental caries in children and adolescents.",
+   "year": 2003,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "12610029": {
+   "author": "Lindström J",
+   "title": "The diabetes risk score: a practical tool to predict type 2 diabetes risk.",
+   "year": 2003,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "12683469": {
+   "author": "Van Dongen HP",
+   "title": "The cumulative cost of additional wakefulness: dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation.",
+   "year": 2003,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "12716665": {
+   "author": "Mensink RP",
+   "title": "Effects of dietary fatty acids and carbohydrates on the ratio of serum total to HDL cholesterol and on serum lipids and apolipoproteins: a meta-analysis of 60 controlled trials.",
+   "year": 2003,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "12945830": {
+   "author": "Branch JD",
+   "title": "Effect of creatine supplementation on body composition and performance: a meta-analysis.",
+   "year": 2003,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Meta-Analysis"
+   ]
+  },
+  "13470504": {
+   "author": "KARVONEN MJ",
+   "title": "The effects of training on heart rate; a longitudinal study.",
+   "year": 1957,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "14652086": {
+   "author": "Hayashi M",
+   "title": "The alerting effects of caffeine, bright light and face washing after a short daytime nap.",
+   "year": 2003,
+   "types": [
+    "Clinical Trial",
+    "Controlled Clinical Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "14711538": {
+   "author": "Rotterdam ESHRE/ASRM-Sponsored PCOS Consensus Workshop Group",
+   "title": "Revised 2003 consensus on diagnostic criteria and long-term health risks related to polycystic ovary syndrome.",
+   "year": 2004,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Consensus Statement"
+   ]
+  },
+  "14726171": {
+   "author": "WHO Expert Consultation",
+   "title": "Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies.",
+   "year": 2004,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "15068981": {
+   "author": "Padayatty SJ",
+   "title": "Vitamin C pharmacokinetics: implications for oral and intravenous use.",
+   "year": 2004,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "15152061": {
+   "author": "Buchbinder R",
+   "title": "Clinical practice. Plantar fasciitis.",
+   "year": 2004,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "15354048": {
+   "author": "Persinger R",
+   "title": "Consistency of the talk test for exercise prescription.",
+   "year": 2004,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "15450165": {
+   "author": "Walker MP",
+   "title": "Sleep-dependent learning and memory consolidation.",
+   "year": 2004,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  "15586779": {
+   "author": "Ohayon MM",
+   "title": "Meta-analysis of quantitative sleep parameters from childhood to old age in healthy individuals: developing normative sleep values across the human lifespan.",
+   "year": 2004,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "15829535": {
+   "author": "Almond CS",
+   "title": "Hyponatremia among runners in the Boston Marathon.",
+   "year": 2005,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "15883556": {
+   "author": "Frankenfield D",
+   "title": "Comparison of predictive equations for resting metabolic rate in healthy nonobese and obese adults: a systematic review.",
+   "year": 2005,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "16002825": {
+   "author": "Wing RR",
+   "title": "Long-term weight loss maintenance.",
+   "year": 2005,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  "16029679": {
+   "author": "Bissett DL",
+   "title": "Niacinamide: A B vitamin that improves aging facial skin appearance.",
+   "year": 2005,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "16204431": {
+   "author": "Lovallo WR",
+   "title": "Caffeine stimulation of cortisol secretion across the waking hours in relation to caffeine intake levels.",
+   "year": 2005,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "16339467": {
+   "author": "Saver JL",
+   "title": "Time is brain--quantified.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "16430681": {
+   "author": "Seiler KS",
+   "title": "Quantifying training intensity distribution in elite endurance athletes: is there evidence for an \"optimal\" distribution?",
+   "year": 2006,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "16453985": {
+   "author": "Zhang B",
+   "title": "Sex differences in insomnia: a meta-analysis.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis"
+   ]
+  },
+  "16611951": {
+   "author": "Mozaffarian D",
+   "title": "Trans fatty acids and cardiovascular disease.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "16687322": {
+   "author": "Wittmann M",
+   "title": "Social jetlag: misalignment of biological and social time.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "16717171": {
+   "author": "Spitzer RL",
+   "title": "A brief measure for assessing generalized anxiety disorder: the GAD-7.",
+   "year": 2006,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "16796222": {
+   "author": "Brooks A",
+   "title": "A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative?",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "16882901": {
+   "author": "Digiovanni BF",
+   "title": "Plantar fascia-specific stretching exercise improves outcomes in patients with chronic plantar fasciitis. A prospective clinical trial with two-year follow-up.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ]
+  },
+  "17101527": {
+   "author": "LaForgia J",
+   "title": "Effects of exercise intensity and duration on the excess post-exercise oxygen consumption.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "17277604": {
+   "author": "American College of Sports Medicine",
+   "title": "American College of Sports Medicine position stand. Exercise and fluid replacement.",
+   "year": 2007,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ]
+  },
+  "17468581": {
+   "author": "Gellish RL",
+   "title": "Longitudinal modeling of the relationship between age and maximal heart rate.",
+   "year": 2007,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "17636786": {
+   "author": "Thomas DE",
+   "title": "Low glycaemic index or low glycaemic load diets for overweight and obesity.",
+   "year": 2007,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "17762377": {
+   "author": "Haskell WL",
+   "title": "Physical activity and public health: updated recommendation for adults from the American College of Sports Medicine and the American Heart Association.",
+   "year": 2007,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "17909417": {
+   "author": "Nattiv A",
+   "title": "American College of Sports Medicine position stand. The female athlete triad.",
+   "year": 2007,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "17940147": {
+   "author": "Buist I",
+   "title": "No effect of a graded training program on the number of running-related injuries in novice runners: a randomized controlled trial.",
+   "year": 2008,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "18046911": {
+   "author": "Mukherjee S",
+   "title": "Retinoids in the treatment of skin aging: an overview of clinical efficacy and safety.",
+   "year": 2006,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "18292978": {
+   "author": "Kanis JA",
+   "title": "FRAX and the assessment of fracture probability in men and women from the UK.",
+   "year": 2008,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "18334580": {
+   "author": "Nieman LK",
+   "title": "The diagnosis of Cushing's syndrome: an Endocrine Society Clinical Practice Guideline.",
+   "year": 2008,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "18367736": {
+   "author": "Detrano R",
+   "title": "Coronary calcium as a predictor of coronary events in four racial or ethnic groups.",
+   "year": 2008,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "18540046": {
+   "author": "Nathan DM",
+   "title": "Translating the A1C assay into estimated average glucose values.",
+   "year": 2008,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "18787373": {
+   "author": "Hill EE",
+   "title": "Exercise and circulating cortisol levels: the intensity threshold effect.",
+   "year": 2008,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "19171857": {
+   "author": "Harris WS",
+   "title": "Omega-6 fatty acids and risk for cardiovascular disease: a science advisory from the American Heart Association Nutrition Subcommittee of the Council on Nutrition, Physical Activity, and Metabolism; Council on Cardiovascular Nursing; and Council on Epidemiology and Prevention.",
+   "year": 2009,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "19204579": {
+   "author": "American College of Sports Medicine",
+   "title": "American College of Sports Medicine position stand. Progression models in resistance training for healthy adults.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ]
+  },
+  "19299006": {
+   "author": "Prospective Studies Collaboration",
+   "title": "Body-mass index and cause-specific mortality in 900 000 adults: collaborative analyses of 57 prospective studies.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "19381015": {
+   "author": "Stanhope KL",
+   "title": "Consuming fructose-sweetened, not glucose-sweetened, beverages increases visceral adiposity and lipids and decreases insulin sensitivity in overweight/obese humans.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "19454641": {
+   "author": "Kodama S",
+   "title": "Cardiorespiratory fitness as a quantitative predictor of all-cause mortality and cardiovascular events in healthy men and women: a meta-analysis.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "19509380": {
+   "author": "Kamstrup PR",
+   "title": "Genetically elevated lipoprotein(a) and increased risk of myocardial infarction.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "19526214": {
+   "author": "Sievenpiper JL",
+   "title": "Effect of non-oil-seed pulses on glycaemic control: a systematic review and meta-analysis of randomised controlled experimental trials in people with and without diabetes.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "19588334": {
+   "author": "Liu CJ",
+   "title": "Progressive resistance strength training for improving physical function in older adults.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "20032323": {
+   "author": "Clarke R",
+   "title": "Genetic variants associated with Lp(a) lipoprotein level and coronary disease.",
+   "year": 2009,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "20115948": {
+   "author": "Alam M",
+   "title": "Ultrasound tightening of facial and neck skin: a rater-blinded prospective cohort study.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "20130253": {
+   "author": "Sack RL",
+   "title": "Clinical practice. Jet lag.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "20139241": {
+   "author": "van Groningen L",
+   "title": "Cholecalciferol loading dose guideline for vitamin D-deficient adults.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "20167359": {
+   "author": "Sattar N",
+   "title": "Statins and risk of incident diabetes: a collaborative meta-analysis of randomised statin trials.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "20204161": {
+   "author": "Eastman CI",
+   "title": "How To Travel the World Without Jet lag.",
+   "year": 2009,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "20404261": {
+   "author": "Suchy FJ",
+   "title": "National Institutes of Health Consensus Development Conference: lactose intolerance and health.",
+   "year": 2010,
+   "types": [
+    "Consensus Development Conference, NIH",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "20576837": {
+   "author": "Knapik JJ",
+   "title": "Injury reduction effectiveness of assigning running shoes based on plantar shape in Marine Corps basic training.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "20581720": {
+   "author": "Heiderscheit BC",
+   "title": "Effects of step rate manipulation on joint mechanics during running.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "20585008": {
+   "author": "Gulati M",
+   "title": "Heart rate response to exercise stress testing in asymptomatic women: the st. James women take heart project.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "20668659": {
+   "author": "Holt-Lunstad J",
+   "title": "Social relationships and mortality risk: a meta-analytic review.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "20669500": {
+   "author": "Rasmussen KM",
+   "title": "Weight Gain During Pregnancy: Reexamining the Guidelines",
+   "year": 2009,
+   "types": [
+    "Review"
+   ]
+  },
+  "20861519": {
+   "author": "Seiler S",
+   "title": "What is best practice for training intensity and duration distribution in endurance athletes?",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "20935667": {
+   "author": "Rosenbaum M",
+   "title": "Adaptive thermogenesis in humans.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "20962155": {
+   "author": "Wang Z",
+   "title": "Specific metabolic rates of major organs and tissues across adulthood: evaluation by mechanistic model of resting energy expenditure.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Validation Study"
+   ]
+  },
+  "20965889": {
+   "author": "Nordestgaard BG",
+   "title": "Lipoprotein(a) as a cardiovascular risk factor: current status.",
+   "year": 2010,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "21067804": {
+   "author": "Cholesterol Treatment Trialists’ (CTT) Collaboration",
+   "title": "Efficacy and safety of more intensive lowering of LDL cholesterol: a meta-analysis of data from 170,000 participants in 26 randomised trials.",
+   "year": 2010,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "21477680": {
+   "author": "Trussell J",
+   "title": "Contraceptive failure in the United States.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "21502576": {
+   "author": "Miller M",
+   "title": "Triglycerides and cardiovascular disease: a scientific statement from the American Heart Association.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "21558571": {
+   "author": "Garthe I",
+   "title": "Effect of two different weight-loss rates on body composition and strength and power-related performance in elite athletes.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "21646368": {
+   "author": "Holick MF",
+   "title": "Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "21694556": {
+   "author": "Garber CE",
+   "title": "American College of Sports Medicine position stand. Quantity and quality of exercise for developing and maintaining cardiorespiratory, musculoskeletal, and neuromotor fitness in apparently healthy adults: guidance for prescribing exercise.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "21735380": {
+   "author": "Howe TE",
+   "title": "Exercise for preventing and treating osteoporosis in postmenopausal women.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "21735382": {
+   "author": "Yeung SS",
+   "title": "Interventions for preventing lower limb soft-tissue running injuries.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "21735398": {
+   "author": "Herbert RD",
+   "title": "Stretching to prevent or reduce muscle soreness after exercise.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "21872751": {
+   "author": "Hall KD",
+   "title": "Quantification of the effect of energy imbalance on bodyweight.",
+   "year": 2011,
+   "types": [
+    "Comment",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "22029981": {
+   "author": "Sumithran P",
+   "title": "Long-term persistence of hormonal adaptations to weight loss.",
+   "year": 2011,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "22074852": {
+   "author": "Aune D",
+   "title": "Dietary fibre, whole grains, and risk of colorectal cancer: systematic review and dose-response meta-analysis of prospective studies.",
+   "year": 2011,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "22106927": {
+   "author": "Ashwell M",
+   "title": "Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "22184363": {
+   "author": "Manea L",
+   "title": "Optimal cut-off score for diagnosing depression with the Patient Health Questionnaire (PHQ-9): a meta-analysis.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis"
+   ]
+  },
+  "22434603": {
+   "author": "Hall KD",
+   "title": "Energy balance and its components: implications for body weight regulation.",
+   "year": 2012,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "22578422": {
+   "author": "Roenneberg T",
+   "title": "Social jetlag and obesity.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "22739368": {
+   "author": "Staudacher HM",
+   "title": "Fermentable carbohydrate restriction reduces luminal bifidobacteria and gastrointestinal symptoms in patients with irritable bowel syndrome.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "22851802": {
+   "author": "Prather AA",
+   "title": "Sleep and antibody response to hepatitis B vaccination.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Observational Study",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "22971354": {
+   "author": "Jagim AR",
+   "title": "A buffered form of creatine does not promote greater changes in muscle creatine content, body composition, or training adaptations than creatine monohydrate.",
+   "year": 2012,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "23065822": {
+   "author": "Diamanti-Kandarakis E",
+   "title": "Insulin resistance and the polycystic ovary syndrome revisited: an update on mechanisms and implications.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "23139642": {
+   "author": "Moore SC",
+   "title": "Leisure time physical activity of moderate to vigorous intensity and mortality: a large pooled cohort analysis.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23235664": {
+   "author": "Jurgens TM",
+   "title": "Green tea for weight loss and weight maintenance in overweight or obese adults.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "23301732": {
+   "author": "Stabler SP",
+   "title": "Clinical practice. Vitamin B12 deficiency.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "23303913": {
+   "author": "Tchernof A",
+   "title": "Pathophysiology of human visceral obesity: an update.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "23321486": {
+   "author": "Te Morenga L",
+   "title": "Dietary sugars and body weight: systematic review and meta-analyses of randomised controlled trials and cohort studies.",
+   "year": 2012,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "23343063": {
+   "author": "Jha P",
+   "title": "21st-century hazards of smoking and benefits of cessation in the United States.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23347102": {
+   "author": "Ebrahim IO",
+   "title": "Alcohol and sleep I: effects on normal sleep.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "23388002": {
+   "author": "Thanassoulis G",
+   "title": "Genetic associations with valvular calcification and aortic stenosis.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23439798": {
+   "author": "Chandrasekhar K",
+   "title": "A prospective, randomized double-blind, placebo-controlled study of safety and efficacy of a high-concentration full-spectrum extract of ashwagandha root in reducing stress and anxiety in adults.",
+   "year": 2012,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "23440782": {
+   "author": "Hemilä H",
+   "title": "Vitamin C for preventing and treating the common cold.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "23446906": {
+   "author": "Leidy HJ",
+   "title": "Beneficial effects of a higher-protein breakfast on the appetitive, hormonal, and neural signals controlling energy intake regulation in overweight/obese, \"breakfast-skipping,\" late-adolescent girls.",
+   "year": 2013,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23459093": {
+   "author": "Hofmann SG",
+   "title": "The Efficacy of Cognitive Behavioral Therapy: A Review of Meta-analyses.",
+   "year": 2012,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "23558162": {
+   "author": "He FJ",
+   "title": "Effect of longer term modest salt reduction on blood pressure: Cochrane systematic review and meta-analysis of randomised trials.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "23558164": {
+   "author": "Aburto NJ",
+   "title": "Effect of increased potassium intake on cardiovascular risk factors and disease: systematic review and meta-analyses.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "23589584": {
+   "author": "Peppard PE",
+   "title": "Increased prevalence of sleep-disordered breathing in adults.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "23595657": {
+   "author": "Jensen MT",
+   "title": "Elevated resting heart rate, physical fitness and all-cause mortality: a 16-year follow-up in the Copenhagen Male Study.",
+   "year": 2013,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23644932": {
+   "author": "Age-Related Eye Disease Study 2 Research Group",
+   "title": "Lutein + zeaxanthin and omega-3 fatty acids for age-related macular degeneration: the Age-Related Eye Disease Study 2 (AREDS2) randomized clinical trial.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, N.I.H., Intramural"
+   ]
+  },
+  "23732711": {
+   "author": "Hughes MC",
+   "title": "Sunscreen and prevention of skin aging: a randomized trial.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23741676": {
+   "author": "Telang PS",
+   "title": "Vitamin C in dermatology.",
+   "year": 2013,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "23744611": {
+   "author": "Marjoribanks J",
+   "title": "Selective serotonin reuptake inhibitors for premenstrual syndrome.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "23766439": {
+   "author": "Nielsen RO",
+   "title": "Foot pronation is not associated with increased injury risk in novice runners wearing a neutral shoe: a 1-year prospective cohort study.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Observational Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "23867520": {
+   "author": "Bauer J",
+   "title": "Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group.",
+   "year": 2013,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "23922246": {
+   "author": "Jukic AM",
+   "title": "Length of human pregnancy and contributors to its natural variation.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural"
+   ]
+  },
+  "24004890": {
+   "author": "Brown AW",
+   "title": "Belief beyond the evidence: using the proposed effect of breakfast on obesity to show 2 practices that distort scientific evidence.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "24043665": {
+   "author": "Theisen D",
+   "title": "Influence of midsole hardness of standard cushioned shoes on running-related injury risk.",
+   "year": 2014,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24049929": {
+   "author": "Avci P",
+   "title": "Low-level laser (light) therapy (LLLT) in skin: stimulating, healing, restoring.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "24066036": {
+   "author": "Bacon AP",
+   "title": "VO2max trainability and high intensity interval training in humans: a meta-analysis.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24076059": {
+   "author": "Halmos EP",
+   "title": "A diet low in FODMAPs reduces symptoms of irritable bowel syndrome.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24092765": {
+   "author": "Helms ER",
+   "title": "A systematic review of dietary protein during caloric restriction in resistance trained lean athletes: a case for higher intakes.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "24100287": {
+   "author": "Lauersen JB",
+   "title": "The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "24101874": {
+   "author": "Flament F",
+   "title": "Effect of the sun on visible clinical signs of aging in Caucasian skin.",
+   "year": 2013,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "24136970": {
+   "author": "Xie L",
+   "title": "Sleep drives metabolite clearance from the adult brain.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "24144531": {
+   "author": "Weston KS",
+   "title": "High-intensity interval training in patients with lifestyle-induced cardiometabolic disease: a systematic review and meta-analysis.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "24235903": {
+   "author": "Drake C",
+   "title": "Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24286286": {
+   "author": "Wunsch A",
+   "title": "A controlled trial to determine the efficacy of red and near-infrared light treatment in patient satisfaction, reduction of fine lines, wrinkles, skin roughness, and intradermal collagen density increase.",
+   "year": 2014,
+   "types": [
+    "Controlled Clinical Trial",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24323509": {
+   "author": "Moynihan PJ",
+   "title": "Effect on caries of restricting sugars intake: systematic review to inform WHO guidelines.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "24330605": {
+   "author": "Savaiano DA",
+   "title": "Improving lactose digestion and symptoms of lactose intolerance with a novel galacto-oligosaccharide (RP-G28): a randomized, double-blind clinical trial.",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24339181": {
+   "author": "Gerbault P",
+   "title": "How long have adult humans been consuming milk?",
+   "year": 2013,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "24395196": {
+   "author": "Goyal M",
+   "title": "Meditation programs for psychological stress and well-being: a systematic review and meta-analysis.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Systematic Review"
+   ]
+  },
+  "24416202": {
+   "author": "Killer SC",
+   "title": "No evidence of dehydration with moderate daily coffee intake: a counterbalanced cross-over study in a free-living population.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24493081": {
+   "author": "Yang Q",
+   "title": "Added sugar intake and cardiovascular diseases mortality among US adults.",
+   "year": 2014,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "24550842": {
+   "author": "Stöggl T",
+   "title": "Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training.",
+   "year": 2014,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "24814383": {
+   "author": "Deutz NE",
+   "title": "Protein intake and exercise for optimal muscle function with aging: recommendations from the ESPEN Expert Group.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "24864135": {
+   "author": "Helms ER",
+   "title": "Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "24898233": {
+   "author": "Betts JA",
+   "title": "The causal role of breakfast in energy balance and health: a randomized controlled trial in lean adults.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24898236": {
+   "author": "Dhurandhar EJ",
+   "title": "The effectiveness of breakfast recommendations on weight loss: a randomized controlled trial.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "24912386": {
+   "author": "Hill C",
+   "title": "Expert consensus document. The International Scientific Association for Probiotics and Prebiotics consensus statement on the scope and appropriate use of the term probiotic.",
+   "year": 2014,
+   "types": [
+    "Consensus Statement",
+    "Journal Article"
+   ]
+  },
+  "24934383": {
+   "author": "Yaacob M",
+   "title": "Powered versus manual toothbrushing for oral health.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "24942828": {
+   "author": "Devalia V",
+   "title": "Guidelines for the diagnosis and treatment of cobalamin and folate disorders.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25006718": {
+   "author": "Legro RS",
+   "title": "Letrozole versus clomiphene for infertility in the polycystic ovary syndrome.",
+   "year": 2014,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "25134100": {
+   "author": "Dombrowski SU",
+   "title": "Long term maintenance of weight loss with non-surgical interventions in obese adults: systematic review and meta-analyses of randomised controlled trials.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "25155475": {
+   "author": "Nielsen RØ",
+   "title": "Excessive progression in weekly running distance and risk of running-related injuries: an association which varies according to type of injury.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Observational Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25282031": {
+   "author": "Mortensen SA",
+   "title": "The effect of coenzyme Q10 on morbidity and mortality in chronic heart failure: results from Q-SYMBIO: a randomized double-blind trial.",
+   "year": 2014,
+   "types": [
+    "Clinical Trial, Phase II",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25372709": {
+   "author": "Ekwaru JP",
+   "title": "The importance of body weight for the dose response relationship of oral vitamin D supplementation and serum 25-hydroxyvitamin D in healthy volunteers.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25405876": {
+   "author": "Pratte MA",
+   "title": "An alternative treatment for anxiety: a systematic review of human trial results reported for the Ayurvedic herb ashwagandha (Withania somnifera).",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Systematic Review"
+   ]
+  },
+  "25430861": {
+   "author": "Brinjikji W",
+   "title": "Systematic literature review of imaging features of spinal degeneration in asymptomatic populations.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Systematic Review"
+   ]
+  },
+  "25454674": {
+   "author": "Irish LA",
+   "title": "The role of sleep hygiene in promoting public health: A review of empirical evidence.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  "25459211": {
+   "author": "Purcell K",
+   "title": "The effect of rate of weight loss on long-term weight management: a randomised controlled trial.",
+   "year": 2014,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25535358": {
+   "author": "Chang AM",
+   "title": "Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness.",
+   "year": 2015,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "25638755": {
+   "author": "Bianchi R",
+   "title": "Burnout-depression overlap: a review.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "25678027": {
+   "author": "Horvath S",
+   "title": "Accelerated epigenetic aging in Down syndrome.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25847433": {
+   "author": "Ruotsalainen JH",
+   "title": "Preventing occupational stress in healthcare workers.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "25916341": {
+   "author": "Lal H",
+   "title": "Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults.",
+   "year": 2015,
+   "types": [
+    "Clinical Trial, Phase III",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "25924806": {
+   "author": "Hooper L",
+   "title": "Clinical symptoms, signs and tests for identification of impending and current water-loss dehydration in older people.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "25926512": {
+   "author": "Leidy HJ",
+   "title": "The role of protein in weight loss and maintenance.",
+   "year": 2015,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "25956834": {
+   "author": "Ness-Jensen E",
+   "title": "Lifestyle Intervention in Gastroesophageal Reflux Disease.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "26017594": {
+   "author": "Ingargiola MJ",
+   "title": "Cryolipolysis for fat reduction and body contouring: safety and efficacy of current treatment paradigms.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "26024494": {
+   "author": "Schoenfeld BJ",
+   "title": "Effects of meal frequency on weight loss and body composition: a meta-analysis.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  "26039963": {
+   "author": "Watson NF",
+   "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society.",
+   "year": 2015,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "26118561": {
+   "author": "Prather AA",
+   "title": "Behaviorally Assessed Sleep and Susceptibility to the Common Cold.",
+   "year": 2015,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26221015": {
+   "author": "Nigg BM",
+   "title": "Running shoes and running injuries: mythbusting and a proposal for two new paradigms: 'preferred movement path' and 'comfort filter'.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "26243014": {
+   "author": "Milanović Z",
+   "title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "26372583": {
+   "author": "He M",
+   "title": "Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26378880": {
+   "author": "Chung F",
+   "title": "STOP-Bang Questionnaire: A Practical Approach to Screen for Obstructive Sleep Apnea.",
+   "year": 2016,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "26399868": {
+   "author": "Müller MJ",
+   "title": "Metabolic adaptation to caloric restriction and subsequent refeeding: the Minnesota Starvation Experiment revisited.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26420387": {
+   "author": "Bolland MJ",
+   "title": "Calcium intake and risk of fracture: systematic review.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "26429077": {
+   "author": "Li Y",
+   "title": "Saturated Fats Compared With Unsaturated Fats and Sources of Carbohydrates in Relation to Risk of Coronary Heart Disease: A Prospective Cohort Study.",
+   "year": 2015,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26455884": {
+   "author": "Kaminsky LA",
+   "title": "Reference Standards for Cardiorespiratory Fitness Measured With Cardiopulmonary Exercise Testing: Data From the Fitness Registry and the Importance of Exercise National Database.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26467448": {
+   "author": "Mizumura K",
+   "title": "Delayed onset muscle soreness: Involvement of neurotrophic factors.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "26496458": {
+   "author": "Grossi G",
+   "title": "Stress-related exhaustion disorder--clinical manifestation of burnout? A review of assessment methods, sleep impairments, cognitive disturbances, and neuro-biological and physiological changes in clinical burnout.",
+   "year": 2015,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "26510847": {
+   "author": "Weaver CM",
+   "title": "Calcium plus vitamin D supplementation and risk of fractures: an updated meta-analysis from the National Osteoporosis Foundation.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26595586": {
+   "author": "",
+   "title": "ACOG Committee Opinion No. 651: Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign.",
+   "year": 2015,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "26642915": {
+   "author": "Behm DG",
+   "title": "Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "26719105": {
+   "author": "Plummer F",
+   "title": "Screening for anxiety disorders with the GAD-7 and GAD-2: a systematic review and diagnostic metaanalysis.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "26719667": {
+   "author": "Chaikin L",
+   "title": "Microcurrent stimulation in the treatment of dry and wet macular degeneration.",
+   "year": 2015,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "26801055": {
+   "author": "Blaha MJ",
+   "title": "Role of Coronary Artery Calcium Score of Zero and Other Negative Risk Markers for Cardiovascular Disease: The Multi-Ethnic Study of Atherosclerosis (MESA).",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26864365": {
+   "author": "Chowdhury EA",
+   "title": "The causal role of breakfast in energy balance and health: a randomized controlled trial in obese adults.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "26899133": {
+   "author": "Clark I",
+   "title": "Coffee, caffeine, and sleep: A systematic review of epidemiological studies and randomized controlled trials.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "27030535": {
+   "author": "Peterson CM",
+   "title": "Universal equation for estimating ideal body weight and body weight at any BMI.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "27087396": {
+   "author": "Low MS",
+   "title": "Daily iron supplementation for improving anaemia, iron status and health in menstruating women.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "27102172": {
+   "author": "Schoenfeld BJ",
+   "title": "Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy: A Systematic Review and Meta-Analysis.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27119968": {
+   "author": "Kuyken W",
+   "title": "Efficacy of Mindfulness-Based Cognitive Therapy in Prevention of Depressive Relapse: An Individual Patient Data Meta-analysis From Randomized Trials.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis"
+   ]
+  },
+  "27122601": {
+   "author": "Nordestgaard BG",
+   "title": "Fasting is not routinely required for determination of a lipid profile: clinical and laboratory implications including flagging at desirable concentration cut-points-a joint consensus statement from the European Atherosclerosis Society and European Federation of Clinical Chemistry and Laboratory Medicine.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Consensus Statement"
+   ]
+  },
+  "27136388": {
+   "author": "Fothergill E",
+   "title": "Persistent metabolic adaptation 6 years after \"The Biggest Loser\" competition.",
+   "year": 2016,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "27144627": {
+   "author": "Mearin F",
+   "title": "Bowel Disorders.",
+   "year": 2016,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "27170558": {
+   "author": "Christodoulides S",
+   "title": "Systematic review with meta-analysis: effect of fibre supplementation on chronic idiopathic constipation in adults.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27184287": {
+   "author": "Adolphus K",
+   "title": "The Effects of Breakfast and Breakfast Composition on Cognition in Children and Adolescents: A Systematic Review.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "27213481": {
+   "author": "Verheggen RJ",
+   "title": "A systematic review and meta-analysis on the effects of exercise training versus hypocaloric diet: distinct effects on body weight and visceral adipose tissue.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27217790": {
+   "author": "Borges J",
+   "title": "Photoaging and the clinical utility of fractional laser.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "27218855": {
+   "author": "Roenneberg T",
+   "title": "The Circadian Clock and Human Health.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "27250809": {
+   "author": "Paruthi S",
+   "title": "Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine.",
+   "year": 2016,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  "27259147": {
+   "author": "Koh A",
+   "title": "From Dietary Fiber to Host Physiology: Short-Chain Fatty Acids as Key Bacterial Metabolites.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "27265691": {
+   "author": "Maslach C",
+   "title": "Understanding the burnout experience: recent research and its implications for psychiatry.",
+   "year": 2016,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "27349358": {
+   "author": "Craske MG",
+   "title": "Anxiety.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "27402922": {
+   "author": "Zhang X",
+   "title": "Effects of Magnesium Supplementation on Blood Pressure: A Meta-Analysis of Randomized Double-Blind Placebo-Controlled Trials.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "27423262": {
+   "author": "Global BMI Mortality Collaboration",
+   "title": "Body-mass index and all-cause mortality: individual-participant-data meta-analysis of 239 prospective studies in four continents.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Multicenter Study",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "27431356": {
+   "author": "O'Donnell MJ",
+   "title": "Global and regional effects of potentially modifiable risk factors associated with acute stroke in 32 countries (INTERSTROKE): a case-control study.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "27433992": {
+   "author": "Schoenfeld BJ",
+   "title": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27519678": {
+   "author": "Timmins KA",
+   "title": "Running and Knee Osteoarthritis: A Systematic Review and Meta-analysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27533649": {
+   "author": "Daily JW",
+   "title": "Efficacy of Turmeric Extracts and Curcumin for Alleviating the Symptoms of Joint Arthritis: A Systematic Review and Meta-Analysis of Randomized Clinical Trials.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27557747": {
+   "author": "Cadegiani FA",
+   "title": "Adrenal fatigue does not exist: a systematic review.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "27570626": {
+   "author": "Vickers AJ",
+   "title": "An empirical study of race times in recreational endurance runners.",
+   "year": 2016,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "27604773": {
+   "author": "Matthan NR",
+   "title": "Estimating the reliability of glycemic index values and potential sources of methodological and biological variability.",
+   "year": 2016,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "27673306": {
+   "author": "Silverman MG",
+   "title": "Association Between Lowering LDL-C and Cardiovascular Risk Reduction Among Different Therapeutic Interventions: A Systematic Review and Meta-analysis.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "27724985": {
+   "author": "Ho HV",
+   "title": "The effect of oat β-glucan on LDL-cholesterol, non-HDL-cholesterol and apoB for CVD risk reduction: a systematic review and meta-analysis of randomised-controlled trials.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27743803": {
+   "author": "Itani O",
+   "title": "Short sleep duration and health outcomes: a systematic review, meta-analysis, and meta-regression.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27782911": {
+   "author": "Hyldahl RD",
+   "title": "Mechanisms and Mediators of the Skeletal Muscle Repeated Bout Effect.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "27848962": {
+   "author": "Odenwald MA",
+   "title": "The intestinal epithelial barrier: a therapeutic target?",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "27852613": {
+   "author": "Shaw G",
+   "title": "Vitamin C-enriched gelatin supplementation before intermittent activity augments collagen synthesis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "27881567": {
+   "author": "Ross R",
+   "title": "Importance of Assessing Cardiorespiratory Fitness in Clinical Practice: A Case for Fitness as a Clinical Vital Sign: A Scientific Statement From the American Heart Association.",
+   "year": 2016,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "27891296": {
+   "author": "Anker SD",
+   "title": "Welcome to the ICD-10 code for sarcopenia.",
+   "year": 2016,
+   "types": [
+    "Editorial"
+   ]
+  },
+  "27918798": {
+   "author": "Panagioti M",
+   "title": "Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "27926890": {
+   "author": "Colberg SR",
+   "title": "Physical Activity/Exercise and Diabetes: A Position Statement of the American Diabetes Association.",
+   "year": 2016,
+   "types": [
+    "Review",
+    "Journal Article"
+   ]
+  },
+  "27932366": {
+   "author": "Laukkanen T",
+   "title": "Sauna bathing is inversely associated with dementia and Alzheimer's disease in middle-aged Finnish men.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "27998379": {
+   "author": "Sateia MJ",
+   "title": "Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "27998788": {
+   "author": "Marco ML",
+   "title": "Health benefits of fermented foods: microbiota and beyond.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28145908": {
+   "author": "Miller RH",
+   "title": "Joint Loading in Runners Does Not Initiate Knee Osteoarthritis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28202713": {
+   "author": "Martineau AR",
+   "title": "Vitamin D supplementation to prevent acute respiratory tract infections: systematic review and meta-analysis of individual participant data.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "28332112": {
+   "author": "Rawson ES",
+   "title": "Perspectives on Exertional Rhabdomyolysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28333286": {
+   "author": "Cooney LG",
+   "title": "High prevalence of moderate and severe depressive and anxiety symptoms in polycystic ovary syndrome: a systematic review and meta-analysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "28366332": {
+   "author": "Hilditch CJ",
+   "title": "A review of short naps and sleep inertia: do naps of 30 min or less really avoid sleep inertia and slow-wave sleep?",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28426621": {
+   "author": "",
+   "title": "Committee Opinion No 700: Methods for Estimating the Due Date.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "28445426": {
+   "author": "Boyle NB",
+   "title": "The Effects of Magnesium Supplementation on Subjective Anxiety and Stress-A Systematic Review.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "28459931": {
+   "author": "Trepanowski JF",
+   "title": "Effect of Alternate-Day Fasting on Weight Loss, Weight Maintenance, and Cardioprotection Among Metabolically Healthy Obese Adults: A Randomized Clinical Trial.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ]
+  },
+  "28488692": {
+   "author": "Dinu M",
+   "title": "Mediterranean diet and multiple health outcomes: an umbrella review of meta-analyses of observational studies and randomised trials.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "28504066": {
+   "author": "Alentorn-Geli E",
+   "title": "The Association of Recreational and Competitive Running With Hip and Knee Osteoarthritis: A Systematic Review and Meta-analysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "28515951": {
+   "author": "Hemilä H",
+   "title": "Zinc lozenges and the common cold: a meta-analysis comparing zinc acetate and zinc gluconate, and the role of zinc dosage.",
+   "year": 2017,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "28552551": {
+   "author": "Aune D",
+   "title": "Resting heart rate and the risk of cardiovascular disease, total cancer, and all-cause mortality - A systematic review and dose-response meta-analysis of prospective studies.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "28571724": {
+   "author": "Yonkers KA",
+   "title": "Premenstrual disorders.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28592442": {
+   "author": "Staudacher HM",
+   "title": "The low FODMAP diet: recent advances in understanding its mechanisms and efficacy in IBS.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "28611480": {
+   "author": "Gibson GR",
+   "title": "Expert consensus document: The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on the definition and scope of prebiotics.",
+   "year": 2017,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28615996": {
+   "author": "Kreider RB",
+   "title": "International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28620111": {
+   "author": "Sacks FM",
+   "title": "Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28623613": {
+   "author": "San-Millán I",
+   "title": "Assessment of Metabolic Flexibility by Means of Measuring Blood Lactate, Fat, and Carbohydrate Oxidation Responses to Exercise in Professional Endurance Athletes and Less-Fit Individuals.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "28642676": {
+   "author": "Jäger R",
+   "title": "International Society of Sports Nutrition Position Stand: protein and exercise.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28660890": {
+   "author": "Green R",
+   "title": "Vitamin B(12) deficiency.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "28698222": {
+   "author": "Morton RW",
+   "title": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "28759107": {
+   "author": "Clar C",
+   "title": "Low glycaemic index diets for the prevention of cardiovascular disease.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "28834248": {
+   "author": "Lilja M",
+   "title": "High doses of anti-inflammatory drugs compromise muscle strength and hypertrophic adaptations to resistance training in young adults.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "28834797": {
+   "author": "Schoenfeld BJ",
+   "title": "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "28890167": {
+   "author": "Jike M",
+   "title": "Long sleep duration and health outcomes: A systematic review, meta-analysis and meta-regression.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "28898378": {
+   "author": "Manson JE",
+   "title": "Menopausal Hormone Therapy and Long-term All-Cause and Cause-Specific Mortality: The Women's Health Initiative Randomized Trials.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "28925405": {
+   "author": "Byrne NM",
+   "title": "Intermittent energy restriction improves weight loss efficiency in obese men: the MATADOR study.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "28925645": {
+   "author": "Langan RC",
+   "title": "Vitamin B12 Deficiency: Recognition and Management.",
+   "year": 2017,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "28935689": {
+   "author": "Whittaker GA",
+   "title": "Foot orthoses for plantar heel pain: a systematic review and meta-analysis.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "29016274": {
+   "author": "Van Dam NT",
+   "title": "Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "29032957": {
+   "author": "Stoffel NU",
+   "title": "Iron absorption from oral iron supplements given on consecutive versus alternate days and as single morning doses versus twice-daily split dosing in iron-depleted women: two open-label, randomised controlled trials.",
+   "year": 2017,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ]
+  },
+  "29065496": {
+   "author": "Hewlings SJ",
+   "title": "Curcumin: A Review of Its Effects on Human Health.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29073412": {
+   "author": "Hirshkowitz M",
+   "title": "National Sleep Foundation's sleep time duration recommendations: methodology and results summary.",
+   "year": 2015,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "29080597": {
+   "author": "Hofmann SG",
+   "title": "Mindfulness-Based Interventions for Anxiety and Depression.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29123461": {
+   "author": "Schuchardt JP",
+   "title": "Intestinal Absorption and Factors Influencing Bioavailability of Magnesium-An Update.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29126747": {
+   "author": "Goldberg SB",
+   "title": "Mindfulness-based interventions for psychiatric disorders: A systematic review and meta-analysis.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "29131326": {
+   "author": "von Luckner A",
+   "title": "Magnesium in Migraine Prophylaxis-Is There an Evidence-Based Rationale? A Systematic Review.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "29133356": {
+   "author": "Whelton PK",
+   "title": "2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29156185": {
+   "author": "Hall KD",
+   "title": "Maintenance of Lost Weight and Long-Term Management of Obesity.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29186856": {
+   "author": "Wessels I",
+   "title": "Zinc as a Gatekeeper of Immune Function.",
+   "year": 2017,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29194467": {
+   "author": "Chung KF",
+   "title": "Sleep hygiene education as a treatment of insomnia: a systematic review and meta-analysis.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "29319217": {
+   "author": "Draelos ZD",
+   "title": "The science behind skin care: Moisturizers.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29434552": {
+   "author": "David D",
+   "title": "Why Cognitive Behavioral Therapy Is the Current Gold Standard of Psychotherapy.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "29437910": {
+   "author": "Gyawali CP",
+   "title": "Modern diagnosis of GERD: the Lyon Consensus.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "29451967": {
+   "author": "Carpenter JK",
+   "title": "Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "29477251": {
+   "author": "Cipriani A",
+   "title": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis.",
+   "year": 2018,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review",
+    "Network Meta-Analysis"
+   ]
+  },
+  "29497353": {
+   "author": "Schoenfeld BJ",
+   "title": "How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29514064": {
+   "author": "Rajman L",
+   "title": "Therapeutic Potential of NAD-Boosting Molecules: The In Vivo Evidence.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29514871": {
+   "author": "Nehlig A",
+   "title": "Interindividual Differences in Caffeine Metabolism and Factors Driving Caffeine Consumption.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "29552272": {
+   "author": "Ablon G",
+   "title": "Phototherapy with Light Emitting Diodes: Treating a Broad Range of Medical and Aesthetic Conditions in Dermatology.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29573872": {
+   "author": "Foster NE",
+   "title": "Prevention and treatment of low back pain: evidence, challenges, and promising directions.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29599478": {
+   "author": "Martens CR",
+   "title": "Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD(+) in healthy middle-aged and older adults.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "29643443": {
+   "author": "Horvath S",
+   "title": "DNA methylation-based biomarkers and the epigenetic clock theory of ageing.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "29676281": {
+   "author": "Wood AM",
+   "title": "Risk thresholds for alcohol consumption: combined analysis of individual-participant data for 599 912 current drinkers in 83 prospective studies.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "29676998": {
+   "author": "Levine ME",
+   "title": "An epigenetic biomarker of aging for lifespan and healthspan.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "29690792": {
+   "author": "Schuch FB",
+   "title": "Physical Activity and Incident Depression: A Meta-Analysis of Prospective Cohort Studies.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "29720543": {
+   "author": "Kunutsor SK",
+   "title": "Sauna bathing reduces the risk of stroke in Finnish men and women: A prospective cohort study.",
+   "year": 2018,
+   "types": [
+    "Editorial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "29744770": {
+   "author": "Modell V",
+   "title": "Global report on primary immunodeficiencies: 2018 update from the Jeffrey Modell Centers Network on disease classification, regional trends, treatment modalities, and physician reported outcomes.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "29755363": {
+   "author": "Dupuy O",
+   "title": "An Evidence-Based Approach for Choosing Post-exercise Recovery Techniques to Reduce Markers of Muscle Damage, Soreness, Fatigue, and Inflammation: A Systematic Review With Meta-Analysis.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "29863593": {
+   "author": "Rosenblat MA",
+   "title": "Polarized vs. Threshold Training Intensity Distribution on Endurance Sport Performance: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": 2019,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "29897866": {
+   "author": "Estruch R",
+   "title": "Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Corrected and Republished Article"
+   ]
+  },
+  "29963645": {
+   "author": "Sheppard AL",
+   "title": "Digital eye strain: prevalence, measurement and amelioration.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "30025580": {
+   "author": "Greenland P",
+   "title": "Coronary Calcium Score and Cardiovascular Risk.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "30115967": {
+   "author": "Fiuza-Luces C",
+   "title": "Exercise benefits in cardiovascular disease: beyond attenuation of traditional risk factors.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "30146330": {
+   "author": "GBD 2016 Alcohol Collaborators",
+   "title": "Alcohol use and burden for 195 countries and territories, 1990-2016: a systematic analysis for the Global Burden of Disease Study 2016.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "30165516": {
+   "author": "Williams B",
+   "title": "2018 ESC/ESH Guidelines for the management of arterial hypertension.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "30167963": {
+   "author": "Gorissen SHM",
+   "title": "Protein content and amino acid composition of commercially available plant-based protein isolates.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "30193113": {
+   "author": "Suez J",
+   "title": "Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT.",
+   "year": 2018,
+   "types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30198563": {
+   "author": "Munro MG",
+   "title": "The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "30239905": {
+   "author": "Tefft BC",
+   "title": "Acute sleep deprivation and culpable motor vehicle crash involvement.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "30252388": {
+   "author": "Patel AK",
+   "title": "Physiology, Sleep Stages.",
+   "year": 2024,
+   "types": [
+    "Study Guide"
+   ]
+  },
+  "30293909": {
+   "author": "Bolland MJ",
+   "title": "Effects of vitamin D supplementation on musculoskeletal health: a systematic review, meta-analysis, and trial sequential analysis.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "30294792": {
+   "author": "Ford AC",
+   "title": "Systematic review with meta-analysis: the efficacy of prebiotics, probiotics, synbiotics and antibiotics in irritable bowel syndrome.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "30311830": {
+   "author": "Tähkämö L",
+   "title": "Systematic review of light exposure impact on human circadian rhythm.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "30312372": {
+   "author": "Cruz-Jentoft AJ",
+   "title": "Sarcopenia: revised European consensus on definition and diagnosis.",
+   "year": 2019,
+   "types": [
+    "Consensus Statement",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30368550": {
+   "author": "García-Coronado JM",
+   "title": "Effect of collagen supplementation on osteoarthritis symptoms: a meta-analysis of randomized placebo-controlled trials.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  "30371340": {
+   "author": "Qu H",
+   "title": "Effects of Coenzyme Q10 on Statin-Induced Myopathy: An Updated Meta-Analysis of Randomized Controlled Trials.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "30383278": {
+   "author": "Devries MC",
+   "title": "Changes in Kidney Function Do Not Differ between Healthy Adults Consuming Higher- Compared with Lower- or Normal-Protein Diets: A Systematic Review and Meta-Analysis.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "30415628": {
+   "author": "Bhatt DL",
+   "title": "Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia.",
+   "year": 2019,
+   "types": [
+    "Clinical Trial, Phase III",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30462938": {
+   "author": "Schnadower D",
+   "title": "Lactobacillus rhamnosus GG versus Placebo for Acute Gastroenteritis in Children.",
+   "year": 2018,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30462939": {
+   "author": "Freedman SB",
+   "title": "Multicenter Trial of a Combination Probiotic for Children with Gastroenteritis.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30577937": {
+   "author": "Temple JL",
+   "title": "Review: Trends, Safety, and Recommendations for Caffeine Use in Children and Adolescents.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  "30583725": {
+   "author": "Cioffi I",
+   "title": "Intermittent versus continuous energy restriction on weight loss and cardiometabolic outcomes: a systematic review and meta-analysis of randomized controlled trials.",
+   "year": 2018,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "30596641": {
+   "author": "Liu Z",
+   "title": "A new aging measure captures morbidity and mortality risk across diverse subpopulations from NHANES IV: A cohort study.",
+   "year": 2018,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "30633901": {
+   "author": "Levine B",
+   "title": "Biological Functions of Autophagy Genes: A Disease Perspective.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ]
+  },
+  "30638909": {
+   "author": "Reynolds A",
+   "title": "Carbohydrate quality and human health: a series of systematic reviews and meta-analyses.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "30646252": {
+   "author": "Mandsager K",
+   "title": "Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing.",
+   "year": 2018,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "30681787": {
+   "author": "Choi FD",
+   "title": "Oral Collagen Supplementation: A Systematic Review of Dermatological Applications.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "30696823": {
+   "author": "Jones SE",
+   "title": "Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30700403": {
+   "author": "Sievert K",
+   "title": "Effect of breakfast on weight and energy intake: systematic review and meta-analysis of randomised controlled trials.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "30703272": {
+   "author": "Sherrington C",
+   "title": "Exercise for preventing falls in older people living in the community.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "30712879": {
+   "author": "Slee A",
+   "title": "Pharmacological treatments for generalised anxiety disorder: a systematic review and network meta-analysis.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Systematic Review",
+    "Network Meta-Analysis"
+   ]
+  },
+  "30736888": {
+   "author": "Patil SP",
+   "title": "Treatment of Adult Obstructive Sleep Apnea With Positive Airway Pressure: An American Academy of Sleep Medicine Systematic Review, Meta-Analysis, and GRADE Assessment.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "30744710": {
+   "author": "Monteiro CA",
+   "title": "Ultra-processed foods: what they are and how to identify them.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30827911": {
+   "author": "Depner CM",
+   "title": "Ad libitum Weekend Recovery Sleep Fails to Prevent Metabolic Dysregulation during a Repeating Pattern of Insufficient Sleep and Weekend Recovery Sleep.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30879355": {
+   "author": "Arnett DK",
+   "title": "2019 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "30920354": {
+   "author": "Besedovsky L",
+   "title": "The Sleep-Immune Crosstalk in Health and Disease.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "30921477": {
+   "author": "Lim SS",
+   "title": "Lifestyle changes in women with polycystic ovary syndrome.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "30939250": {
+   "author": "Orben A",
+   "title": "Screens, Teens, and Psychological Well-Being: Evidence From Three Time-Use-Diary Studies.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "30944443": {
+   "author": "Orben A",
+   "title": "The association between adolescent well-being and digital technology use.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "30955975": {
+   "author": "Millwood IY",
+   "title": "Conventional and genetic evidence on alcohol and vascular disease aetiology: a prospective study of 500 000 men and women in China.",
+   "year": 2019,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "30968949": {
+   "author": "Worthington HV",
+   "title": "Home use of interdental cleaning devices, in addition to toothbrushing, for preventing and controlling periodontal diseases and dental caries.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "31000505": {
+   "author": "Evert AB",
+   "title": "Nutrition Therapy for Adults With Diabetes or Prediabetes: A Consensus Report.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "31024339": {
+   "author": "Wiewelhove T",
+   "title": "A Meta-Analysis of the Effects of Foam Rolling on Performance and Recovery.",
+   "year": 2019,
+   "types": [
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  "31039287": {
+   "author": "Guo Q",
+   "title": "Probiotics for the prevention of pediatric antibiotic-associated diarrhea.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "31055680": {
+   "author": "Sim M",
+   "title": "Iron considerations for the athlete: a narrative review.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "31076401": {
+   "author": "Camilleri M",
+   "title": "Leaky gut: mechanisms, measurement and clinical implications in humans.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  "31105044": {
+   "author": "Hall KD",
+   "title": "Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain: An Inpatient Randomized Controlled Trial of Ad Libitum Food Intake.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Intramural"
+   ]
+  },
+  "31141585": {
+   "author": "Lee IM",
+   "title": "Association of Step Volume and Intensity With All-Cause Mortality in Older Women.",
+   "year": 2019,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "31202686": {
+   "author": "Facer-Childs ER",
+   "title": "Resetting the late timing of 'night owls' has a positive impact on mental health and performance.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "31230518": {
+   "author": "Barnes KA",
+   "title": "Normative data for sweating rate, sweat sodium concentration, and sweat sodium loss in athletes: An update and analysis by sport.",
+   "year": 2019,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "31289370": {
+   "author": "Irwin MR",
+   "title": "Sleep and inflammation: partners in sickness and in health.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  "31300334": {
+   "author": "Benjafield AV",
+   "title": "Estimation of the global prevalence and burden of obstructive sleep apnoea: a literature-based analysis.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "31301983": {
+   "author": "Neeland IJ",
+   "title": "Visceral and ectopic fat, atherosclerosis, and cardiometabolic disease: a position statement.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review",
+    "Consensus Statement"
+   ]
+  },
+  "31387262": {
+   "author": "Dimidi E",
+   "title": "Fermented Foods: Definitions and Characteristics, Impact on the Gut Microbiota and Effects on Gastrointestinal Health and Disease.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "31413088": {
+   "author": "Stoffel NU",
+   "title": "Iron absorption from supplements is greater with alternate day than with consecutive day dosing in iron-deficient anemic women.",
+   "year": 2020,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "31427404": {
+   "author": "Misselwitz B",
+   "title": "Update on lactose malabsorption and intolerance: pathogenesis, diagnosis and clinical management.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "31482137": {
+   "author": "Bull JR",
+   "title": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles.",
+   "year": 2019,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "31504418": {
+   "author": "Mach F",
+   "title": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk.",
+   "year": 2020,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "31662037": {
+   "author": "Powers WJ",
+   "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update to the 2018 Guidelines for the Early Management of Acute Ischemic Stroke: A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association.",
+   "year": 2019,
+   "types": [
+    "Editorial"
+   ]
+  },
+  "31756783": {
+   "author": "Serra J",
+   "title": "European society of neurogastroenterology and motility guidelines on functional constipation in adults.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ]
+  },
+  "31881139": {
+   "author": "de Cabo R",
+   "title": "Effects of Intermittent Fasting on Health, Aging, and Disease.",
+   "year": 2019,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "31893580": {
+   "author": "Tsimikas S",
+   "title": "Lipoprotein(a) Reduction in Persons with Cardiovascular Disease.",
+   "year": 2020,
+   "types": [
+    "Clinical Trial, Phase II",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "31945360": {
+   "author": "Bharucha AE",
+   "title": "Mechanisms, Evaluation, and Management of Chronic Constipation.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  "31951670": {
+   "author": "Odgers CL",
+   "title": "Annual Research Review: Adolescent mental health in the digital age: facts, fears, and future directions.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "32011025": {
+   "author": "Sanz M",
+   "title": "Periodontitis and cardiovascular diseases: Consensus report.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review",
+    "Consensus Statement"
+   ]
+  },
+  "32021735": {
+   "author": "Salve J",
+   "title": "Adaptogenic and Anxiolytic Effects of Ashwagandha Root Extract in Healthy Adults: A Double-blind, Randomized, Placebo-controlled Clinical Study.",
+   "year": 2019,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "32051759": {
+   "author": "Fasano A",
+   "title": "All disease begins in the (leaky) gut: role of zonulin-mediated gut permeability in the pathogenesis of some chronic inflammatory diseases.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  "32132002": {
+   "author": "Drouin-Chartier JP",
+   "title": "Egg consumption and risk of cardiovascular disease: three large prospective US cohort studies, systematic review, and updated meta-analysis.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "32179207": {
+   "author": "Kennedy C",
+   "title": "Effect of Coenzyme Q10 on statin-associated myalgia and adherence to statin therapy: A systematic review and meta-analysis.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "32207799": {
+   "author": "Saint-Maurice PF",
+   "title": "Association of Daily Step Count and Step Intensity With Mortality Among US Adults.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "32212520": {
+   "author": "Zondervan KT",
+   "title": "Endometriosis.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "32246999": {
+   "author": "Lacy BE",
+   "title": "Management of Chronic Abdominal Distension and Bloating.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "32328534": {
+   "author": "Soumpasis I",
+   "title": "Real-life insights on menstrual cycles and ovulation using big data.",
+   "year": 2020,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "32349041": {
+   "author": "Szajewska H",
+   "title": "Use of Probiotics for the Management of Acute Gastroenteritis in Children: An Update.",
+   "year": 2020,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "32349356": {
+   "author": "Kaviani M",
+   "title": "Benefits of Creatine Supplementation for Vegetarians Compared to Omnivorous Athletes: A Systematic Review.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "32531291": {
+   "author": "Su GL",
+   "title": "AGA Clinical Practice Guidelines on the Role of Probiotics in the Management of Gastrointestinal Disorders.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "32562735": {
+   "author": "Astrup A",
+   "title": "Saturated Fats and Health: A Reassessment and Proposal for Food-Based Recommendations: JACC State-of-the-Art Review.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "32573926": {
+   "author": "Ferguson CJ",
+   "title": "Links between screen use and depressive symptoms in adolescents over 16 years: Is there evidence for increased harm?",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Video-Audio Media"
+   ]
+  },
+  "32661839": {
+   "author": "McNulty KL",
+   "title": "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Systematic Review",
+    "Network Meta-Analysis"
+   ]
+  },
+  "32699048": {
+   "author": "Naghshi S",
+   "title": "Dietary intake of total, animal, and plant proteins and risk of all cause, cardiovascular, and cancer mortality: systematic review and dose-response meta-analysis of prospective cohort studies.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "32743778": {
+   "author": "Twenge JM",
+   "title": "Not all screen time is created equal: associations with mental health vary by activity and gender.",
+   "year": 2021,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "32827219": {
+   "author": "Hooper L",
+   "title": "Reduction in saturated fat intake for cardiovascular disease.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "32858276": {
+   "author": "Pan Z",
+   "title": "Association of napping and all-cause mortality and incident cardiovascular diseases: a dose-response meta analysis of cohort studies.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  "32865658": {
+   "author": "Godos J",
+   "title": "Egg consumption and cardiovascular risk: a dose-response meta-analysis of prospective cohort studies.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis"
+   ]
+  },
+  "32956536": {
+   "author": "Garrison SR",
+   "title": "Magnesium for skeletal muscle cramps.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "32986097": {
+   "author": "Lowe DA",
+   "title": "Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33133540": {
+   "author": "Herreman L",
+   "title": "Comprehensive overview of the quality of plant- And animal-sourced proteins based on the digestible indispensable amino acid score.",
+   "year": 2020,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "33196154": {
+   "author": "Wood FA",
+   "title": "N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects.",
+   "year": 2020,
+   "types": [
+    "Letter",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33239350": {
+   "author": "Bull FC",
+   "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "33251828": {
+   "author": "El Khoudary SR",
+   "title": "Menopause Transition and Cardiovascular Disease Risk: Implications for Timing of Early Prevention: A Scientific Statement From the American Heart Association.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "33285139": {
+   "author": "Pasricha SR",
+   "title": "Iron deficiency.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "33314019": {
+   "author": "Graudal NA",
+   "title": "Effects of low sodium diet versus high sodium diet on blood pressure, renin, aldosterone, catecholamines, cholesterol, and triglyceride.",
+   "year": 2020,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "33378539": {
+   "author": "Chinoy ED",
+   "title": "Performance of seven consumer sleep-tracking devices compared with polysomnography.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "33398112": {
+   "author": "Marco ML",
+   "title": "The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review",
+    "Consensus Statement"
+   ]
+  },
+  "33512717": {
+   "author": "Allaf M",
+   "title": "Intermittent fasting for the prevention of cardiovascular disease.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "33557850": {
+   "author": "Antonio J",
+   "title": "Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show?",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "33567185": {
+   "author": "Wilding JPH",
+   "title": "Once-Weekly Semaglutide in Adults with Overweight or Obesity.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33586450": {
+   "author": "Filippini T",
+   "title": "Blood Pressure Effects of Sodium Reduction: Dose-Response Meta-Analysis of Experimental Studies.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33626252": {
+   "author": "Jenkins DJA",
+   "title": "Glycemic Index, Glycemic Load, and Cardiovascular Disease and Mortality.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33671664": {
+   "author": "Schoenfeld BJ",
+   "title": "Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "33725341": {
+   "author": "Elliott-Sale KJ",
+   "title": "Methodological Considerations for Studies in Sport and Exercise Science with Women as Participants: A Working Guide for Standards of Practice for Research on Women.",
+   "year": 2021,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "33742704": {
+   "author": "de Miranda RB",
+   "title": "Effects of hydrolyzed collagen supplementation on skin aging: a systematic review and meta-analysis.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "33798465": {
+   "author": "Jolliffe DA",
+   "title": "Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "33865376": {
+   "author": "Mah J",
+   "title": "Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "33888596": {
+   "author": "Yoshino M",
+   "title": "Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "33903147": {
+   "author": "Vasant DH",
+   "title": "British Society of Gastroenterology guidelines on the management of irritable bowel syndrome.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "34002502": {
+   "author": "Cuijpers P",
+   "title": "Psychotherapies for depression: a network meta-analysis covering efficacy, acceptability and long-term outcomes of all main treatment types.",
+   "year": 2021,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "34051883": {
+   "author": "GBD 2019 Tobacco Collaborators",
+   "title": "Spatial, temporal, and demographic patterns in prevalence of smoking tobacco use and attributable disease burden in 204 countries and territories, 1990-2019: a systematic analysis from the Global Burden of Disease Study 2019.",
+   "year": 2021,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "34120177": {
+   "author": "SCORE2 working group and ESC Cardiovascular risk collaboration",
+   "title": "SCORE2 risk prediction algorithms: new models to estimate 10-year risk of cardiovascular disease in Europe.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "34120185": {
+   "author": "SCORE2-OP working group and ESC Cardiovascular risk collaboration",
+   "title": "SCORE2-OP risk prediction algorithms: estimating incident cardiovascular event risk in older persons in four geographical risk regions.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "34185846": {
+   "author": "Miller KC",
+   "title": "An Evidence-Based Review of the Pathophysiology, Treatment, and Prevention of Exercise-Associated Muscle Cramps.",
+   "year": 2022,
+   "types": [
+    "Review",
+    "Journal Article"
+   ]
+  },
+  "34224576": {
+   "author": "Camargo CP",
+   "title": "Botulinum toxin type A for facial wrinkles.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "34256014": {
+   "author": "Wastyk HC",
+   "title": "Gut-microbiota-targeted diets modulate human immune status.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "34258626": {
+   "author": "Atkinson FS",
+   "title": "International tables of glycemic index and glycemic load values 2021: a systematic review.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "34348965": {
+   "author": "Chiavaroli L",
+   "title": "Effect of low glycaemic index or load dietary patterns on glycaemic control and cardiometabolic risk factors in diabetes: systematic review and meta-analysis of randomised controlled trials.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "34376515": {
+   "author": "Black CJ",
+   "title": "Efficacy of a low FODMAP diet in irritable bowel syndrome: systematic review and network meta-analysis.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Systematic Review",
+    "Network Meta-Analysis"
+   ]
+  },
+  "34385400": {
+   "author": "Pontzer H",
+   "title": "Daily energy expenditure through the human life course.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "34423871": {
+   "author": "Guasch-Ferré M",
+   "title": "The Mediterranean diet and health: a comprehensive overview.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "34458905": {
+   "author": "Visseren FLJ",
+   "title": "2021 ESC Guidelines on cardiovascular disease prevention in clinical practice.",
+   "year": 2021,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "34459569": {
+   "author": "Neal B",
+   "title": "Effect of Salt Substitution on Cardiovascular Events and Death.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "34497146": {
+   "author": "Snook J",
+   "title": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "34580864": {
+   "author": "Hayden JA",
+   "title": "Exercise therapy for chronic low back pain.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "34607184": {
+   "author": "Scott AJ",
+   "title": "Improving sleep quality leads to better mental health: A meta-analysis of randomised controlled trials.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  "34639511": {
+   "author": "Dutheil F",
+   "title": "Effects of a Short Daytime Nap on the Cognitive Performance: A Systematic Review and Meta-Analysis.",
+   "year": 2021,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "34807007": {
+   "author": "Katz PO",
+   "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review",
+    "Practice Guideline"
+   ]
+  },
+  "35101738": {
+   "author": "Twenge JM",
+   "title": "Specification curve analysis shows that social media use is linked to poor mental health, especially among girls.",
+   "year": 2022,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "35228201": {
+   "author": "Momma H",
+   "title": "Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  "35247352": {
+   "author": "Paluch AE",
+   "title": "Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  "35350465": {
+   "author": "Becker CM",
+   "title": "ESHRE guideline: endometriosis.",
+   "year": 2022,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "35441470": {
+   "author": "Wilding JPH",
+   "title": "Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "35443107": {
+   "author": "Liu D",
+   "title": "Calorie Restriction with or without Time-Restricted Eating in Weight Loss.",
+   "year": 2022,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "35658024": {
+   "author": "Jastreboff AM",
+   "title": "Tirzepatide Once Weekly for the Treatment of Obesity.",
+   "year": 2022,
+   "types": [
+    "Clinical Trial, Phase III",
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ]
+  },
+  "35727272": {
+   "author": "O'Connor EA",
+   "title": "Vitamin and Mineral Supplements for the Primary Prevention of Cardiovascular Disease and Cancer: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  "35797481": {
+   "author": "“The 2022 Hormone Therapy Position Statement of The North American Menopause Society” Advisory Panel",
+   "title": "The 2022 hormone therapy position statement of The North American Menopause Society.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Consensus Statement"
+   ]
+  },
+  "35986981": {
+   "author": "Delpino FM",
+   "title": "Influence of age, sex, and type of exercise on the efficacy of creatine supplementation on lean body mass: A systematic review and meta-analysis of randomized clinical trials.",
+   "year": 2022,
+   "types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  "35987213": {
+   "author": "Suez J",
+   "title": "Personalized microbiome-driven effects of non-nutritive sweeteners on human glucose tolerance.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "35997723": {
+   "author": "US Preventive Services Task Force",
+   "title": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults: US Preventive Services Task Force Recommendation Statement.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Practice Guideline",
+    "Review"
+   ]
+  },
+  "36036785": {
+   "author": "Kronenberg F",
+   "title": "Lipoprotein(a) in atherosclerotic cardiovascular disease and aortic stenosis: a European Atherosclerosis Society consensus statement.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Consensus Statement"
+   ]
+  },
+  "36199287": {
+   "author": "Plotkin D",
+   "title": "Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations.",
+   "year": 2022,
+   "types": [
+    "Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "36277076": {
+   "author": "Higgins-Chen AT",
+   "title": "A computational solution for bolstering reliability of epigenetic clocks: Implications for clinical trials and longitudinal tracking.",
+   "year": 2022,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  "36334240": {
+   "author": "Refalo MC",
+   "title": "Influence of Resistance Training Proximity-to-Failure on Skeletal Muscle Hypertrophy: A Systematic Review with Meta-analysis.",
+   "year": 2023,
+   "types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  "36622555": {
+   "author": "Alizadeh S",
+   "title": "Resistance Training Induces Improvements in Range of Motion: A Systematic Review and Meta-Analysis.",
+   "year": 2023,
+   "types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  "36624160": {
+   "author": "Fincham GW",
+   "title": "Effect of breathwork on stress and mental health: A meta-analysis of randomised-controlled trials.",
+   "year": 2023,
+   "types": [
+    "Meta-Analysis",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "36715243": {
+   "author": "Jefferson T",
+   "title": "Physical interventions to interrupt or reduce the spread of respiratory viruses.",
+   "year": 2023,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "36796860": {
+   "author": "Singh B",
+   "title": "Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews.",
+   "year": 2023,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "36849732": {
+   "author": "Witkowski M",
+   "title": "The artificial sweetener erythritol and cardiovascular event risk.",
+   "year": 2023,
+   "types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "36870101": {
+   "author": "Gardiner C",
+   "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis.",
+   "year": 2023,
+   "types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  "37244291": {
+   "author": "Yeung LK",
+   "title": "Multivitamin Supplementation Improves Memory in Older Adults: A Randomized Clinical Trial.",
+   "year": 2023,
+   "types": [
+    "Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "37252752": {
+   "author": "New Collective Author",
+   "title": "The 2023 nonhormone therapy position statement of The North American Menopause Society.",
+   "year": 2023,
+   "types": [
+    "Review",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Consensus Statement"
+   ]
+  },
+  "37345492": {
+   "author": "Mancia G",
+   "title": "2023 ESH Guidelines for the management of arterial hypertension The Task Force for the management of arterial hypertension of the European Society of Hypertension: Endorsed by the International Society of Hypertension (ISH) and the European Renal Association (ERA).",
+   "year": 2023,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "37493095": {
+   "author": "Sharif S",
+   "title": "Probiotics to prevent necrotising enterocolitis in very preterm or very low birth weight infants.",
+   "year": 2023,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "37580037": {
+   "author": "Teede HJ",
+   "title": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome†.",
+   "year": 2023,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "37593770": {
+   "author": "Singh S",
+   "title": "Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults.",
+   "year": 2023,
+   "types": [
+    "Systematic Review",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  "37752011": {
+   "author": "Mountjoy M",
+   "title": "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs).",
+   "year": 2023,
+   "types": [
+    "Journal Article",
+    "Consensus Statement"
+   ]
+  },
+  "37952131": {
+   "author": "Lincoff AM",
+   "title": "Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes.",
+   "year": 2023,
+   "types": [
+    "Equivalence Trial",
+    "Journal Article",
+    "Multicenter Study",
+    "Randomized Controlled Trial"
+   ]
+  },
+  "38135050": {
+   "author": "Dalgaard LB",
+   "title": "A dairy-based, protein-rich breakfast enhances satiety and cognitive concentration before lunch in overweight to obese young females: A randomized controlled crossover study.",
+   "year": 2024,
+   "types": [
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ]
+  },
+  "38242596": {
+   "author": "Herrmann SD",
+   "title": "2024 Adult Compendium of Physical Activities: A third update of the energy costs of human activities.",
+   "year": 2024,
+   "types": [
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  "38355154": {
+   "author": "Noetel M",
+   "title": "Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials.",
+   "year": 2024,
+   "types": [
+    "Systematic Review",
+    "Journal Article",
+    "Network Meta-Analysis"
+   ]
+  },
+  "38418482": {
+   "author": "Gordji-Nejad A",
+   "title": "Single dose creatine improves cognitive performance and induces changes in cerebral high energy phosphates during sleep deprivation.",
+   "year": 2024,
+   "types": [
+    "Journal Article"
+   ]
+  },
+  "38719213": {
+   "author": "Nault D",
+   "title": "Zinc for prevention and treatment of the common cold.",
+   "year": 2024,
+   "types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  "39210715": {
+   "author": "McEvoy JW",
+   "title": "2024 ESC Guidelines for the management of elevated blood pressure and hypertension.",
+   "year": 2024,
+   "types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  "39824205": {
+   "author": "Rubino F",
+   "title": "Definition and diagnostic criteria of clinical obesity.",
+   "year": 2025,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "42345379": {
+   "author": "Goyal M",
+   "title": "Lactase Deficiency in 2026: Understanding Pathophysiology, Global Persistence Trends, and Targeted Therapies for Lactose Intolerance.",
+   "year": 2026,
+   "types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  "PMC3780611": {
+   "author": "Hannum G",
+   "title": "Genome-wide methylation profiles reveal quantitative views of human aging rates.",
+   "year": 2013,
+   "types": []
+  },
+  "PMC4015143": {
+   "author": "Horvath S",
+   "title": "DNA methylation age of human tissues and cell types.",
+   "year": 2013,
+   "types": []
+  },
+  "PMC4267409": {
+   "author": "Jonklaas J",
+   "title": "Guidelines for the treatment of hypothyroidism: prepared by the american thyroid association task force on thyroid hormone replacement.",
+   "year": 2014,
+   "types": []
+  },
+  "PMC4287763": {
+   "author": "Gutch M",
+   "title": "Assessment of insulin sensitivity/resistance.",
+   "year": 2015,
+   "types": []
+  },
+  "PMC5940111": {
+   "author": "Levine ME",
+   "title": "An epigenetic biomarker of aging for lifespan and healthspan.",
+   "year": 2018,
+   "types": []
+  },
+  "PMC5941775": {
+   "author": "Hussain J",
+   "title": "Clinical Effects of Regular Dry Sauna Bathing: A Systematic Review.",
+   "year": 2018,
+   "types": []
+  },
+  "PMC6075434": {
+   "author": "Horvath S",
+   "title": "Epigenetic clock for skin and blood cells applied to Hutchinson Gilford Progeria Syndrome and ex vivo studies.",
+   "year": 2018,
+   "types": []
+  },
+  "PMC6366976": {
+   "author": "Lu AT",
+   "title": "DNA methylation GrimAge strongly predicts lifespan and healthspan.",
+   "year": 2019,
+   "types": []
+  },
+  "PMC8853656": {
+   "author": "Belsky DW",
+   "title": "DunedinPACE, a DNA methylation biomarker of the pace of aging.",
+   "year": 2022,
+   "types": []
+  },
+  "PMC8884083": {
+   "author": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA)",
+   "title": "Tolerable upper intake level for dietary sugars.",
+   "year": 2022,
+   "types": []
+  },
+  "PMC9003261": {
+   "author": "Leeuwendaal NK",
+   "title": "Fermented Foods, Health and the Gut Microbiome.",
+   "year": 2022,
+   "types": []
+  },
+  "PMC9586209": {
+   "author": "Higgins-Chen AT",
+   "title": "A computational solution for bolstering reliability of epigenetic clocks: Implications for clinical trials and longitudinal tracking.",
+   "year": 2022,
+   "types": []
+  },
+  "PMC11328488": {
+   "author": "Rassi TNO",
+   "title": "Photobiomodulation efficacy in age-related macular degeneration: a systematic review and meta-analysis of randomized clinical trials.",
+   "year": 2024,
+   "types": []
+  }
+ }
+}
