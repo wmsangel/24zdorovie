@@ -3,10 +3,12 @@ import { notFound } from "next/navigation";
 import { ArticleCard } from "@/components/ArticleCard";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
+import { TagOverview } from "@/components/TagOverview";
 import { LOCALES, type Locale } from "@/config/site";
 import { getAllTags, getByTag, tagBySlug, tagSlug, TAG_INDEX_MIN } from "@/lib/content";
 import { isLocale, plural, t } from "@/lib/i18n";
 import { breadcrumbLd, buildMetadata, collectionLd } from "@/lib/seo";
+import { getTagPage } from "@/lib/tag-pages";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -88,15 +90,17 @@ export async function generateMetadata({
     LOCALES.filter((l) => getByTag(l, tag).length > 0).map((l) => [l, `/tag/${slug}`]),
   ) as Partial<Record<Locale, string>>;
 
+  const own = getTagPage(locale, tag);
+
   return buildMetadata({
     locale,
     path: `/tag/${slug}`,
     alternates,
-    title: locale === "ru" ? `${tag}: подборка материалов` : `${tag}: articles`,
+    title: own?.title ?? (locale === "ru" ? `${tag}: подборка материалов` : `${tag}: articles`),
     // Описание собираем из реальных заголовков статей тега, а не из шаблона:
     // так каждая тег-страница уникальна по содержанию (не «почти дубль»)
     // и заодно информативнее в выдаче.
-    description: tagDescription(
+    description: own?.description ?? tagDescription(
       locale,
       tag,
       tagged.map((a) => a.title),
@@ -120,21 +124,28 @@ export default async function TagPage({
 
   if (!tag || articles.length === 0) notFound();
 
+  const own = getTagPage(locale, tag);
+
   return (
     <div className="container-page py-10 md:py-14">
       <Breadcrumbs locale={locale} items={[{ label: `#${tag}` }]} />
-      <h1 className="mt-6 text-[2.2rem] md:text-[3rem]">#{tag}</h1>
+      <h1 className="mt-6 text-[2.2rem] md:text-[3rem]">{own?.title ?? `#${tag}`}</h1>
+      {own && <p className="mt-4 max-w-3xl text-[1.05rem] leading-relaxed">{own.intro}</p>}
       <p className="mt-3 text-[var(--ink-soft)]">
         {locale === "ru"
           ? `${articles.length} ${plural(articles.length, ["материал", "материала", "материалов"])}`
           : `${articles.length} articles`}
       </p>
 
-      <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {articles.map((article, i) => (
-          <ArticleCard key={article.url} article={article} locale={locale} priority={i < 3} />
-        ))}
-      </div>
+      {own ? (
+        <TagOverview page={own} articles={articles} locale={locale} />
+      ) : (
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {articles.map((article, i) => (
+            <ArticleCard key={article.url} article={article} locale={locale} priority={i < 3} />
+          ))}
+        </div>
+      )}
 
       <JsonLd
         data={[

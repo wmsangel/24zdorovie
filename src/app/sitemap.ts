@@ -12,6 +12,7 @@ import {
   TAG_INDEX_MIN,
   type Article,
 } from "@/lib/content";
+import { getTagPage } from "@/lib/tag-pages";
 import { pageCount } from "@/lib/paginate";
 import { absolute } from "@/lib/seo";
 import { getToolPage } from "@/lib/tools";
@@ -138,7 +139,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const { tag } of getAllTags(locale).filter((t) => t.count >= TAG_INDEX_MIN)) {
       entries.push({
         url: url(locale, `/tag/${encodeURIComponent(tagSlug(tag))}`),
-        lastModified: getByTag(locale, tag)[0]?.date ?? freshest,
+        lastModified: [getTagPage(locale, tag)?.updated, getByTag(locale, tag)[0]?.date ?? freshest]
+          .filter(Boolean)
+          .sort()
+          .at(-1),
         changeFrequency: "weekly",
         priority: 0.3,
       });
