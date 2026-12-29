@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "records": {
   "1454084": {
    "author": "Lichtman SW",
@@ -3972,17 +3972,6 @@
    "types": [
     "Journal Article",
     "Meta-Analysis",
-    "Systematic Review"
-   ]
-  },
-  "33798465": {
-   "author": "Jolliffe DA",
-   "title": "Vitamin D supplementation to prevent acute respiratory infections: a systematic review and meta-analysis of aggregate data from randomised controlled trials.",
-   "year": 2021,
-   "types": [
-    "Journal Article",
-    "Meta-Analysis",
-    "Research Support, Non-U.S. Gov't",
     "Systematic Review"
    ]
   },
