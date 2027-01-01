@@ -55,6 +55,7 @@ export default async function CategoryPage({
 
   const articles = getByCategory(locale, slug);
   const [lead, ...rest] = articles;
+  const guide = cat.guide?.[locale];
   const siblings = CATEGORIES.filter((c) => c.slug !== slug).slice(0, 4);
 
   return (
@@ -108,6 +109,17 @@ export default async function CategoryPage({
               </div>
             )}
           </>
+        )}
+
+        {guide && (
+          <section className="mt-16 max-w-3xl">
+            <h2 className="text-2xl">{guide.title}</h2>
+            {guide.paragraphs.map((text) => (
+              <p key={text} className="mt-4 leading-relaxed text-[var(--ink-soft)]">
+                {text}
+              </p>
+            ))}
+          </section>
         )}
 
         <section className="mt-20">
